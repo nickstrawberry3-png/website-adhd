@@ -20,7 +20,7 @@ const today = process.env.BLOG_TODAY ?? new Intl.DateTimeFormat('en-CA', { timeZ
 const STAGES = {
   fuel: 'Stage 01 · Fuel', focus: 'Stage 02 · Focus', finish: 'Stage 03 · Finish',
   healthcare: 'Healthcare', study: 'Study and exams', freelance: 'Freelance', business: 'Business owners',
-  corporate: 'At work', 'side-projects': 'Side projects', energy: 'Energy', mind: 'Mind', 'getting-help': 'Getting help',
+  corporate: 'At work', 'side-projects': 'Side projects', energy: 'Energy', mind: 'Mind', 'getting-help': 'Getting help', 'women-40': 'Women over 40',
 }
 const TOOL_NAMES = [
   'Golden Window', 'First Hour Reset', 'Phone Lockdown', 'Drift Point', 'Later Pad', 'Sunday Reset',
