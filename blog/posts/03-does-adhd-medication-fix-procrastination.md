@@ -48,11 +48,11 @@ Three things, and they are the ones that keep people stuck.
 
 ## Why does it seem to stop working after a few months?
 
-Usually it has not stopped working. What often happens is that the person uses the improvement to take on more, pushes harder than before, and arrives at the same exhaustion from a higher starting point.
+Often it has not stopped working. What often happens is that the person uses the improvement to take on more, pushes harder than before, and arrives at the same exhaustion from a higher starting point.
 
 That is the Burnout Loop with a faster engine. The medication did its job. The pattern underneath it was never addressed.
 
-A few people do need a dose or drug review, which is a conversation for the prescribing doctor, not for a blog.
+Some people do need a dose or medicine review. For some women it also feels weaker in the days before a period. Both are a conversation for the prescribing doctor, not for a blog.
 
 ## What should I do alongside medication?
 

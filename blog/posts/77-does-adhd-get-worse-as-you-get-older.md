@@ -41,7 +41,7 @@ Put together, the condition can be stable while the experience gets considerably
 
 ## Why do so many people get diagnosed in their thirties and forties?
 
-For exactly this reason. They coped while the structure was there, and the first time it genuinely goes away, usually at a promotion, a move to self-employment, parenthood or working from home, the coping stops working.
+Often for this reason. They coped while the structure was there, and the first time it genuinely goes away, usually at a promotion, a move to self-employment, parenthood or working from home, the coping stops working.
 
 That is also why the common self-test of but I managed before is misleading. Managing before says a lot about the environment then.
 
@@ -69,7 +69,7 @@ Self-knowledge helps a great deal, and it mostly arrives with age. Knowing that 
 For some people the symptoms reduce enough not to cause difficulty. For many it persists and simply looks different.
 
 **Should I get assessed at forty?**
-Plenty of people do, and most say the main benefit was no longer blaming their character. It is worth a conversation with your doctor.
+Plenty of people do, and many say the main benefit was no longer blaming their character. It is worth a conversation with your doctor.
 
 **Will medication work as well later in life?**
 Many adults respond well. Other health conditions can affect what is suitable, which is a prescriber question.

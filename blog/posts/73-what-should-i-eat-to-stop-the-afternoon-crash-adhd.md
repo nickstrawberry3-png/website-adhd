@@ -37,7 +37,7 @@ In rough order of how often we see it:
 
 **Eat lunch, at roughly the same time.** Attach it to something fixed. The regularity matters more than the contents, because the common failure is skipping entirely.
 
-**Include protein and something slower releasing.** Not a diet plan, just not only white bread and sugar. Most people can feel the difference within a week.
+**Include protein and something slower releasing.** Not a diet plan, just not only white bread and sugar. Many people notice the difference within a week.
 
 **Keep something easy available.** If lunch requires preparation and a decision, it will not happen on a busy day. Something you can eat without thinking is worth more than a better meal you skip.
 
@@ -59,7 +59,7 @@ This is well outside what a coach should be advising on, and most of the claims 
 
 ## When is this not about food?
 
-If the afternoon crash is severe, daily, and does not change when you eat properly and sleep seven hours for a fortnight, that is worth taking to your doctor. Thyroid problems, anaemia, sleep apnoea and perimenopause all present exactly like this, and all are worth investigating.
+If the afternoon crash is severe, daily, and does not change when you eat properly and sleep seven hours for a fortnight, that is worth taking to your doctor. Thyroid problems, anaemia, sleep apnoea and perimenopause can all look like this, and all are worth investigating.
 
 ## FAQ
 

@@ -23,7 +23,7 @@ Most shift work advice is written for people whose attention holds steady when t
 
 Three things stack up.
 
-**The body clock stops being an anchor.** Sleep consistency is the single biggest input to ADHD symptoms, and rotating shifts remove it by design. This is not a failure of effort.
+**The body clock stops being an anchor.** Sleep consistency is one of the biggest inputs to ADHD symptoms, and rotating shifts remove it by design. This is not a failure of effort.
 
 **Medication timing gets complicated.** A drug designed around a daytime working pattern does not map onto a night rota, and most people end up guessing. That guessing is a conversation for your prescriber, not something to solve alone.
 
@@ -51,7 +51,7 @@ Three things stack up.
 
 Useful early, costly late. The common pattern is a coffee at 4am to get through the last stretch, which then prevents the sleep that would have made the next shift survivable.
 
-A reasonable rule is to stop caffeine at least six hours before your anchor sleep block, and accept that the final hours of the shift will be harder. Six hours sounds excessive until you see the sleep lab data: caffeine taken six hours before bed cut more than an hour off total sleep time, and the people in the study did not notice it had happened. The alternative trades one shift for the next three.
+A reasonable rule is to stop caffeine at least six hours before your anchor sleep block, and accept that the final hours of the shift will be harder. Six hours sounds excessive until you see the data: in one small study, a big dose of caffeine (about four cups' worth) taken six hours before bed cut more than an hour off total sleep time, and the people in the study did not notice most of it. The alternative trades one shift for the next three.
 
 ## When should I talk to someone about this?
 
@@ -71,7 +71,7 @@ Only with your prescriber. Timing around shift work is a known question and wort
 Attention and working memory both drop with sleep pressure, and both are already the weak points. Front-loading the work that needs judgement is the main defence.
 
 **Are rotating shifts worse than permanent nights?**
-For most people with ADHD, yes, because rotation removes the consistency that symptoms respond to most. Permanent nights at least allow one stable pattern.
+Often, yes, because rotation removes the consistency that symptoms seem to respond to. Permanent nights at least allow one stable pattern.
 
 ## Read next
 

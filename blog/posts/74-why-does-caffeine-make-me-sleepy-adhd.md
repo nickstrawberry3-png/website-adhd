@@ -23,13 +23,13 @@ This question comes up constantly, usually attached to the idea that it proves s
 
 **You are noticing the crash, not the effect.** Caffeine wears off, and the tiredness it was masking arrives all at once. If you were running on a sleep debt, that arrival is substantial and feels like the coffee caused it.
 
-**It cannot cover the debt.** Caffeine blocks the signal that tells you you are tired. It does not supply anything. On four hours of sleep it buys an hour and then stops working.
+**It cannot cover the debt.** Caffeine blocks the signal that tells you you are tired. It does not supply anything. On four hours of sleep it buys a little time, not a full day.
 
 **You are drinking it with sugar.** A large sweet coffee produces a dip of its own.
 
 **Tolerance.** Regular high intake means the first coffee of the day mostly returns you to baseline rather than lifting you above it.
 
-**Dehydration.** Minor, and contributes.
+**Not enough water.** Coffee itself barely dehydrates you at normal amounts, but drinking coffee instead of water can leave you short.
 
 ## Is the paradoxical effect real?
 
@@ -56,7 +56,7 @@ Whether caffeine specifically does this for you is hard to establish from the ou
 
 ## What happens if I cut down?
 
-Usually two to five worse days, including headaches if your intake was high, then a clearer baseline. Most people are surprised by how much the afternoon improves.
+Usually a few worse days, sometimes up to nine, often with headaches, then a clearer baseline. Most people are surprised by how much the afternoon improves.
 
 Reduce rather than stop abruptly if your intake is high, and do not attempt it in a week that matters.
 

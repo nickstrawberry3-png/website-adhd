@@ -64,10 +64,10 @@ What works better:
 ## FAQ
 
 **Why am I tired when I slept fine?**
-Sleep is only one input. Decision load and task avoidance drain energy independently of how well you slept.
+Sleep is only one input. Decision load and task avoidance can drain energy too, even after a good night's sleep.
 
 **Is this ADHD or depression?**
-They can look similar and can occur together. A useful distinction is whether the energy comes back for something interesting. With ADHD it often does. If it does not, speak to your doctor.
+They can look similar and can occur together, and you cannot tell them apart on your own. If you have felt low, or lost interest in things you used to enjoy, most of the day, every day, for more than two weeks, speak to your doctor.
 
 **Should I force myself to work on days like this?**
 Forcing works occasionally and costs more each time. One small finished task beats a day of forcing that produces nothing.

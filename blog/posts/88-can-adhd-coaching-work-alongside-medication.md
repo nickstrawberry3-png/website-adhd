@@ -3,7 +3,7 @@ title: "Can ADHD coaching work alongside medication?"
 slug: can-adhd-coaching-work-alongside-medication
 post_number: 88
 segment: getting-help
-summary: "Yes, and for most people that combination works better than either alone. Medication often makes starting easier. It does not decide what to start, supply energy you do not have, or provide the external structure that most people are missing. Coaching works on those, and does not replace treatment."
+summary: "Yes. Medication often makes starting easier. It does not decide what to start, supply energy you do not have, or provide the external structure that most people are missing. Coaching works on those, with or without meds, and does not replace treatment."
 publish_date: 2027-02-10
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -12,7 +12,7 @@ image: p16.webp
 ---
 # Can ADHD coaching work alongside medication?
 
-> **Quick answer:** Yes, and for most people that combination works better than either alone. Medication often makes starting easier. It does not decide what to start, supply energy you do not have, or provide the external structure that most people are missing. Coaching works on those, and does not replace treatment.
+> **Quick answer:** Yes. Medication often makes starting easier. It does not decide what to start, supply energy you do not have, or provide the external structure that most people are missing. Coaching works on those, with or without meds, and does not replace treatment.
 
 
 This is general information, not medical advice. Any decision about medication belongs with your prescriber, and nothing here should be used to change what you take.
@@ -58,7 +58,7 @@ Some people do need a review of dose or drug, which is a conversation for the pe
 
 Not a question we can answer for you, and the ordering depends on what is most broken.
 
-If you are not sleeping and running on empty, the foundation matters first, whatever else you do. If you cannot start anything at all despite having tried changing how you work, it is worth speaking with your doctor to review your symptoms and your options. If you can start when someone is waiting and cannot when nobody is, that is a structure problem and medication will not solve it.
+If you are not sleeping and running on empty, the foundation matters first, whatever else you do. If you cannot start anything at all despite having tried changing how you work, it is worth speaking with your doctor to review your symptoms and your options. If you can start when someone is waiting and cannot when nobody is, that is a structure problem and medication alone may not solve it.
 
 Most people we work with end up doing both, and say the combination works better than either did alone.
 

@@ -3,7 +3,7 @@ title: "Does exercise help ADHD focus?"
 slug: does-exercise-help-adhd-focus
 post_number: 72
 segment: energy
-summary: "For most people, yes, noticeably, and the effect is short lived. It helps most in the hours immediately after, so timing matters more than volume. Twenty minutes before the work that needs focus beats an hour in the evening, and consistency beats intensity by a long way."
+summary: "For many people, yes, a small but real boost, and the effect is short lived. It helps most in the hours immediately after, so timing matters more than volume. Twenty minutes before the work that needs focus beats an hour in the evening, and consistency beats intensity by a long way."
 publish_date: 2027-02-05
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -12,7 +12,7 @@ image: p13.webp
 ---
 # Does exercise help ADHD focus?
 
-> **Quick answer:** For most people, yes, noticeably, and the effect is short lived. It helps most in the hours immediately after, so timing matters more than volume. Twenty minutes before the work that needs focus beats an hour in the evening, and consistency beats intensity by a long way.
+> **Quick answer:** For many people, yes, a small but real boost, and the effect is short lived. It helps most in the hours immediately after, so timing matters more than volume. Twenty minutes before the work that needs focus beats an hour in the evening, and consistency beats intensity by a long way.
 
 
 This is general information, not medical advice, and not a substitute for treatment. If you have health conditions affecting exercise, check with your own doctor first.
@@ -60,7 +60,7 @@ This matters because the usual pattern is an ambitious routine that collapses, f
 ## FAQ
 
 **How much exercise do I need for a focus effect?**
-Most people notice something after twenty minutes of moderate activity. More is better for health and the focus effect plateaus quickly.
+Most studies use about twenty to thirty minutes of moderate activity. More is better for health, but not clearly better for focus.
 
 **Does it replace medication?**
 No. It is a useful input alongside whatever else you do, and decisions about medication belong with your prescriber.

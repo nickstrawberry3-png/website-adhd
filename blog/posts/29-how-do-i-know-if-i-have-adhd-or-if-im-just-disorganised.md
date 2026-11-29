@@ -4,7 +4,7 @@ slug: how-do-i-know-if-i-have-adhd-or-if-im-just-disorganised
 post_number: 29
 stage: finish
 tool: ""
-summary: "Disorganisation is a habit. ADHD is a difference in how the brain handles attention, motivation and reward. The clearest sign is not mess, it is the gap between what you want to do and what you can make yourself do. If you can start things you find boring when nothing is forcing you to, you are probably disorganised. If you cannot, and that has been true since childhood, it is worth getting assessed."
+summary: "Disorganisation is a habit. ADHD is a difference in how the brain handles attention, motivation and reward. One of the clearest signs is not mess, it is the gap between what you want to do and what you can make yourself do. If you can start things you find boring when nothing is forcing you to, disorganisation is the more likely answer. If you cannot, and that has been true since childhood and in more than one part of your life, it is worth getting assessed. Only a proper assessment can tell you for sure."
 publish_date: 2026-11-13
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
@@ -12,7 +12,7 @@ image: p39.webp
 ---
 # How do I know if I have ADHD or if I'm just disorganised?
 
-> **Quick answer:** Disorganisation is a habit. ADHD is a difference in how the brain handles attention, motivation and reward. The clearest sign is not mess, it is the gap between what you want to do and what you can make yourself do. If you can start things you find boring when nothing is forcing you to, you are probably disorganised. If you cannot, and that has been true since childhood, it is worth getting assessed.
+> **Quick answer:** Disorganisation is a habit. ADHD is a difference in how the brain handles attention, motivation and reward. One of the clearest signs is not mess, it is the gap between what you want to do and what you can make yourself do. If you can start things you find boring when nothing is forcing you to, disorganisation is the more likely answer. If you cannot, and that has been true since childhood and in more than one part of your life, it is worth getting assessed. Only a proper assessment can tell you for sure.
 
 
 Most people who ask this question have already done a quiz online, scored high, and then talked themselves out of it. The quiz told them something they half knew. Then they thought about everyone they know who is also messy, and decided they were being dramatic.
@@ -82,7 +82,7 @@ Yes. Many adults are diagnosed late precisely because they succeeded in structur
 Yes. Adult ADHD assessment is available in most countries, though waiting times vary a lot. Your GP or primary care doctor is usually the first step.
 
 **Is ADHD just being lazy?**
-No. Laziness means not wanting to do something. ADHD means wanting to do it and being unable to start. Most people with ADHD work harder than those around them, which is part of why it leads to burnout.
+No. Laziness means not wanting to do something. ADHD means wanting to do it and being unable to start. Many people with ADHD work harder than those around them, which is part of why it can lead to burnout.
 
 **Do I need a diagnosis before I get coaching?**
 No. Coaching works on the behaviour and the systems, not the diagnosis. But if you suspect ADHD, an assessment is worth pursuing in parallel, because medication helps some people a great deal.
