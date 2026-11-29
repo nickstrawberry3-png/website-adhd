@@ -16,7 +16,7 @@ image: p35.webp
 
 This is general information, not medical advice. Decisions about medication belong with you and your doctor.
 
-If you've just been diagnosed at 45, you're far from alone. More than half of US adults with ADHD say they got their diagnosis as adults. Here is what I'd tell a woman in your position, as a former doctor and now an ADHD coach.
+If you've just been diagnosed at 45, you're far from alone. More than half of US adults with ADHD say they got their diagnosis as adults. Here is what I'd tell a woman in your position, as a doctor and ADHD coach.
 
 ## Is it normal to feel relief and grief at the same time?
 

@@ -14,7 +14,7 @@ image: p20.webp
 
 > **Quick answer:** Ask whether your symptoms could be ADHD, perimenopause or both, whether other causes of tiredness and brain fog should be ruled out first, and whether you can be referred for an ADHD assessment. Bring examples from work, home and childhood. In the UK a GP can't diagnose ADHD but can refer you to a specialist who can.
 
-I'm a former doctor, but this post is general information, not medical advice. These are questions to take to your GP. Your doctor decides what fits you.
+I'm a doctor, but this post is general information, not medical advice. These are questions to take to your GP. Your doctor decides what fits you.
 
 GP appointments go fast. With ADHD it's easy to walk in with ten points and walk out having said two. A short list of questions on paper makes the appointment count.
 

@@ -288,8 +288,8 @@ export default function App() {
             <div>
               <h2 className={h2}>Who I am</h2>
               <p className={`${body} mt-6`}>
-                I'm Dr Nick Straw, a former UK doctor with ADHD. I trained at Edinburgh Medical School and worked as a
-                doctor for 2 years. I know the Burnout Loop from the inside. I got through
+                I'm Dr Nick Straw, a doctor with ADHD. I trained at Edinburgh Medical School and worked in hospitals in
+                the UK and Australia for 2 years. I know the Burnout Loop from the inside. I got through
                 six years of medical school by building systems around how my brain works without forcing it. And now I
                 help women with ADHD over 40 break the loop, feel more confident in themselves and get stuff done.
               </p>
