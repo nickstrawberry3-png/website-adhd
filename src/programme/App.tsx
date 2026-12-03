@@ -83,6 +83,21 @@ const Label = ({ children }: { children: ReactNode }) => (
   <p className="mb-3 text-[0.9375rem] font-semibold text-sky">{children}</p>
 )
 
+const FAQS = [
+  {
+    q: 'How long is the program?',
+    a: "It's monthly, and you can stop at the end of any month. Most people feel the first change within two weeks. When you hit your goal, most people set the next one.",
+  },
+  {
+    q: 'I already take ADHD meds. Is this still for me?',
+    a: "Meds help the brain focus. They don't build the systems. Coaching builds the systems your work runs on, with or without meds. Any change to your meds is something to talk to your doctor about.",
+  },
+  {
+    q: 'What happens on the free Focus Audit?',
+    a: "In under an hour we find what's keeping you stuck and you leave with a plan for your goal, whether you work with me or not.",
+  },
+]
+
 const h2 = 'text-[2.125rem] text-text sm:text-5xl'
 const body = 'text-[1.0625rem] text-muted sm:text-lg'
 
@@ -313,6 +328,36 @@ export default function App() {
                 six years of medical school by building systems around how my brain works without forcing it. And now I
                 help women with ADHD over 40 break the loop, feel more confident in themselves and get stuff done.
               </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Who this is for */}
+        <section className="px-5 pb-20 sm:px-8 lg:pb-28">
+          <div className="glass-panel mx-auto max-w-3xl rounded-3xl border border-steel/40 p-6 sm:p-8">
+            <Label>Who This Is For</Label>
+            <p className="text-[1.0625rem] leading-relaxed text-text/90 sm:text-lg">
+              This is for you if you're working on something that matters to you and you're ready to spend time on it
+              with me every week. It's not for you if you want a quick hack or an app to fix it for you.
+            </p>
+          </div>
+        </section>
+
+        {/* FAQ */}
+        <section className="px-5 pb-20 sm:px-8 lg:pb-28">
+          <div className="mx-auto max-w-3xl">
+            <Label>Questions</Label>
+            <h2 className={h2}>Common questions</h2>
+            <div className="mt-8 divide-y divide-steel/25 border-y border-steel/25">
+              {FAQS.map((f) => (
+                <details key={f.q} className="group py-5">
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-[1.125rem] font-semibold text-text sm:text-xl">
+                    {f.q}
+                    <span aria-hidden="true" className="text-2xl leading-none text-gold transition-transform group-open:rotate-45">+</span>
+                  </summary>
+                  <p className={`${body} mt-3`}>{f.a}</p>
+                </details>
+              ))}
             </div>
           </div>
         </section>

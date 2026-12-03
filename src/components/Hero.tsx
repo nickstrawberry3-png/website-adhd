@@ -2,8 +2,13 @@ import { useRef, useState } from 'react'
 import { Play, Volume2, VolumeX } from 'lucide-react'
 import BookButton from '@/components/BookButton'
 
-const VSL_SRC = 'https://pub-233d270a885f4fc3831fa6f418a2d596.r2.dev/VSL.mov'
-const VSL_POSTER = 'https://pub-233d270a885f4fc3831fa6f418a2d596.r2.dev/WhatsApp%20Image%202026-06-03%20at%2021.33.19.jpeg'
+// New VSL (Dec 2026). Captions are burned into the video; the .vtt is the same text for screen readers and search.
+const VSL_SRC = '/assets/vsl-dec.mp4'
+const VSL_POSTER = '/assets/vsl-dec-poster.jpg'
+const VSL_CAPTIONS = '/assets/vsl-dec-captions.vtt'
+// BACKUP, old VSL (kept, not deleted):
+// https://pub-233d270a885f4fc3831fa6f418a2d596.r2.dev/VSL.mov
+// https://pub-233d270a885f4fc3831fa6f418a2d596.r2.dev/WhatsApp%20Image%202026-06-03%20at%2021.33.19.jpeg
 
 const TRUST = [
   ['1:1', 'Private Coaching'],
@@ -42,7 +47,9 @@ function VslPlayer() {
         onPause={() => setPlaying(false)}
         onEnded={() => setPlaying(false)}
         aria-label="How to Get Unstuck, video by Dr Nick Straw"
-      />
+      >
+        <track kind="captions" src={VSL_CAPTIONS} srcLang="en" label="English" />
+      </video>
       {!playing && (
         <button
           type="button"
