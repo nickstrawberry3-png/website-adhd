@@ -334,7 +334,7 @@ function renderLlms(posts) {
 ## Key pages
 
 - [Home](${SITE}/): who Dr Nick is
-- [Frictionless Focus programme](${SITE}/12-week-programme/): how the programme works
+- [Frictionless Focus programme](${SITE}/work-with-me/): how the programme works
 - [Book a free Focus Audit](https://calendly.com/drnickstraw/focus-audit): the free first call
 
 ## Blog

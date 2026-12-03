@@ -15,7 +15,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         home: fileURLToPath(new URL('./index.html', import.meta.url)),
-        programme: fileURLToPath(new URL('./12-week-programme/index.html', import.meta.url)),
+        programme: fileURLToPath(new URL('./work-with-me/index.html', import.meta.url)),
         quiz: fileURLToPath(new URL('./quiz/index.html', import.meta.url)),
         free: fileURLToPath(new URL('./free/index.html', import.meta.url)),
       },

@@ -83,7 +83,7 @@ export default function App() {
 
             <div className="mt-9 flex w-full max-w-md flex-col gap-3 sm:w-auto sm:max-w-none sm:flex-row">
               <a
-                href="/12-week-programme/"
+                href="/work-with-me/"
                 className="inline-flex min-h-14 items-center justify-center rounded-full bg-gold px-9 text-[1.0625rem] font-bold text-ink shadow-[0_10px_40px_-12px_rgba(255,215,0,0.55)] transition-transform hover:-translate-y-0.5"
               >
                 {t['hero-cta1']}
@@ -201,7 +201,7 @@ export default function App() {
                 <Compass className="mt-5 size-9 text-sky" strokeWidth={1.5} aria-hidden="true" />
                 <h3 className="mt-4 text-[1.75rem] text-text">{t['s1-title']}</h3>
                 <p className="mt-3 text-[1.0625rem] leading-relaxed text-text/85">{t['s1-body']}</p>
-                <a href="/12-week-programme/" className={`${blueButton} mt-7`}>
+                <a href="/work-with-me/" className={`${blueButton} mt-7`}>
                   See the Programme →
                 </a>
               </article>

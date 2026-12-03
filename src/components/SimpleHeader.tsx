@@ -13,7 +13,7 @@ export default function SimpleHeader() {
           />
           <span className="font-serif text-xl text-text">Dr Nick Straw</span>
         </a>
-        <a href="/12-week-programme/" className="text-[0.9375rem] font-semibold text-sky hover:text-text">
+        <a href="/work-with-me/" className="text-[0.9375rem] font-semibold text-sky hover:text-text">
           The programme
         </a>
       </div>
