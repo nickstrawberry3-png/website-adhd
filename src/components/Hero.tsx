@@ -6,7 +6,6 @@ const VSL_SRC = 'https://pub-233d270a885f4fc3831fa6f418a2d596.r2.dev/VSL.mov'
 const VSL_POSTER = 'https://pub-233d270a885f4fc3831fa6f418a2d596.r2.dev/WhatsApp%20Image%202026-06-03%20at%2021.33.19.jpeg'
 
 const TRUST = [
-  ['12', 'Weeks'],
   ['1:1', 'Private Coaching'],
   ['1×', 'Weekly Check-in'],
 ] as const
@@ -113,7 +112,7 @@ export default function Hero() {
           </div>
         </div>
 
-        <dl className="liquid-glass mx-auto grid w-full max-w-xl lg:col-start-1 lg:mx-0 lg:-mt-4 lg:self-start grid-cols-3 rounded-3xl px-2 py-5">
+        <dl className="liquid-glass mx-auto grid w-full max-w-xl lg:col-start-1 lg:mx-0 lg:-mt-4 lg:self-start grid-cols-2 rounded-3xl px-2 py-5">
           {TRUST.map(([num, label]) => (
             <div key={label} className="flex flex-col-reverse items-center gap-1 px-1">
               <dt className="text-[0.8125rem] leading-snug text-white/75">{label}</dt>

@@ -40,7 +40,7 @@ const PERSON = {
   honorificSuffix: 'MBChB, BMedSci',
   jobTitle: 'ADHD Coach',
   description:
-    'Former doctor in the UK and Australia, now an ADHD coach. Runs Frictionless Focus, a 12-week programme for business owners and professionals with ADHD.',
+    'Former doctor in the UK and Australia, now an ADHD coach. Runs Frictionless Focus, monthly 1:1 coaching for business owners and professionals with ADHD.',
   url: `${SITE}/`,
   image: `${SITE}/assets/profile.webp`,
   alumniOf: { '@type': 'CollegeOrUniversity', name: 'University of Edinburgh' },
@@ -156,7 +156,7 @@ const AUTHOR_BOX = `
       <img src="/assets/profile.webp" alt="Dr Nick Straw" width="72" height="72" loading="lazy" />
       <div>
         <p class="author-name">Dr Nick Straw, MBChB, BMedSci, University of Edinburgh</p>
-        <p>He worked as a doctor in the UK and Australia before moving into ADHD coaching, and now runs Frictionless Focus, a 12-week programme for business owners and professionals with ADHD.</p>
+        <p>He worked as a doctor in the UK and Australia before moving into ADHD coaching, and now runs Frictionless Focus, monthly 1:1 coaching for business owners and professionals with ADHD.</p>
         <p><a href="/#about">More about Dr Nick</a> · <a href="https://www.instagram.com/dr_nickyyy/" rel="noopener">73K+ on Instagram</a></p>
       </div>
     </aside>`
@@ -329,12 +329,12 @@ ${items}
 function renderLlms(posts) {
   return `# Dr Nick Straw
 
-> Dr Nick Straw, MBChB, BMedSci (University of Edinburgh), is a former doctor in the UK and Australia who now coaches ADHD business owners and professionals. He runs Frictionless Focus, a 12-week 1:1 programme built on the Fuel, Focus, Finish Method. Energy first. Systems second.
+> Dr Nick Straw, MBChB, BMedSci (University of Edinburgh), is a former doctor in the UK and Australia who now coaches ADHD business owners and professionals. He runs Frictionless Focus, monthly 1:1 coaching built on the Fuel, Focus, Finish Method. Energy first. Systems second.
 
 ## Key pages
 
 - [Home](${SITE}/): who Dr Nick is
-- [Frictionless Focus, 12-week programme](${SITE}/12-week-programme/): how the programme works
+- [Frictionless Focus programme](${SITE}/12-week-programme/): how the programme works
 - [Book a free Focus Audit](https://calendly.com/drnickstraw/focus-audit): the free first call
 
 ## Blog

@@ -31,6 +31,7 @@ const STAGES = [
   },
 ]
 
+/* ON HOLD (3 Dec 2026): photographer + engineer stories, waiting for their consent. Not shown on the page.
 const TOP_RESULTS = [
   {
     heading: 'From not picking up the camera to booking shoots again in 3 weeks',
@@ -42,6 +43,7 @@ const TOP_RESULTS = [
     body: 'A retired engineer had been putting off billing for years of work on a family building, worth tens of thousands of dollars. On the first call we broke it into small steps and set clear rules for how to count her time, and she started billing the same week.',
   },
 ]
+*/
 
 const MORE_RESULTS = [
   {
@@ -203,13 +205,31 @@ export default function App() {
               <p className="mt-4 text-[0.9375rem] font-semibold text-khaki">Zainab, self-employed HR consultant</p>
             </div>
           </div>
-          <div className="mx-auto mb-14 grid max-w-5xl gap-12 lg:mb-20 lg:gap-16 lg:pl-[364px]">
-            {TOP_RESULTS.map((r) => (
-              <div key={r.heading}>
-                <h2 className="text-[1.875rem] leading-[1.15] text-text sm:text-[2.5rem]">{r.heading}</h2>
-                <p className={`${body} mt-6`}>{r.body}</p>
-              </div>
-            ))}
+          {/* Video testimonial: Almila */}
+          <div className="mx-auto mb-16 grid max-w-5xl items-center gap-10 lg:mb-24 lg:grid-cols-[300px_1fr] lg:gap-16">
+            <figure className="mx-auto w-full max-w-[300px] lg:order-first">
+              <video
+                src="/assets/almila-testimonial.mp4"
+                poster="/assets/almila-testimonial-poster.jpg"
+                controls
+                playsInline
+                preload="none"
+                width={720}
+                height={1280}
+                className="h-auto w-full rounded-3xl bg-black"
+              >
+                Your browser does not support video.
+              </video>
+            </figure>
+            <div className="lg:order-last">
+              <h2 className="text-[1.875rem] leading-[1.15] text-text sm:text-[2.5rem]">
+                From months of burnout to showing up consistently
+              </h2>
+              <blockquote className="mt-6 font-serif text-2xl italic leading-snug text-text/90">
+                "My ADHD symptoms are just getting lower and lower, so it makes me really happy."
+              </blockquote>
+              <p className="mt-4 text-[0.9375rem] font-semibold text-khaki">Almila, business owner in Belgium</p>
+            </div>
           </div>
           <div className="mx-auto grid max-w-5xl items-center gap-10 lg:grid-cols-[300px_1fr] lg:gap-16">
             <figure className="mx-auto w-full max-w-[300px] lg:order-first">

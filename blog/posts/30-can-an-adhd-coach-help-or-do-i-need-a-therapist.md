@@ -74,7 +74,7 @@ The last one is the most useful. A coach who has no answer to it will take anyon
 
 ## What does our programme do?
 
-Twelve weeks, built in three stages. Fuel first, which is sleep, energy and environment. Then Focus, which is capture, priorities, starting and finishing. Then Finish, which is handling bad days and keeping it going without us.
+Built in three stages. Fuel first, which is sleep, energy and environment. Then Focus, which is capture, priorities, starting and finishing. Then Finish, which is handling bad days and keeping it going without us.
 
 Calls every two weeks, with check-ins in between, because the accountability between sessions is doing most of the work.
 
