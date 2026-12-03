@@ -303,7 +303,7 @@ export default function App() {
             <Label>Let's Talk</Label>
             <h2 className={h2}>Let's see what's keeping you stuck.</h2>
             <p className={`${body} mt-6`}>
-              Book your free <strong className="font-semibold text-text">Focus Audit</strong> (30 to 45 minutes).
+              Book your free <strong className="font-semibold text-text">Focus Audit</strong> (45 to 60 minutes).
               We'll talk through what's keeping you stuck and where you want to be, and you'll leave with a clear next
               step. If <strong className="font-semibold text-text">Frictionless Focus</strong> is the right fit, we'll
               talk about how to start the programme.

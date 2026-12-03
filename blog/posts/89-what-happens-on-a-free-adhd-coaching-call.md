@@ -3,7 +3,7 @@ title: "What happens on a free ADHD coaching call?"
 slug: what-happens-on-a-free-adhd-coaching-call
 post_number: 89
 segment: getting-help
-summary: "On ours, about thirty to forty-five minutes. We work out what you are actually stuck on, what you have already tried, and what you want to be different. You get ideas you can use either way. If we can help, we say how at the end. If we cannot, we point you somewhere better."
+summary: "On ours, about forty-five to sixty minutes. We work out what you are actually stuck on, what you have already tried, and what you want to be different. You get ideas you can use either way. If we can help, we say how at the end. If we cannot, we point you somewhere better."
 publish_date: 2027-01-28
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -12,7 +12,7 @@ image: p17.webp
 ---
 # What happens on a free ADHD coaching call?
 
-> **Quick answer:** On ours, about thirty to forty-five minutes. We work out what you are actually stuck on, what you have already tried, and what you want to be different. You get ideas you can use either way. If we can help, we say how at the end. If we cannot, we point you somewhere better.
+> **Quick answer:** On ours, about forty-five to sixty minutes. We work out what you are actually stuck on, what you have already tried, and what you want to be different. You get ideas you can use either way. If we can help, we say how at the end. If we cannot, we point you somewhere better.
 
 
 Most people booking a free call are braced for a sales pitch with a consultation attached. That is a reasonable thing to expect, so here is what actually happens on ours.
@@ -70,7 +70,7 @@ If you already know you cannot afford it, say so at the start. We will keep the 
 Yes. No card, no commitment.
 
 **How long is it?**
-Thirty to forty-five minutes.
+Forty-five to sixty minutes.
 
 **Will I be pressured to buy?**
 No. If something is relevant we will explain it at the end, once.
@@ -90,6 +90,6 @@ No. A lot of the people we talk to are undiagnosed or waiting for an assessment.
 
 **If you have read this far you probably already know what you would say on the call.**
 
-Book a free Focus Audit. Thirty to forty-five minutes, no cost, and you leave with a plan either way.
+Book a free Focus Audit. Forty-five to sixty minutes, no cost, and you leave with a plan either way.
 
 [Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=what-happens-on-a-free-adhd-coaching-call)
