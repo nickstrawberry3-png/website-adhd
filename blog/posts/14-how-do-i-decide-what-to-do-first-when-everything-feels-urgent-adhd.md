@@ -19,6 +19,8 @@ Most prioritisation advice assumes you can see the difference in importance betw
 
 What is happening is that nine things are presenting as equally loud, and the one that wins is whichever is newest or most uncomfortable to ignore.
 
+I had this as a doctor. On the ward, a nurse would give me around 30 different tasks at once. I struggled to remember them all and put them in the right order. I could force my way through it, but it felt like a waste of my time and energy.
+
 ## Why does everything feel the same size?
 
 Because ADHD responds to urgency, novelty and emotional weight rather than to importance.

@@ -47,6 +47,8 @@ Then you go home late, sleep less, and start the next day with less, which makes
 
 **Set a stop time and keep it.** Counterintuitive, and it works. A hard stop forces the prioritizing that an open-ended day never requires.
 
+The client I mentioned at the start runs her own beauty business. She worked about 70 hours a week, seven days a week. She cut her hours to 9 to 6, five days a week, and raised her prices by €10 per client. By the end of our coaching, she rated her focus 7 out of 10, up from 4, and her procrastination score went from 3 to 7.
+
 | | What the long day looks like | What to do |
 |---|---|---|
 | First hours | Email and requests | One protected block on your own work |

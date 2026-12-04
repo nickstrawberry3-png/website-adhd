@@ -19,6 +19,8 @@ The plan is always the same. Work until six, home by seven, two solid hours on y
 
 It happens twice. Then it stops, and the stopping gets interpreted as not wanting it enough.
 
+One client who does photography on the side set a goal of three paid jobs this year and then didn't act on it. Seven weeks into coaching, she was picking her top three tasks most days. She had shoots booked and a paid group job coming up.
+
 ## Why do evenings fail?
 
 **The capacity has been spent.** Not general tiredness. After a full day at work, most of us have little left for a hard start, and that is normal.

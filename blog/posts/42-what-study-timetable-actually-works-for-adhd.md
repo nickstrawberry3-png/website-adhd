@@ -41,6 +41,8 @@ Four parts, and it fits on one page.
 
 **A weekly review, fifteen minutes.** What got covered, what is weakest, what next week's focus is. This replaces the four-month timetable entirely, because you only ever plan a week.
 
+One client, a mature student, kept researching far beyond what each task needed. We started planning their next day the night before, in blocks for study, games and admin, each with a timer.
+
 | | Detailed timetable | What works |
 |---|---|---|
 | Planning horizon | The whole period | One week |

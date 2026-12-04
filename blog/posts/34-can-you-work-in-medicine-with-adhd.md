@@ -49,6 +49,8 @@ What is generally true: occupational health is usually a better first conversati
 
 Adjustments that people find useful include protected documentation time, written rather than verbal handover of non-urgent tasks, and more predictable shift patterns. None of those require anyone to think you are less capable.
 
+I know why that one helps. When I worked on the ward, a nurse would give me around 30 different tasks at once. I struggled to remember them all and put them in the right order. I could force my way through it, but it felt like a waste of my time and energy.
+
 ## What should I actually change?
 
 | Difficulty | What helps |

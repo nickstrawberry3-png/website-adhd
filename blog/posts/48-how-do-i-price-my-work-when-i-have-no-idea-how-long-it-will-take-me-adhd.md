@@ -53,6 +53,8 @@ A separate problem, and the answer is usually yes, raise them anyway.
 
 Being behind is often a volume problem. Fewer jobs at a higher price produces the same income with less to deliver, which is the most direct fix available to someone in this position.
 
+One client who runs her own beauty business worked about 70 hours a week, seven days a week, often with less than 30 minutes of breaks. She raised her prices by €10 per client and cut her hours to 9 to 6, five days a week.
+
 Raise the price for new inquiries only. You do not need to renegotiate existing work, and trying to is usually what stops people doing it at all.
 
 ## How do I quote confidently when I do not feel confident?

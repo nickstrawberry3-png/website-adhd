@@ -23,6 +23,8 @@ Because it compares outputs and ignores inputs.
 
 Two people send the same report. One opened the file and wrote it. The other spent four days not starting, one evening in panic, and arrived at the same document. The outputs match. The costs do not.
 
+This happened to me at medical school. In my end-of-placement exam, my supervisor asked me to take a quick 7-minute history from a patient. I finished an hour later.
+
 You know your cost and you cannot see theirs. So the comparison always runs in one direction, and it always loses.
 
 This is the same mechanism as feeling like a fraud when praised, pointed outward instead of inward.

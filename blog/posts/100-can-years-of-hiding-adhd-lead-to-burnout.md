@@ -64,6 +64,8 @@ It spots the loop during the day and stops it before the crash. It's two short c
 
 The goal isn't to work less forever. It's to stop the big push before it turns into a crash.
 
+I know this from my own life. After a long night shift as a doctor, sleep deprived and low, I had the first panic attack of my life. My heart pounded and I felt like I was about to die, so I called my mom in tears. Soon after, I quit my job.
+
 ## Do I have to stop hiding my ADHD?
 
 No. Hiding is a choice we make for good reasons, and telling people has its own risks. In a review of 21 studies, a diagnosis helped others understand, but also exposed people to stigma and hard choices about who to tell.

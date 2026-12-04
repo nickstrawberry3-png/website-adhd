@@ -19,6 +19,8 @@ This is general information, not medical advice, and not a substitute for treatm
 
 Almost every client we work with who exercises regularly reports the same thing: they can tell the difference on the days they have and the days they have not.
 
+I can too. At medical school, I lifted weights two or three times a week. When I missed it, it felt like ants were crawling all over my body.
+
 ## What does exercise actually do?
 
 Many of us get a small focus boost in the short time after a workout. How long it lasts isn't well studied, so test it on your own days. Some also sleep better that night, which matters more than the direct effect, since sleep is the foundation everything else runs on.

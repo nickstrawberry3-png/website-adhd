@@ -39,6 +39,8 @@ Then the pile develops its own weight. Opening the inbox means seeing three week
 
 **Five: fixed slot, twice a day, from now on.** Not continuously, not when you feel ready. Two fixed windows, outside your best hours.
 
+One retired client put off bills from companies she didn't know personally, sometimes for months. When her daily billing hour kept not happening, we found she was in meetings at that time every day. The time slot was the problem, not avoidance.
+
 | | What we do | What works |
 |---|---|---|
 | The old pile | Plan to read it all | Archive it unread |

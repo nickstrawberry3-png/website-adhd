@@ -44,6 +44,8 @@ Write tomorrow's Step Zero before you stop each day. Then the next session start
 
 Because a check-in puts back the structure the job or the boss used to give. The team behind one of the main CBT programs for adult ADHD say, from their clinic work, that weekly sessions work best. When they met every other week, clients said they forgot what to practice in between.
 
+One client who does photography on the side set a goal of three paid jobs this year, then didn't act on it. Seven weeks into coaching, she was picking her top three tasks most days, had shoots booked and had a paid group job coming up.
+
 Your check-in can be a friend, a partner, a group or a coach. Pick a fixed time each week. Say what you did, what got in the way, and your Step Zero for next week. Many of us say working next to someone else, called body doubling, helps us start too. Nobody has tested it in a controlled trial yet, so treat it as a practical tip.
 
 ## How do I pick one idea and stay with it?

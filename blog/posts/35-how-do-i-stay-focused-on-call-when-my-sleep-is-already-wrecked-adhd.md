@@ -25,6 +25,8 @@ Not clinical knowledge. That holds up longer than people expect.
 
 What goes is holding several things at once. The three jobs you were about to do, the result you were waiting for, the thing the nurse told you in the corridor. With ADHD that capacity is limited on a good day. On four hours of sleep it is not there at all.
 
+When I worked on the ward, a nurse would give me around 30 different tasks at once. I struggled to remember them all and put them in the right order. I could force my way through it, but it felt like a waste of my time and energy.
+
 So the strategy is not to focus harder. It is to stop relying on memory.
 
 ## What to do instead

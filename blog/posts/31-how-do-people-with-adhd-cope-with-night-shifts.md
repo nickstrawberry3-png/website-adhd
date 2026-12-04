@@ -19,6 +19,8 @@ This is general information, not medical advice. Shift work affects health in wa
 
 Most shift work advice is written for people whose attention holds steady when they are tired. With ADHD it does not. Everything that was already difficult, starting, prioritizing, remembering, gets harder in the second half of a night shift, and the usual advice to just be disciplined about sleep does not touch it.
 
+I worked night shifts as a doctor. After one long night shift, sleep deprived and low, I had the first panic attack of my life. My heart pounded and I felt like I was about to die, so I called my mom in tears. Soon after, I quit my job.
+
 ## Why are night shifts harder with ADHD?
 
 Three things stack up.

@@ -57,6 +57,8 @@ So the rule that matters is to keep doing the work. Not to feel fine. Just to ke
 
 It often is, partly. The reaction makes that harder to use, because it turns a specific comment about one piece of work into a verdict on you.
 
+I had one of these at medical school. In my end-of-placement exam, my supervisor asked me to take a quick 7-minute history from a patient and then left the room. I finished an hour later. When the patient left, he told me I really needed to work on my communication skills.
+
 Separating them helps. Write down what was said, then write what you would change next time. One or two lines. That converts it into a task, and tasks are much easier to carry than verdicts.
 
 ## FAQ

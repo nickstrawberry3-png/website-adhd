@@ -25,6 +25,8 @@ Because you have information they do not.
 
 They see a delivered project. You saw three weeks of avoidance, two nights of panic, and a thing finished at the last possible hour. Both of those are true, and only one of them is visible.
 
+People see that I am a doctor. They don't see that my general knowledge has always been poor, or that things only stick when I sit down and memorize them on purpose. When I explain my ADHD struggles, they often say, "You're a doctor, it can't be that bad."
+
 So the compliment feels like it was given to a version of you that does not exist. It was not. It was given to work that was genuinely good. The two things simply came at a cost nobody else can see.
 
 ## Why doesn't the evidence help?

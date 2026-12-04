@@ -37,6 +37,8 @@ There is also a transition problem. Getting home means stopping one mode and sta
 
 **Make the weekend a bonus, not the plan.** If it happens, excellent. If it does not, the week still worked. This single change is what stops the whole plan collapsing.
 
+One client, a mature student, kept researching far beyond what each task needed. We started planning their next day the night before, in blocks for study, games and admin, each with a timer. Their sleep and wake times improved too.
+
 | | Usual plan | What works |
 |---|---|---|
 | Weekday | Nothing, too tired | 20 to 30 minutes, fixed |

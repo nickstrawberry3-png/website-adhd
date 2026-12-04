@@ -49,6 +49,8 @@ None of that is a cash flow problem. It is a starting problem that produces a ca
 
 **Have someone else see the list.** A bookkeeper, an assistant, a partner. The thing payroll has that the others lack is someone noticing.
 
+One retired client put off bills from companies she didn't know personally, sometimes for months. When her daily billing hour kept not happening, we found she was in meetings at that time every day. The time slot was the problem, not avoidance.
+
 | | Payroll | Everything else | Make it like payroll |
 |---|---|---|---|
 | Date | Fixed | Whenever | Fixed slot |

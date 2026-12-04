@@ -45,6 +45,8 @@ So the first step is deciding what would actually help. Not in general, for your
 
 Notice that every one of these is a reasonable operational request that any employer might grant to anyone.
 
+One of mine was a space of my own. At medical school, I got my own library room through my university's disability service. It was one of the things that got me through six years with no ADHD medication.
+
 ## Do I have to disclose?
 
 Generally not, in most places, unless there is a specific safety requirement in your role. And many of the adjustments above can be requested without naming anything.

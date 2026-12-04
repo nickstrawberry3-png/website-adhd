@@ -54,6 +54,8 @@ There is also the dread factor. Active study tells you how much you do not know,
 
 **Keep the sessions short.** Active study is tiring in a way passive study is not. Twenty focused minutes of retrieval is worth more than two hours of reading.
 
+This is part of how I got through six years of medical school with no ADHD medication. I did flashcards every day. I also reviewed my notes straight after class, because otherwise everything was gone.
+
 ## But passive study feels like it is working
 
 That is the trap, and it is worth naming because recognizing it is most of the fix.

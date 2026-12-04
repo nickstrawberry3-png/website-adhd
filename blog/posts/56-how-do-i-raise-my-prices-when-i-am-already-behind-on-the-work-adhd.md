@@ -25,6 +25,8 @@ Because a backlog is usually a volume problem wearing a delivery problem's cloth
 
 If you are behind on twelve jobs at one price, you would be on time with seven at a higher one, for the same money. That is not a trick. It is the only lever most service businesses have that works immediately.
 
+One client who runs her own beauty business was working about 70 hours a week, seven days a week. She raised her prices by €10 per client and cut her hours to 9 to 6, five days a week.
+
 It also changes the kind of client you get. Higher prices tend to bring people who are clearer about what they want and less likely to generate the small chaotic work that eats time.
 
 | | Stay cheap and catch up | Raise prices |
@@ -41,7 +43,7 @@ Leave them. You do not need to renegotiate existing work, and trying to is usual
 
 New inquiries only. Then the existing clients move to the new price at their next project, or they do not, and you have stopped depending on them either way.
 
-One client raised her prices and her clients accepted it. That is the common outcome and it is almost always less dramatic than the version people imagine.
+The beauty business owner I mentioned raised her prices, and her clients accepted it. That is the common outcome and it is almost always less dramatic than the version people imagine.
 
 ## How do I actually say it?
 

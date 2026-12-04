@@ -39,6 +39,8 @@ None of those are solved by counting days.
 
 **One person who notices.** The thing most habit advice leaves out and the thing that matters most here. A habit with someone asking about it behaves completely differently from the same habit with nobody watching.
 
+One self-employed consultant I coached cut her Instagram time from 14 hours a day to 3. She also started leading parts of her exam study group, which she had always been too shy to do. She told me she now sets goals and keeps them.
+
 **Permission to miss days.** Not as indulgence. Because the belief that one missed day ruins the run is what turns a missed day into a missed month.
 
 | | What usually happens | What holds |

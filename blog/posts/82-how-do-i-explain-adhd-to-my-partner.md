@@ -59,6 +59,8 @@ A sentence that lands: at work there is always someone waiting, and at home ther
 
 It happens, and arguing about the diagnosis rarely goes anywhere.
 
+I know this one well. When I explain my ADHD struggles, people often say, "You're a doctor, it can't be that bad." That reply always made me feel like nobody believed me.
+
 Drop the label and talk about the pattern instead. I cannot start things nobody is waiting for, so I am putting a time on them and telling you when, is a complete and workable conversation that requires nobody to agree about anything medical.
 
 The changes will do more to convince them than the explanation would have.
