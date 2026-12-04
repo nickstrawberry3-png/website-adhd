@@ -41,13 +41,13 @@ People are consistently surprised by this list. Do it before you prepare anythin
 | How it is described | Vaguely, as struggling | Narrowly, as a specific gap |
 | The fix | Will try harder | Already in place, with dates |
 | Your delivery record | From memory, underestimated | Written list, specific |
-| Tone | Apologising | Reporting |
+| Tone | Apologizing | Reporting |
 
 ## Should I mention ADHD?
 
 Only if there is a specific adjustment attached. Naming a diagnosis in a review, with no ask, tends to be received as an explanation for why the problem will continue.
 
-If you want an adjustment, the better route is usually occupational health before the review, so what arrives at the review is a recommendation rather than a disclosure. That takes time, which is a reason to start before you are in trouble.
+If you want an accommodation, ask HR before the review (in the UK, occupational health), so what arrives at the review is an agreed change rather than a surprise. That takes time, which is a reason to start before you are in trouble.
 
 ## What if the review goes badly anyway?
 
@@ -57,8 +57,8 @@ Then get one person checking on you, inside or outside work. The gap between kno
 
 ## FAQ
 
-**Should I apologise?**
-Once, briefly, if something genuinely went wrong. Repeated apologising takes over the conversation and leaves no room for the plan.
+**Should I apologize?**
+Once, briefly, if something genuinely went wrong. Repeated apologizing takes over the conversation and leaves no room for the plan.
 
 **What if I disagree with the feedback?**
 Ask for the specific examples behind it. Disagreeing in general goes badly, disagreeing with a specific example you can address goes fine.

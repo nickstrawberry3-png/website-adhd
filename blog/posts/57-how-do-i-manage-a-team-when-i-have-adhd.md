@@ -23,7 +23,7 @@ The good news is that a team is a structure, and structure is what you have been
 
 **Follow-up.** You ask for something, and three weeks later nobody has checked. The asking is easy and the remembering is not.
 
-**Consistency.** Intense attention for a fortnight, then nothing for a month, which the team experiences as unpredictability.
+**Consistency.** Intense attention for two weeks, then nothing for a month, which the team experiences as unpredictability.
 
 **Holding several threads.** What you asked each person, what is outstanding, what you promised to come back on.
 
@@ -37,14 +37,14 @@ The good news is that a team is a structure, and structure is what you have been
 
 **Let them chase you.** Tell your team explicitly that if they are waiting on you, they should ask again. Most people will not do this unless given permission, and your approvals are the most common bottleneck.
 
-**Decide once, write it down.** Verbal decisions get forgotten and then reversed, which is the single most destabilising thing for a team. Writing it down protects them from your inconsistency.
+**Decide once, write it down.** Verbal decisions get forgotten and then reversed, which is the single most destabilizing thing for a team. Writing it down protects them from your inconsistency.
 
-**Protect your Golden Window from management.** Meetings and approvals in the afternoon, your own work in the morning. Otherwise the team absorbs all your best hours and your own work never happens.
+**Protect your Golden Window from management.** Meetings and approvals outside your best hours, your own work inside them. For many of us with ADHD, that is not first thing in the morning. Otherwise the team absorbs all your best hours and your own work never happens.
 
 | | Where it goes wrong | What to do |
 |---|---|---|
 | Follow-up | Remembered, then forgotten | A shared written list |
-| Check-ins | Long, infrequent, cancelled | Fifteen minutes, weekly, fixed |
+| Check-ins | Long, infrequent, canceled | Fifteen minutes, weekly, fixed |
 | Bottleneck | Waiting on your approval | They have permission to chase |
 | Decisions | Verbal, later reversed | Written at the time |
 | Your own work | Whatever is left | Protected hours before meetings |
@@ -58,7 +58,7 @@ What matters more than disclosure is the changes being visible. A manager whose 
 ## FAQ
 
 **Am I a bad manager because of this?**
-Not inherently. The common strengths, crisis handling, idea generation, reading people, are real. The weak points are follow-through and consistency, and both are fixable with structure.
+Not inherently. Many of us with ADHD say we are good in a crisis and full of ideas, and those strengths are worth using. The weak points are follow-through and consistency, and both are fixable with structure. The weak points are follow-through and consistency, and both are fixable with structure.
 
 **What if I keep being the bottleneck?**
 Reduce what needs your approval. A lot of it does not, and deciding that once removes the recurring problem.

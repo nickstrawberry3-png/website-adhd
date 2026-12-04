@@ -26,11 +26,11 @@ This post covers what each one actually is. If your question is which one you ne
 | Regulated | Yes, licensed and accountable to a body | No, anyone can use the title |
 | Training | Formal, lengthy, supervised | Varies enormously, from substantial to none |
 | Can diagnose | Some can, depending on profession | No |
-| Can prescribe | No, that is a doctor | No |
+| Can prescribe | Usually no. That is mostly doctors and nurse practitioners | No |
 | Main focus | Mental health, past experience, patterns of thinking | Energy, systems, starting, finishing, accountability |
 | Timeframe discussed | Often the past and present | This week and next |
 | Between sessions | Usually nothing | Usually check-ins |
-| Typical length | Open-ended or a set course | A fixed programme, often 8 to 16 weeks |
+| Typical length | Open-ended or a set course | A fixed program, often 8 to 16 weeks |
 | Confidentiality | Bound by professional codes | Depends entirely on the individual |
 
 The regulation row is the most important one and the least discussed. Therapy is a protected activity with professional accountability behind it. Coaching is not, which means the quality range is enormous and the responsibility for checking sits with you.

@@ -3,7 +3,7 @@ title: "Why do I study for hours and remember nothing?"
 slug: why-do-i-study-for-hours-and-remember-nothing-adhd
 post_number: 40
 segment: study
-summary: "Because reading and highlighting feel like studying and produce almost no recall. The method that works is uncomfortable: close the book and try to retrieve the material from memory. If a study session feels easy and pleasant, it is probably not doing much."
+summary: "Because reading and highlighting feel like studying but do much less for memory than testing yourself. The method that works is uncomfortable: close the book and try to retrieve the material from memory. If a study session feels easy and pleasant, it is probably not doing much."
 publish_date: 2026-12-17
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -44,7 +44,7 @@ There is also the dread factor. Active study tells you how much you do not know,
 
 ## What should a session actually look like?
 
-**Start with questions, not with reading.** Even on a topic you have not covered. Getting things wrong first makes the subsequent reading stick far better than reading first.
+**Start with questions, not with reading.** Even on a topic you have not covered. Trying questions first, even if you get them wrong, helps the reading that follows stick better.
 
 **Write from memory.** Close everything, write what you know about the topic on a blank page, then check. The gaps on that page are your revision list.
 
@@ -56,14 +56,14 @@ There is also the dread factor. Active study tells you how much you do not know,
 
 ## But passive study feels like it is working
 
-That is the trap, and it is worth naming because recognising it is most of the fix.
+That is the trap, and it is worth naming because recognizing it is most of the fix.
 
 The feeling of fluency while reading is not evidence of memory. It is evidence that the words are in front of you. The test of whether you know something is whether you can produce it without the page, and that is the only test that matters in an exam.
 
 ## FAQ
 
 **Are flashcards good for ADHD?**
-Yes, when used for retrieval rather than as something to read. The question side must actually be answered before flipping.
+Usually, yes, when used for retrieval rather than as something to read. Answer the question side before you flip it, and keep the sets small.
 
 **How many times do I need to see something to remember it?**
 Fewer times, spaced apart, with retrieval each time, beats many times in one sitting. The spacing matters more than the total.

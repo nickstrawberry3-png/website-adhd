@@ -50,7 +50,7 @@ What a reasonable coach should do is notice when something is a medical question
 
 Worth addressing because it comes up often, and the common explanation is not always the right one.
 
-What frequently happens is that the improvement gets used to take on more. The person pushes harder than before and arrives at the same exhaustion from a higher starting point. That is the Burnout Loop with a faster engine. The medication did its job, and the pattern underneath it was never addressed.
+One pattern we often see in coaching: the boost gets used to take on more. We push harder than before and end up just as tired, from a higher starting point. That is the Burnout Loop with a faster engine. The medication did its job, and the pattern underneath it was never addressed.
 
 Some people do need a review of dose or drug, which is a conversation for the person prescribing it, not for a blog.
 

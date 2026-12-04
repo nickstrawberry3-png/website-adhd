@@ -86,7 +86,7 @@ Send one line today with no commitment attached. The silence is doing more damag
 ## Read next
 
 - [Should I tell my team or my clients I have ADHD?](/blog/should-i-tell-my-team-or-my-clients-i-have-adhd)
-- [How do I know if I have ADHD or if I'm just disorganised?](/blog/how-do-i-know-if-i-have-adhd-or-if-im-just-disorganised)
+- [How do I know if I have ADHD or if I'm just disorganized?](/blog/how-do-i-know-if-i-have-adhd-or-if-im-just-disorganised)
 
 ---
 

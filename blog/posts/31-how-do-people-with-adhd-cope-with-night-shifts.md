@@ -17,17 +17,17 @@ image: p15.webp
 
 This is general information, not medical advice. Shift work affects health in ways worth discussing with your own doctor, particularly if you are on medication.
 
-Most shift work advice is written for people whose attention holds steady when they are tired. With ADHD it does not. Everything that was already difficult, starting, prioritising, remembering, gets harder in the second half of a night shift, and the usual advice to just be disciplined about sleep does not touch it.
+Most shift work advice is written for people whose attention holds steady when they are tired. With ADHD it does not. Everything that was already difficult, starting, prioritizing, remembering, gets harder in the second half of a night shift, and the usual advice to just be disciplined about sleep does not touch it.
 
 ## Why are night shifts harder with ADHD?
 
 Three things stack up.
 
-**The body clock stops being an anchor.** Sleep consistency is one of the biggest inputs to ADHD symptoms, and rotating shifts remove it by design. This is not a failure of effort.
+**The body clock stops being an anchor.** Adults with ADHD often have a later body clock and more sleep problems, and rotating shifts make a steady sleep pattern very hard. This is not a failure of effort.
 
-**Medication timing gets complicated.** A drug designed around a daytime working pattern does not map onto a night rota, and most people end up guessing. That guessing is a conversation for your prescriber, not something to solve alone.
+**Medication timing gets complicated.** A drug designed around a daytime working pattern does not map onto a night schedule, and most people end up guessing. That guessing is a conversation for your prescriber, not something to solve alone.
 
-**The quiet hours are the worst hours.** Between about 3am and 6am there is less happening, fewer people, and less external pull. That is precisely when an ADHD brain has least to run on, and when documentation and admin tend to pile up.
+**The quiet hours are the worst hours.** Between about 3am and 6am, everyone's body clock is at its lowest. With ADHD, the quiet and lack of outside pull make it even harder., and when documentation and admin tend to pile up.
 
 ## What actually helps?
 
@@ -35,7 +35,7 @@ Three things stack up.
 
 **Control light at both ends.** Bright light early in the shift, dark glasses or minimal light on the journey home, blackout at home. Light is the strongest lever you have over the body clock and it costs nothing.
 
-**Front-load the demanding work.** Notes, checks, anything needing judgement, into the first half of the shift where possible. Leave the mechanical tasks for the hours when your attention is worst.
+**Front-load the demanding work.** Notes, checks, anything needing judgment, into the first half of the shift where possible. Leave the mechanical tasks for the hours when your attention is worst.
 
 **Write as you go, not at the end.** Covered properly in the documentation post, and it matters most on nights, because the end of a night shift is the lowest-capacity moment of the week.
 
@@ -57,7 +57,7 @@ A reasonable rule is to stop caffeine at least six hours before your anchor slee
 
 Worth raising with your own doctor if you are falling asleep driving home, if you are sleeping badly on your days off too, or if your medication timing has never been discussed in the context of shift work. All three are common and all three are fixable.
 
-Worth raising with occupational health if the rota pattern itself is the problem. Some rotas are far harder than others, and a request for a more forward-rotating pattern is a reasonable one to make.
+Worth raising with occupational health if the shift pattern itself is the problem. Some shift patterns are far harder than others, and a request for a more forward-rotating pattern is a reasonable one to make.
 
 ## FAQ
 
@@ -68,10 +68,10 @@ Many people do, including plenty of nurses and doctors. It is harder, and it nee
 Only with your prescriber. Timing around shift work is a known question and worth asking rather than adjusting yourself.
 
 **Why do I make more mistakes at the end of a night shift?**
-Attention and working memory both drop with sleep pressure, and both are already the weak points. Front-loading the work that needs judgement is the main defence.
+Attention and working memory both drop with sleep pressure, and both are already the weak points. Front-loading the work that needs judgment is the main defense.
 
 **Are rotating shifts worse than permanent nights?**
-Often, yes, because rotation removes the consistency that symptoms seem to respond to. Permanent nights at least allow one stable pattern.
+It is not clear. Rotating shifts tend to hurt sleep more, but most people on permanent nights never fully adjust either.
 
 ## Read next
 
@@ -80,8 +80,8 @@ Often, yes, because rotation removes the consistency that symptoms seem to respo
 
 ---
 
-**If the rota is the thing taking you apart, there are changes that make it survivable.**
+**If the shift pattern is the thing taking you apart, there are changes that make it survivable.**
 
-Book a free Focus Audit. We will look at your actual rota and find what to protect first.
+Book a free Focus Audit. We will look at your actual shift pattern and find what to protect first.
 
 [Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=how-do-people-with-adhd-cope-with-night-shifts)

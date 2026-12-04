@@ -31,7 +31,7 @@ The job always gets done. The business does not. People read that as a lack of c
 
 Your employer has unintentionally built an excellent ADHD support system. The side business has none of it, and it is also competing for the capacity the job has already used.
 
-That is why the evenings do not work. Not because you are tired in general, but because the specific resource the business needs was spent by five.
+That is why the evenings do not work. You are tired by five, and the business needs your fresh hours, not your leftover ones.
 
 ## What actually works
 
@@ -77,7 +77,7 @@ Yes, slowly, if the weekly unit is consistent. It is not realistic in the bursts
 
 ## Read next
 
-- [Why do I start a new project every time the current one gets boring?](/blog/why-do-i-start-a-new-project-every-time-the-current-one-gets-boring-adhd)
+- [How do I stop starting new projects before I finish the old ones?](/blog/how-do-i-stop-starting-new-projects-before-i-finish-the-old-ones-adhd)
 - [How do I pick one idea and stay with it?](/blog/how-do-i-pick-one-idea-and-stay-with-it-adhd)
 
 ---

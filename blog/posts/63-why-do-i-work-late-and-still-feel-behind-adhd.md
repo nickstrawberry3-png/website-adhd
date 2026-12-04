@@ -45,7 +45,7 @@ Then you go home late, sleep less, and start the next day with less, which makes
 
 **Three things for the week, not twenty-one.** Decided at a weekly review. Everything else is secondary by definition.
 
-**Set a stop time and keep it.** Counterintuitive, and it works. A hard stop forces the prioritising that an open-ended day never requires.
+**Set a stop time and keep it.** Counterintuitive, and it works. A hard stop forces the prioritizing that an open-ended day never requires.
 
 | | What the long day looks like | What to do |
 |---|---|---|
@@ -70,7 +70,7 @@ Occasionally, for a genuine deadline. As a pattern it produces less work, not mo
 Because the deadline is real and proximate. That is the mechanism to replicate with smaller pressure points, not with longer days.
 
 **Should I come in early instead?**
-Often better, because your capacity is higher and nobody is asking you for things yet. Worth testing for a fortnight.
+Sometimes. Nobody is asking you for things yet. But many of us with ADHD are night owls, so test it for two weeks before you decide. Worth testing for two weeks.
 
 **How do I say no to requests?**
 Usually you are saying later, with a specific time. Thursday afternoon is accepted far more often than people expect.

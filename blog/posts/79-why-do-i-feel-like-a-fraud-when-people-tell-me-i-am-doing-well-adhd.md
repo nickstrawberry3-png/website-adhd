@@ -56,11 +56,11 @@ The error is in the conclusion. Difficult does not mean fraudulent. A result tha
 
 **Keep the Proof List and read it on bad days.** Not as a mood exercise. As evidence.
 
-**Tell someone when you finish things.** Completion often produces very little internal reward with ADHD, so the signal has to come from outside.
+**Tell someone when you finish things.** For many of us, finishing something can feel flat, so the win has to come from outside.
 
 **Separate the process from the outcome.** You are allowed to think your process needs work and your work is good. Most people in this position collapse the two.
 
-**Stop benchmarking against your best week.** The week you were hyperfocused and producing at four times normal rate was not sustainable and is not your baseline.
+**Stop benchmarking against your best week.** The week you were hyperfocused and getting loads done was not sustainable and is not your baseline.
 
 ## FAQ
 
@@ -78,8 +78,8 @@ It can occur alongside it. If very little feels rewarding, not just your own ach
 
 ## Read next
 
-- [How do I stop apologising for being late?](/blog/how-do-i-stop-apologising-for-being-late-adhd)
-- [Why do I take feedback so personally?](/blog/why-do-i-take-feedback-so-personally-adhd)
+- [How do I stop apologizing for being late?](/blog/how-do-i-stop-apologising-for-being-late-adhd)
+- [Why does one piece of criticism wreck my whole day?](/blog/why-does-one-piece-of-criticism-wreck-my-whole-day-adhd)
 
 ---
 

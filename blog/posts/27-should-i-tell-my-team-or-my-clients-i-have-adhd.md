@@ -4,7 +4,7 @@ slug: should-i-tell-my-team-or-my-clients-i-have-adhd
 post_number: 27
 stage: finish
 tool: ""
-summary: "Usually no for clients, sometimes yes for a manager, and it depends heavily on the person rather than the policy. Disclose when you want something specific that disclosure unlocks, like an adjustment. Do not disclose as an explanation for work that is late, because it lands as an excuse even when it is not one."
+summary: "Usually no for clients, sometimes yes for a manager, and it depends heavily on the person rather than the policy. Tell people when you want something specific, like an accommodation (a change at work). Do not disclose as an explanation for work that is late, because it lands as an excuse even when it is not one."
 publish_date: 2026-12-11
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
@@ -39,7 +39,7 @@ Worth doing when you have a specific adjustment in mind and a manager who has ha
 
 Worth more caution when you have no specific ask, or when your workplace has a record of treating these things badly. Disclosure cannot be undone.
 
-Worth raising with occupational health instead, where your employer has one, if you want an assessment without it going straight to your line manager. How much they pass on varies, so ask before you say anything.
+Worth raising with occupational health instead, where your employer has one, if you want an assessment without it going straight to your manager. How much they pass on varies, so ask before you say anything.
 
 ## Should I tell clients?
 

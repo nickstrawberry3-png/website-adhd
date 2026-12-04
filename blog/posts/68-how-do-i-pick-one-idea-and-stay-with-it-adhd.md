@@ -73,7 +73,7 @@ Finish or kill two. Not pause, kill, in writing, so they stop taking up attentio
 
 ## Read next
 
-- [Why do I start a new project every time the current one gets boring?](/blog/why-do-i-start-a-new-project-every-time-the-current-one-gets-boring-adhd)
+- [How do I stop starting new projects before I finish the old ones?](/blog/how-do-i-stop-starting-new-projects-before-i-finish-the-old-ones-adhd)
 - [How do I work on my own thing after a full day at work?](/blog/how-do-i-work-on-my-own-thing-after-a-full-day-at-work-adhd)
 
 ---

@@ -15,7 +15,7 @@ image: p13.webp
 > **Quick answer:** Because growth is produced by a push, and the push is followed by a crash. The good period uses energy you did not have, the crash takes the following weeks, and by the time you recover the momentum has gone. It is the Burnout Loop with revenue attached, and it is predictable enough to plan around.
 
 
-The pattern repeats so reliably that owners often describe it as a ceiling. Things pick up, a good month or two, more enquiries than usual. Then something gives, and three months later the business is back where it was.
+The pattern repeats so reliably that owners often describe it as a ceiling. Things pick up, a good month or two, more inquiries than usual. Then something gives, and three months later the business is back where it was.
 
 People read this as a limit on their ability. It is usually a limit on how they are generating the growth.
 

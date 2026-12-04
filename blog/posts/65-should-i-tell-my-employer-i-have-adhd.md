@@ -3,7 +3,7 @@ title: "Should I tell my employer I have ADHD?"
 slug: should-i-tell-my-employer-i-have-adhd
 post_number: 65
 segment: corporate
-summary: "Only when something specific depends on it. Disclose to get an adjustment, not to explain a problem, because an explanation without a change tends to be heard as a prediction that it will continue. Occupational health is usually the safer first conversation, and disclosure cannot be undone."
+summary: "Only when something specific depends on it. Disclose to get an adjustment, not to explain a problem, because an explanation without a change tends to be heard as a prediction that it will continue. In the UK, occupational health is usually the safer first conversation. In the US, HR usually handles accommodation requests, so ask them first who will see your details. Either way, disclosure cannot be undone."
 publish_date: 2027-01-11
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -33,7 +33,7 @@ The first is usually worth doing. The second rarely is, and it is the one people
 
 **Your manager, if you have a specific ask and reasonable grounds to expect it to go well.** Lead with the change, not the condition. Many adjustments need no disclosure at all.
 
-**HR, usually last.** Depends entirely on the organisation.
+**HR, usually last.** Depends entirely on the organization.
 
 **A union or professional body, first, if you are unsure.** They see this regularly and will know the local picture, and the conversation costs you nothing.
 

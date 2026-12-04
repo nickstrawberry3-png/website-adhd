@@ -21,9 +21,9 @@ It happens twice. Then it stops, and the stopping gets interpreted as not wantin
 
 ## Why do evenings fail?
 
-**The capacity has been spent.** Not general tiredness. The specific resource that starting a task requires has been used at work, and it does not replenish by seven.
+**The capacity has been spent.** Not general tiredness. After a full day at work, most of us have little left for a hard start, and that is normal.
 
-**Getting home is a transition.** Stopping one mode and starting another costs more with ADHD than either mode does. Once you have sat down at home, the cost roughly doubles.
+**Getting home is a transition.** Stopping one mode and starting another costs more with ADHD than either mode does. Once you have sat down at home, getting going again is much harder.
 
 **Nothing is waiting.** Your own thing has no deadline and nobody expecting it, which is already the hardest shape of task, now attempted at the worst time of day.
 
@@ -55,7 +55,7 @@ Then take the floor down to five minutes rather than skipping. Open the file, do
 
 The reason this matters is not output. It is that an unbroken run is far easier to continue than a restarted one, and the restart is where most side projects die.
 
-## Should I use annual leave for it?
+## Should I use time off for it?
 
 It works well, with one caveat. A full day off for your own project usually produces a drifting day unless it is structured, because it has the same shape as every other empty day.
 
@@ -64,7 +64,7 @@ Decide the three things the night before, start in your best hours, and tell som
 ## FAQ
 
 **Is it better to get up early instead?**
-For many people yes, because capacity is highest and nothing has interrupted you. Test it for two weeks before deciding.
+For some people yes, because nothing has interrupted you yet. Many of us with ADHD are night owls, though, so test it for two weeks before deciding. Test it for two weeks before deciding.
 
 **What if my job is physically exhausting?**
 Then weekday evenings are probably not available at all, and the weekend morning becomes the whole plan. That is workable.

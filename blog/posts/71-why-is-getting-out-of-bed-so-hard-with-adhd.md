@@ -55,7 +55,7 @@ Everyone finds mornings harder some days. What people describe here is different
 
 Then it is worth a conversation with your doctor, because several things that are not ADHD produce exactly this.
 
-Worth mentioning: sleeping a full night and waking unrefreshed, heavy snoring or pauses in breathing, restless legs in the evening, or this starting or worsening when a medication changed. Sleep apnoea, restless legs, thyroid problems and low iron can all cause mornings like this, as does perimenopause. All of them are worth investigating and most have straightforward treatments.
+Worth mentioning: sleeping a full night and waking unrefreshed, heavy snoring or pauses in breathing, restless legs in the evening, or this starting or worsening when a medication changed. Sleep apnea, restless legs, thyroid problems and low iron can all cause mornings like this, as does perimenopause. All of them are worth investigating and most have straightforward treatments.
 
 ## FAQ
 

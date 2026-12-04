@@ -14,7 +14,7 @@ image: p40.webp
 
 > **Quick answer:** Start with sleep and the first hour of the day, then put your own work in the hours when your energy is highest. For many women with ADHD over 40, sleep gets harder and pushing through stops working. If you feel tired all the time, see your doctor first to check for other causes.
 
-This is general information, not medical advice. Tiredness has many causes, so ask your GP whether other causes should be ruled out.
+This is general information, not medical advice. Tiredness has many causes, so ask your doctor whether other causes should be ruled out.
 
 Many of the women over 40 I work with say they have no energy by the time they get home. The day goes to work, family and everyone else, and our own work gets the last, most tired hour.
 
@@ -32,7 +32,7 @@ When energy drops, the usual answer is to push harder. That leads into the Burno
 
 ## How do I sleep better?
 
-The approach with the best evidence is CBT for insomnia, or CBT-I. It's a short, structured sleep programme, done with a therapist or an app, and your doctor can refer you. In one trial of 106 women aged 40 to 65 with insomnia and hot flushes, 6 phone sessions over 8 weeks helped 70% stop having insomnia, against 24% in the comparison group. In another trial in women after menopause, CBT-I worked better than general sleep tips and improved fatigue, energy and work.
+The approach with the best evidence is CBT for insomnia, or CBT-I. It's a short, structured sleep program, done with a therapist or an app, and your doctor can refer you. In one trial of 106 women aged 40 to 65 with insomnia and hot flushes, 6 phone sessions over 8 weeks helped 70% stop having insomnia, against 24% in the comparison group. In another trial in women after menopause, CBT-I worked better than general sleep tips and improved fatigue, energy and work.
 
 The core habits are simple:
 
@@ -96,12 +96,12 @@ It may help you fall asleep faster, but alcohol breaks up the second half of the
 Start with what you can keep up. The WHO advises strength training on 2 or more days a week, and Barkley suggests 20 to 30 minutes of exercise 3 to 4 times a week.
 
 **How long until I feel more energy?**
-It varies. In the CBT-I trial above, the programme ran over 8 weeks, so give new sleep habits at least that long before you judge them.
+It varies. In the CBT-I trial above, the program ran over 8 weeks, so give new sleep habits at least that long before you judge them.
 
 ## Read next
 
 - [Why am I exhausted on days I barely did anything?](/blog/why-am-i-exhausted-on-days-i-barely-did-anything-adhd)
-- [Why can't I fall asleep even when I am exhausted?](/blog/why-cant-i-fall-asleep-even-when-i-am-exhausted-adhd)
+- [How much sleep do people with ADHD need, and why is it so hard to get?](/blog/how-much-sleep-do-people-with-adhd-need-and-why-is-it-so-hard-to-get)
 - [How do I build a morning routine that survives a bad night's sleep?](/blog/how-do-i-build-a-morning-routine-that-survives-a-bad-nights-sleep-adhd)
 
 ---

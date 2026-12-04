@@ -15,7 +15,7 @@ image: p36.webp
 > **Quick answer:** Make the first action so small it is boring, and attach it to a time rather than a mood. Open the question bank and do one question. Not revise cardiology. Starting is the whole problem, and a session that must become two hours is a session you will keep postponing.
 
 
-There is a particular kind of day that everyone studying for a big exam knows. You clear the whole day for revision. You wake up early. And at four in the afternoon you have reorganised your notes, watched some videos, bought a new highlighter set, and done no actual revision.
+There is a particular kind of day that everyone studying for a big exam knows. You clear the whole day for revision. You wake up early. And at four in the afternoon you have reorganized your notes, watched some videos, bought a new highlighter set, and done no actual revision.
 
 The day was not wasted through laziness. It was spent avoiding the start.
 
@@ -23,7 +23,7 @@ The day was not wasted through laziness. It was spent avoiding the start.
 
 Four things are true at once, and all four work against you.
 
-**The consequence is months away.** An ADHD brain responds to proximity, not importance. An exam in April produces no pull in January.
+**The consequence is months away.** ADHD brains tend to pull harder toward what is close than toward what is important. An exam in April produces no pull in January.
 
 **There is no obvious first action.** Revise is not a task, it is a category. Facing a category rather than an action is what stalls people.
 
@@ -71,7 +71,7 @@ Pick the highest-yield topics, do active questions rather than reading, and tell
 ## FAQ
 
 **How long should a revision session be with ADHD?**
-Start at your Drift Point, which for most people on dry material is fifteen to twenty-five minutes. Two short blocks beat one long one you abandon.
+Start at your Drift Point. Time how long you last on dry material before your mind wanders, and stop there. Two short blocks beat one long one you abandon.
 
 **Should I study in the morning or evening?**
 Whichever you will actually do consistently. Consistency matters far more than the hour.

@@ -3,7 +3,7 @@ title: "Is it ADHD or menopause brain fog?"
 slug: is-it-adhd-or-menopause-brain-fog
 post_number: 97
 segment: women-40
-summary: "It can be either, or both. Menopause brain fog usually starts in your 40s or 50s, often with hot flushes, night sweats, poor sleep or period changes. ADHD symptoms usually go back to childhood. Both can bring poor focus and forgetfulness. Only a doctor can tell which it is, so track your symptoms and take them to your GP."
+summary: "It can be either, or both. Menopause brain fog usually starts in your 40s or 50s, often with hot flushes, night sweats, poor sleep or period changes. ADHD symptoms usually go back to childhood. Both can bring poor focus and forgetfulness. Only a doctor can tell which it is, so track your symptoms and take them to your doctor."
 publish_date: 2026-12-30
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -12,7 +12,7 @@ image: p39.webp
 ---
 # Is it ADHD or menopause brain fog?
 
-> **Quick answer:** It can be either, or both. Menopause brain fog usually starts in your 40s or 50s, often with hot flushes, night sweats, poor sleep or period changes. ADHD symptoms usually go back to childhood. Both can bring poor focus and forgetfulness. Only a doctor can tell which it is, so track your symptoms and take them to your GP.
+> **Quick answer:** It can be either, or both. Menopause brain fog usually starts in your 40s or 50s, often with hot flushes, night sweats, poor sleep or period changes. ADHD symptoms usually go back to childhood. Both can bring poor focus and forgetfulness. Only a doctor can tell which it is, so track your symptoms and take them to your doctor.
 
 This is general information, not medical advice. If you're worried about your memory, see your doctor.
 
@@ -20,7 +20,7 @@ Losing words mid-sentence, walking into a room and forgetting why, reading the s
 
 ## How common is brain fog in menopause?
 
-Very common. Studies suggest about two thirds of women report memory or concentration problems during the menopause transition. When women take memory tests, their scores may dip a little but usually stay in the normal range, even though daily life feels harder.
+Very common. Many women report memory or concentration problems during the menopause transition. In some studies it is most women. When women take memory tests, their scores may dip a little but usually stay in the normal range, even though daily life feels harder.
 
 Brain fog is linked to changing hormones, hot flushes and night sweats, poor sleep and mood. It's usually not dementia. Menopause brain fog tends to come and go, while dementia is more likely to get steadily worse and show up on tests. If you're worried, talk to a doctor.
 
@@ -31,7 +31,7 @@ The biggest clue is when it started. ADHD symptoms usually begin before age 12. 
 | Clue | More likely perimenopause | More likely ADHD |
 |---|---|---|
 | When it started | New, in your 40s or 50s | Goes back to childhood |
-| Other signs | Hot flushes, night sweats, period changes, joint aches | Lifelong trouble with starting, organising and time |
+| Other signs | Hot flushes, night sweats, period changes, joint aches | Lifelong trouble with starting, organizing and time |
 | Family | | ADHD often runs in families |
 | Common with both | Poor focus, brain fog, memory lapses, poor sleep, mood swings | Poor focus, brain fog, memory lapses, poor sleep, mood swings |
 
@@ -57,7 +57,7 @@ The one I start with is the Later Pad. It's one notepad that sits next to you wh
 
 On the medical side:
 
-- **Track for 2 months.** Each evening, rate focus, mood, energy and sleep from 0 to 3, and mark your period days. Take it to your GP.
+- **Track for 2 months.** Each evening, rate focus, mood, energy and sleep from 0 to 3, and mark your period days. Take it to your doctor.
 - **Don't expect a blood test.** For women over 45, UK guidance says doctors usually spot perimenopause from symptoms, not hormone tests.
 - **Ask about treatment.** UK guidance says doctors should offer HRT for hot flushes and night sweats, and may suggest menopause CBT for hot flushes, sleep problems and low mood. Talk to your doctor about what fits you.
 
@@ -92,13 +92,13 @@ No trials have tested HRT in women with ADHD at menopause yet. Talk to your doct
 It usually lifts after menopause. Perimenopause itself often lasts several years, sometimes up to 10.
 
 **Should I get my hormones tested?**
-For women over 45, UK guidance says perimenopause is usually spotted from symptoms, not blood tests. Ask your GP what fits your case.
+For women over 45, UK guidance says perimenopause is usually spotted from symptoms, not blood tests. Ask your doctor what fits your case.
 
 ## Read next
 
-- [What should I ask my GP about ADHD in my 40s?](/blog/what-should-i-ask-my-gp-about-adhd-in-my-40s)
+- [What should I ask my doctor about ADHD in my 40s?](/blog/what-should-i-ask-my-gp-about-adhd-in-my-40s)
 - [Why did my ADHD coping strategies stop working in my 40s?](/blog/why-did-my-adhd-coping-strategies-stop-working-in-my-40s)
-- [How do I know if I have ADHD or if I'm just disorganised?](/blog/how-do-i-know-if-i-have-adhd-or-if-im-just-disorganised)
+- [How do I know if I have ADHD or if I'm just disorganized?](/blog/how-do-i-know-if-i-have-adhd-or-if-im-just-disorganised)
 
 ---
 

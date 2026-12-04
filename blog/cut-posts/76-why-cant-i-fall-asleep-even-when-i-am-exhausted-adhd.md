@@ -63,7 +63,7 @@ And give the day an ending. Two minutes writing what got done and what is next. 
 
 Worth raising if you sleep a full night and wake unrefreshed, if you snore heavily or someone has noticed pauses in your breathing, if you have restless or uncomfortable legs in the evening, or if this started or worsened when a medication changed.
 
-Sleep apnoea, restless legs and thyroid problems all look like this, as does perimenopause. All of them are worth investigating and most have straightforward treatments.
+Sleep apnea, restless legs and thyroid problems all look like this, as does perimenopause. All of them are worth investigating and most have straightforward treatments.
 
 ## FAQ
 

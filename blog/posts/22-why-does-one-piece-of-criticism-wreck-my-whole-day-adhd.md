@@ -4,7 +4,7 @@ slug: why-does-one-piece-of-criticism-wreck-my-whole-day-adhd
 post_number: 22
 stage: finish
 tool: "Burnout Loop Breaker"
-summary: "Because rejection sensitivity is common with ADHD, and the reaction is immediate and physical rather than reasoned. Knowing it is disproportionate does not stop it. What helps is a plan you run in the first hour, before the reaction has finished making decisions for you."
+summary: "Many of us with ADHD say criticism hits fast and hard, often as a feeling in the body before any thinking. Knowing it is disproportionate does not stop it. What helps is a plan you run in the first hour, before the reaction has finished making decisions for you."
 publish_date: 2026-12-07
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
@@ -29,7 +29,7 @@ The important feature is speed. It arrives before any thinking happens, which is
 
 ## Why does it cost a whole day?
 
-Because it does not stay an emotion. It turns into behaviour.
+Because it does not stay an emotion. It turns into behavior.
 
 A VP we work with described handling it well externally, asking directly whether something was wrong, then spending the rest of the day monitoring and adjusting around that person. The external response was fine. The internal cost was most of her remaining energy.
 
@@ -43,7 +43,7 @@ A short routine for the first hour after it happens, because the first hour is w
 
 1. **Name it.** Say to yourself that this is the rejection reaction, not an assessment of the facts. Naming it does not remove it and does change what you do next.
 2. **Do not act for one hour.** No reply, no apology, no explanatory message, no asking someone whether they are annoyed. Most of the damage people do is in this hour.
-3. **Move.** Ten minutes of walking or anything physical. This shifts the body state faster than thinking does.
+3. **Move.** Ten minutes of walking or anything physical. It can help calm the body down.
 4. **Write the facts.** What was actually said, in their words. Not what you inferred. The gap between the two is usually large.
 5. **Pick one small task and finish it.** This matters more than it sounds. The reaction tells you that you are failing, and a finished thing is the only effective contradiction.
 
@@ -68,7 +68,7 @@ It is not in the formal diagnostic manuals. It is widely described clinically in
 Some people report it helps, some do not. Worth raising with your prescriber rather than acting on anything you read here.
 
 **Is this the same as being oversensitive?**
-No. The speed and physical intensity are different, and most people with it are highly aware that the reaction is out of proportion, which is not typical of general sensitivity.
+Not quite. Many people with ADHD describe it as fast and very physical, and they often know the reaction is too big while it is happening.
 
 **Should I tell people I react this way?**
 With people close to you, often helpful. In a workplace, depends entirely on the workplace.

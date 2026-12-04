@@ -3,7 +3,7 @@ title: "How do I ask for workplace adjustments for ADHD?"
 slug: how-do-i-ask-for-workplace-adjustments-for-adhd
 post_number: 62
 segment: corporate
-summary: "Lead with the specific change you want, not with the diagnosis. Many useful adjustments can be requested as a working preference with nothing disclosed at all. Where you do disclose, occupational health is usually a better first conversation than your line manager, and ask what they pass on before you say anything."
+summary: "Lead with the specific change you want, not with the diagnosis. Many useful adjustments can be requested as a working preference with nothing disclosed at all. If you do disclose, ask HR how requests are handled and who will see your medical details before you say anything. (In the UK, occupational health is often the best first step.)"
 publish_date: 2027-01-08
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -12,7 +12,7 @@ image: p19.webp
 ---
 # How do I ask for workplace adjustments for ADHD?
 
-> **Quick answer:** Lead with the specific change you want, not with the diagnosis. Many useful adjustments can be requested as a working preference with nothing disclosed at all. Where you do disclose, occupational health is usually a better first conversation than your line manager, and ask what they pass on before you say anything.
+> **Quick answer:** Lead with the specific change you want, not with the diagnosis. Many useful adjustments can be requested as a working preference with nothing disclosed at all. Where you do disclose, occupational health is usually a better first conversation than your manager, and ask what they pass on before you say anything.
 
 
 This is general information, not legal advice. Employment rights and duties vary a great deal by country, so check the position where you work, and a union or professional body is a useful first call.
@@ -66,7 +66,7 @@ Where you do want the protection that a formal adjustment carries, disclosure is
 ## FAQ
 
 **Can my employer refuse?**
-In many countries there is a duty to make reasonable adjustments where a condition qualifies as a disability, and what counts as reasonable varies. Local advice matters here.
+In the US, the ADA says employers with 15 or more staff must make reasonable changes for a disability (called accommodations), unless it would cause undue hardship. Other countries have their own rules. Local advice matters here.
 
 **Will it affect my career?**
 Honest answer, it depends on the employer, and that is worth weighing. Requesting operational changes without disclosure avoids most of this.

@@ -1,21 +1,21 @@
 ---
-title: "How do I stop apologising for being late?"
+title: "How do I stop apologizing for being late?"
 slug: how-do-i-stop-apologising-for-being-late-adhd
 post_number: 80
 segment: mind
-summary: "Stop trying to apologise better and start arriving earlier by changing the mechanism. Work backwards from the arrival time rather than forwards from when you leave, build in the step you always forget, and set the alarm for leaving rather than for the event."
+summary: "Stop trying to apologize better and start arriving earlier by changing the mechanism. Work backwards from the arrival time rather than forwards from when you leave, build in the step you always forget, and set the alarm for leaving rather than for the event."
 publish_date: 2027-01-20
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
 image: p35.webp
 ---
-# How do I stop apologising for being late?
+# How do I stop apologizing for being late?
 
-> **Quick answer:** Stop trying to apologise better and start arriving earlier by changing the mechanism. Work backwards from the arrival time rather than forwards from when you leave, build in the step you always forget, and set the alarm for leaving rather than for the event.
+> **Quick answer:** Stop trying to apologize better and start arriving earlier by changing the mechanism. Work backwards from the arrival time rather than forwards from when you leave, build in the step you always forget, and set the alarm for leaving rather than for the event.
 
 
-Chronic lateness is one of the most socially expensive parts of ADHD, because it reads as not caring about other people's time. For most of the people we work with, the opposite is true, and the apologising has become its own problem.
+Chronic lateness is one of the most socially expensive parts of ADHD, because it reads as not caring about other people's time. For most of the people we work with, the opposite is true, and the apologizing has become its own problem.
 
 ## Why does lateness happen when you left on time?
 
@@ -47,7 +47,7 @@ And the deadline problem: leaving at a time is not a deadline with any force unt
 | Buffer | None, or five minutes | Fifteen, with something to do |
 | The forgotten step | Remembered at the door | Written into the plan |
 
-## What about the apologising?
+## What about the apologizing?
 
 Shorten it, and let the change do the arguing.
 
@@ -78,7 +78,7 @@ Then say so early rather than arriving late with the explanation. A message sent
 ## Read next
 
 - [Why do I feel like a fraud when people tell me I am doing well?](/blog/why-do-i-feel-like-a-fraud-when-people-tell-me-i-am-doing-well-adhd)
-- [Why do I take feedback so personally?](/blog/why-do-i-take-feedback-so-personally-adhd)
+- [Why does one piece of criticism wreck my whole day?](/blog/why-does-one-piece-of-criticism-wreck-my-whole-day-adhd)
 
 ---
 

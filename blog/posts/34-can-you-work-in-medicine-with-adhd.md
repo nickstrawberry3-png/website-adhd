@@ -33,13 +33,13 @@ Four places, consistently.
 
 **Documentation.** The most common one by a long way, and the one that causes real problems with governance and with unpaid hours.
 
-**Administration outside clinical time.** Appraisal, revalidation, audits, rota requests, courses to book. Nothing is waiting, so nothing happens.
+**Administration outside clinical time.** License renewal, CME, audits, schedule requests, courses to book. Nothing is waiting, so nothing happens.
 
 **Exams.** Long periods of self-directed study with the consequence months away. This is close to the hardest possible shape of task for an ADHD brain.
 
 **The parts of the job with no external pull.** Any task where nobody notices for weeks.
 
-Notice that none of these are clinical competence. That distinction matters when people start worrying about whether they are safe to practise.
+Notice that none of these are clinical competence. That distinction matters when people start worrying about whether they are safe to practice.
 
 ## Should I tell my employer or regulator?
 
@@ -47,7 +47,7 @@ This varies enormously by country and profession, and it is worth getting the fa
 
 What is generally true: occupational health is usually a better first conversation than your direct manager, because they can assess and advise on adjustments without necessarily passing on the detail. Ask what they share before you tell them anything.
 
-Adjustments that people find useful include protected documentation time, written rather than verbal handover of non-urgent tasks, and more predictable rota patterns. None of those require anyone to think you are less capable.
+Adjustments that people find useful include protected documentation time, written rather than verbal handover of non-urgent tasks, and more predictable shift patterns. None of those require anyone to think you are less capable.
 
 ## What should I actually change?
 
@@ -64,10 +64,10 @@ The pattern underneath all of them is the same. The ward supplies structure and 
 ## FAQ
 
 **Will having ADHD stop me getting into medicine or nursing?**
-Under many healthcare regulators, no. The UK General Medical Council states plainly that a health condition does not itself mean there is a fitness to practise concern, and that where problems arise it is the behaviour and not the condition that causes them. Rules vary widely between countries, and some licensing boards and safety-critical industries do require disclosure of a diagnosis or a stimulant prescription regardless of impairment. Check your own regulator's published guidance.
+Under many healthcare regulators, no. The UK General Medical Council states plainly that a health condition does not itself mean there is a fitness to practice concern, and that where problems arise it is the behavior and not the condition that causes them. Rules vary widely between countries, and some licensing boards and safety-critical industries do require disclosure of a diagnosis or a stimulant prescription regardless of impairment. Check your own regulator's published guidance.
 
 **Is it safe to work clinically with ADHD?**
-The evidence does not support a blanket concern, and plenty of clinicians work safely with it. Where risk concentrates is fatigue and documentation, which are addressable.
+Having ADHD does not by itself make you unsafe, and plenty of clinicians work safely with it. Where risk concentrates is fatigue and documentation, which are addressable.
 
 **Should I get diagnosed if I suspect it?**
 That is your decision and worth taking to your own doctor. Many clinicians find the diagnosis useful mainly because they stop blaming their character.

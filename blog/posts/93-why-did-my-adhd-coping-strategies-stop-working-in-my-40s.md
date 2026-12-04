@@ -44,7 +44,7 @@ For some women, perimenopause adds to this. Scientists think estrogen helps the 
 
 ## Is it my ADHD getting worse, or something else?
 
-It can be ADHD, perimenopause, poor sleep, low mood, or a mix. Only a doctor can sort out which, so take your notes to your GP. One clue: ADHD traits usually go back to childhood, while perimenopause symptoms are new.
+It can be ADHD, perimenopause, poor sleep, low mood, or a mix. Only a doctor can sort out which, so take your notes to your doctor. One clue: ADHD traits usually go back to childhood, while perimenopause symptoms are new.
 
 ## What works instead?
 
@@ -60,7 +60,7 @@ One system covers all four gaps: the Sunday Reset. It's a weekly review that tak
 
 It replaces the old methods one by one. The plan sits on paper instead of in our head. A fixed time each week replaces the boss setting the pace, and the best hours stop us relying on late nights.
 
-Give it time. The team behind one of the main CBT programmes for adult ADHD asks clients to keep one calendar and task system for at least 3 months. In one study of new habits, missing a single day didn't set the habit back.
+Give it time. The team behind one of the main CBT programs for adult ADHD asks clients to keep one calendar and task system for at least 3 months. In one study of new habits, missing a single day didn't set the habit back.
 
 ## Sources
 

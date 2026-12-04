@@ -42,7 +42,7 @@ Write tomorrow's Step Zero before you stop each day. Then the next session start
 
 ## Why do I need a weekly check-in?
 
-Because a check-in puts back the structure the job or the boss used to give. The team behind one of the main CBT programmes for adult ADHD say, from their clinic work, that weekly sessions work best. When they met every other week, clients said they forgot what to practise in between.
+Because a check-in puts back the structure the job or the boss used to give. The team behind one of the main CBT programs for adult ADHD say, from their clinic work, that weekly sessions work best. When they met every other week, clients said they forgot what to practice in between.
 
 Your check-in can be a friend, a partner, a group or a coach. Pick a fixed time each week. Say what you did, what got in the way, and your Step Zero for next week. Many of us say working next to someone else, called body doubling, helps us start too. Nobody has tested it in a controlled trial yet, so treat it as a practical tip.
 
@@ -54,7 +54,7 @@ Keep a Later Pad for new ideas. When a new project idea arrives, it goes on the 
 
 ## How do I keep going when the excitement wears off?
 
-Expect the middle to be hard. The team behind one CBT programme for adult ADHD say, from their clinic work, that people rarely quit at the start. The middle can be the hardest part, when the work isn't new anymore and isn't a habit yet.
+Expect the middle to be hard. The team behind one CBT program for adult ADHD say, from their clinic work, that people rarely quit at the start. The middle can be the hardest part, when the work isn't new anymore and isn't a habit yet.
 
 Two things help here. First, a Proof List: write down each thing you finish as you finish it, so you can see the project moving. Second, know that habits take time. In one study, new daily habits took anywhere from 18 to 254 days to feel automatic, and missing a single day didn't set them back.
 

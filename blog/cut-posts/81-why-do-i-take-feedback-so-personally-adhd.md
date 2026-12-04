@@ -53,7 +53,7 @@ Separate the two. Write the specific point, then write the one thing you would d
 |---|---|---|
 | Scope | One comment becomes a verdict on you | Write the actual words down |
 | Timing | Act immediately | Wait an hour |
-| Response | Apologise at length, or avoid | One line, then keep working |
+| Response | Apologize at length, or avoid | One line, then keep working |
 | Use | Nothing learned, just damage | One specific change, written |
 
 ## FAQ
@@ -72,7 +72,7 @@ Depends on the manager. A more useful version is asking for feedback in writing,
 
 ## Read next
 
-- [How do I stop apologising for being late?](/blog/how-do-i-stop-apologising-for-being-late-adhd)
+- [How do I stop apologizing for being late?](/blog/how-do-i-stop-apologising-for-being-late-adhd)
 - [How do I explain ADHD to my partner?](/blog/how-do-i-explain-adhd-to-my-partner)
 
 ---

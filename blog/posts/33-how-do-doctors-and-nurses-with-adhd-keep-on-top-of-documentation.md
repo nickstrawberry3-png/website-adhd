@@ -25,7 +25,7 @@ Having worked in hospitals in the UK and Australia, I will say plainly that the 
 
 **It has no natural end.** A clinic list ends. Documentation expands to fill whatever is left, so it never produces the sense of being finished.
 
-**It competes with interruptions.** Every bleep, every question, every handover restarts the task, and restarting is the expensive part.
+**It competes with interruptions.** Every page, every question, every handover restarts the task, and restarting is the expensive part.
 
 **The consequence is delayed.** Nothing happens today if the entry is thin. It happens months later, or never, or at the worst possible moment.
 

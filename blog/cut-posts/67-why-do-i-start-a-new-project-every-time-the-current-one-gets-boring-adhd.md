@@ -28,7 +28,7 @@ A software developer we spoke to was running four projects and completing none. 
 | Carries a record of being behind | No history at all |
 | What is left is finishing | What is there is starting |
 
-Every row favours the new thing on the one axis an ADHD brain uses to allocate attention. So the outcome is not a choice you are making badly. It is the predictable result of that comparison.
+Every row favors the new thing on novelty, and novelty pulls hard on an ADHD brain. So the outcome is not a choice you are making badly. It is the predictable result of that comparison.
 
 ## What stops it
 
@@ -50,7 +50,7 @@ The damage is not from changing direction. It is from accumulating silent half-f
 
 ## Why does finishing feel like nothing?
 
-Because for many people with ADHD, completion produces very little reward. One client described finishing a major piece of work and feeling nothing at all.
+Brain scans suggest ADHD brains react less to an expected reward. For many of us, finishing just does not feel like much. One client described finishing a major piece of work and feeling nothing at all.
 
 If finishing does not pay and starting does, the brain allocates accordingly. That is the engine of this whole pattern.
 

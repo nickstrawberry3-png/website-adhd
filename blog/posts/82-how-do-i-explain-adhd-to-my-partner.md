@@ -79,7 +79,7 @@ A little, and be careful. A partner who becomes your manager usually resents it.
 
 ## Read next
 
-- [Why do I take feedback so personally?](/blog/why-do-i-take-feedback-so-personally-adhd)
+- [Why does one piece of criticism wreck my whole day?](/blog/why-does-one-piece-of-criticism-wreck-my-whole-day-adhd)
 - [How do I stop my ADHD affecting my family?](/blog/how-do-i-stop-my-adhd-affecting-my-family)
 
 ---

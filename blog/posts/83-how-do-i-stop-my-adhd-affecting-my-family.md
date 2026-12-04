@@ -31,7 +31,7 @@ So the two costs are usually: uncertainty, and the version of you that arrives a
 
 **Replace promises with times.** I will do it becomes I will do it Thursday evening. A specific time is checkable, which sounds worse and is actually better, because it removes the tracking.
 
-**One shared place for commitments.** A shared calendar or list that both of you can see. The point is not organisation. It is that they can stop holding it in their heads.
+**One shared place for commitments.** A shared calendar or list that both of you can see. The point is not organization. It is that they can stop holding it in their heads.
 
 **Protect something that is not a chore.** If every bit of remaining energy goes to tasks, the relationship gets only the depleted version of you. One evening or one morning a week that is not admin matters more than clearing the list.
 

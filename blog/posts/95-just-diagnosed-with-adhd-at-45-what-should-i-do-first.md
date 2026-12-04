@@ -57,7 +57,7 @@ The First Hour Reset sets up the first hour of the day so energy is there before
 
 - **Rebuilding your whole life in a week.** New habits take time. In one study, they took an estimated 18 to 254 days to feel automatic.
 - **Buying five new apps.** Pick one place for tasks and one calendar, and keep them for at least 3 months.
-- **Quitting in the middle.** From their clinic work, the team behind one of the main CBT programmes for adult ADHD says people rarely quit at the start. The middle is hardest, when the skills aren't new anymore but aren't a habit yet.
+- **Quitting in the middle.** From their clinic work, the team behind one of the main CBT programs for adult ADHD says people rarely quit at the start. The middle is hardest, when the skills aren't new anymore but aren't a habit yet.
 - **Changing your medication on your own.** Any change goes through your doctor.
 
 ## Sources

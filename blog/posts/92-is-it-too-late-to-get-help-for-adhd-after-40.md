@@ -22,7 +22,7 @@ Women in their 40s and 50s often ask me some version of this: is there any point
 
 Yes. In one online survey of women aged 46 and over, the biggest group were first diagnosed between 41 and 50. More than half of US adults with an ADHD diagnosis got it as adults.
 
-The assessment is the same as for any adult. A specialist looks at your current symptoms, your life history and reports from people who know you. In the UK your GP can refer you. Symptoms need to affect at least two areas of life, and they usually started before age 12.
+The assessment is the same as for any adult. A specialist looks at your current symptoms, your life history and reports from people who know you. In the US, a psychiatrist, psychologist or your primary care doctor can assess you. Symptoms need to affect at least two areas of life, and they usually started before age 12.
 
 ## Does ADHD treatment still work in adults?
 
@@ -34,8 +34,8 @@ If you're in perimenopause and already take ADHD medication, an NHS guide on ADH
 
 | Type of help | What the research says | Who to ask |
 |---|---|---|
-| ADHD medication | Strongest evidence for symptoms in adults | Your GP or ADHD specialist |
-| CBT for ADHD | Helps, with or without medication | Your GP or a psychologist |
+| ADHD medication | Strongest evidence for symptoms in adults | Your doctor or ADHD specialist |
+| CBT for ADHD | Helps, with or without medication | Your doctor or a psychologist |
 | Changes at work or home | Part of UK guidance for adults | Your employer, your family |
 | Coaching | Small studies show improvement, but bigger trials with control groups are still needed | A coach, alongside medical care |
 

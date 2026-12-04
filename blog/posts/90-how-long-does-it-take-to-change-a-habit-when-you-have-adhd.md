@@ -15,7 +15,7 @@ image: p19.webp
 > **Quick answer:** Longer than the figures you have seen, and the number matters less than whether you can run it on a bad day. What makes a habit stick is not repetition alone. It is a floor small enough to hit when everything goes wrong, and somebody who notices when it does not happen.
 
 
-The twenty-one days figure is a misreading of an old observation and was never a finding. Later research on habit formation found a wide range across people and behaviours, with averages well beyond that and considerable variation between individuals.
+The twenty-one days figure is a misreading of an old observation and was never a finding. Later research on habit formation found a wide range across people and behaviors, with averages well beyond that and considerable variation between individuals.
 
 For ADHD specifically, the honest answer is that duration is the wrong thing to focus on.
 

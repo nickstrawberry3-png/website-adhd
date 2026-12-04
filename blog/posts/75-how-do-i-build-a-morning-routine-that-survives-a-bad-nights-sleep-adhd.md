@@ -43,7 +43,7 @@ Then one bad night arrives, the whole thing is skipped, and skipping it once tur
 |---|---|---|
 | Number of parts | Six to ten | Three |
 | On a bad morning | Skipped entirely | A thirty-second floor version |
-| Designed by | The optimistic version of you | Tested over two weeks |
+| Designed by | The optimiztic version of you | Tested over two weeks |
 | First action | Decided in the moment | Written last night |
 | Phone | First thing | After the three things |
 
@@ -53,7 +53,7 @@ Because it determines everything downstream. Sleep timing, energy through the da
 
 And it is the one that holds the others in place. A routine with a variable start time is not a routine, it is a list of things you sometimes do.
 
-Same time every day including weekends, at least for the first fortnight. After that a shorter lie-in is survivable, but the drift back usually starts there.
+Same time every day including weekends, at least for the first two weeks. After that a shorter lie-in is survivable, but the drift back usually starts there.
 
 ## What about after a genuinely terrible night?
 
@@ -78,7 +78,7 @@ No. Consistent matters, early does not. A reliable eight o'clock beats an aspira
 ## Read next
 
 - [Why does caffeine make me sleepy?](/blog/why-does-caffeine-make-me-sleepy-adhd)
-- [Why can't I fall asleep even when I am exhausted?](/blog/why-cant-i-fall-asleep-even-when-i-am-exhausted-adhd)
+- [How much sleep do people with ADHD need, and why is it so hard to get?](/blog/how-much-sleep-do-people-with-adhd-need-and-why-is-it-so-hard-to-get)
 
 ---
 

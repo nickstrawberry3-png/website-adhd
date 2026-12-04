@@ -82,7 +82,7 @@ To a degree, with consistent wake times and morning light. It shifts rather than
 ## Read next
 
 - [Does ADHD get worse as you get older?](/blog/does-adhd-get-worse-as-you-get-older)
-- [Why can't I fall asleep even when I am exhausted?](/blog/why-cant-i-fall-asleep-even-when-i-am-exhausted-adhd)
+- [How much sleep do people with ADHD need, and why is it so hard to get?](/blog/how-much-sleep-do-people-with-adhd-need-and-why-is-it-so-hard-to-get)
 
 ---
 

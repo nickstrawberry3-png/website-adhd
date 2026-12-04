@@ -35,7 +35,7 @@ The job arrives with every trigger an ADHD brain uses to start. The admin arrive
 
 **Fix the slot, do not leave it free.** Same time each week, attached to something that already happens. A free afternoon for admin is the thing that reliably disappears.
 
-**Put it outside your best hours.** Admin does not need your sharpest attention. Protect the morning for the work that brings money in and put the paperwork at three.
+**Put it outside your best hours.** Admin does not need your sharpest attention. Protect your best hours for the work that brings money in. For many of us with ADHD that is not the morning, so find yours and put the paperwork outside it.
 
 **Attach a person.** Tell someone what you are doing in that slot and let them ask afterwards. This is the single most effective change available, because it supplies the one thing the task is missing.
 
@@ -75,7 +75,7 @@ Then the person is missing. A slot nobody checks is a plan, and plans are what h
 
 ## Read next
 
-- [When should I hire help if I cannot organise myself first?](/blog/when-should-i-hire-help-if-i-cannot-organise-myself-first-adhd)
+- [When should I hire help if I cannot organize myself first?](/blog/when-should-i-hire-help-if-i-cannot-organise-myself-first-adhd)
 - [How do I delegate when I have never written down how I do anything?](/blog/how-do-i-delegate-when-i-have-never-written-down-how-i-do-anything-adhd)
 
 ---

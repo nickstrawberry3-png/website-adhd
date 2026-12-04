@@ -3,7 +3,7 @@ title: "What should I eat to stop the afternoon crash?"
 slug: what-should-i-eat-to-stop-the-afternoon-crash-adhd
 post_number: 73
 segment: energy
-summary: "Eat lunch, which a surprising number of people skip, and make it one that does not consist mainly of fast-releasing carbohydrate. The bigger factors are usually not food at all: sleep, skipped meals, dehydration and medication timing. Fix those before optimising the plate."
+summary: "Eat lunch, which a surprising number of people skip, and make it one that does not consist mainly of fast-releasing carbohydrate. The bigger factors are usually not food at all: sleep, skipped meals, dehydration and medication timing. Fix those before optimizing the plate."
 publish_date: 2027-02-06
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -12,7 +12,7 @@ image: p15.webp
 ---
 # What should I eat to stop the afternoon crash?
 
-> **Quick answer:** Eat lunch, which a surprising number of people skip, and make it one that does not consist mainly of fast-releasing carbohydrate. The bigger factors are usually not food at all: sleep, skipped meals, dehydration and medication timing. Fix those before optimising the plate.
+> **Quick answer:** Eat lunch, which a surprising number of people skip, and make it one that does not consist mainly of fast-releasing carbohydrate. The bigger factors are usually not food at all: sleep, skipped meals, dehydration and medication timing. Fix those before optimizing the plate.
 
 
 This is general information, not medical or dietary advice. If you have any condition affecting diet, or you are losing or gaining weight unintentionally, that is a conversation for your own doctor.
@@ -27,7 +27,7 @@ In rough order of how often we see it:
 
 **Poor or short sleep.** The afternoon is where a bad night shows up. No lunch fixes that.
 
-**A large fast-carbohydrate lunch.** The classic sandwich, crisps and a sweet drink. The dip after that is real.
+**A large fast-carbohydrate lunch.** The classic sandwich, chips and a sweet drink. The dip after that is real.
 
 **Dehydration.** Unglamorous and genuinely common, particularly for people who forget to drink until they notice a headache.
 
@@ -55,11 +55,11 @@ In rough order of how often we see it:
 
 ## Do any supplements help?
 
-This is well outside what a coach should be advising on, and most of the claims online are not supported. Deficiencies, including iron and vitamin D, are worth testing for through your doctor rather than guessing at. Ferritin is worth asking about alongside a standard blood count, because iron stores can be low before anaemia shows up. It matters more if you are tired all the time rather than only in the afternoon.
+This is well outside what a coach should be advising on, and most of the claims online are not supported. Deficiencies, including iron and vitamin D, are worth testing for through your doctor rather than guessing at. Ferritin is worth asking about alongside a standard blood count, because iron stores can be low before anemia shows up. It matters more if you are tired all the time rather than only in the afternoon.
 
 ## When is this not about food?
 
-If the afternoon crash is severe, daily, and does not change when you eat properly and sleep seven hours for a fortnight, that is worth taking to your doctor. Thyroid problems, anaemia, sleep apnoea and perimenopause can all look like this, and all are worth investigating.
+If the afternoon crash is severe, daily, and does not change when you eat properly and sleep seven hours for two weeks, that is worth taking to your doctor. Thyroid problems, anemia, sleep apnea and perimenopause can all look like this, and all are worth investigating.
 
 ## FAQ
 

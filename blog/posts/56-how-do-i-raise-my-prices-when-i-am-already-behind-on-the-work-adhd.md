@@ -3,7 +3,7 @@ title: "How do I raise my prices when I am already behind on the work?"
 slug: how-do-i-raise-my-prices-when-i-am-already-behind-on-the-work-adhd
 post_number: 56
 segment: business
-summary: "Being behind is usually the argument for raising prices, not against. Fewer jobs at a higher price produces the same income with less to deliver, which is the most direct fix available. Raise it for new enquiries only, write the number down before the conversation, and say it without explaining."
+summary: "Being behind is usually the argument for raising prices, not against. Fewer jobs at a higher price produces the same income with less to deliver, which is the most direct fix available. Raise it for new inquiries only, write the number down before the conversation, and say it without explaining."
 publish_date: 2027-01-02
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -12,10 +12,10 @@ image: p10.webp
 ---
 # How do I raise my prices when I am already behind on the work?
 
-> **Quick answer:** Being behind is usually the argument for raising prices, not against. Fewer jobs at a higher price produces the same income with less to deliver, which is the most direct fix available. Raise it for new enquiries only, write the number down before the conversation, and say it without explaining.
+> **Quick answer:** Being behind is usually the argument for raising prices, not against. Fewer jobs at a higher price produces the same income with less to deliver, which is the most direct fix available. Raise it for new inquiries only, write the number down before the conversation, and say it without explaining.
 
 
-People in this position usually have the logic backwards. They feel they cannot raise prices until they have caught up, got organised and started delivering reliably.
+People in this position usually have the logic backwards. They feel they cannot raise prices until they have caught up, got organized and started delivering reliably.
 
 So the price stays low, the volume stays high, the backlog stays, and the condition for raising the price never arrives.
 
@@ -39,7 +39,7 @@ It also changes the kind of client you get. Higher prices tend to bring people w
 
 Leave them. You do not need to renegotiate existing work, and trying to is usually what stops people raising prices at all.
 
-New enquiries only. Then the existing clients move to the new price at their next project, or they do not, and you have stopped depending on them either way.
+New inquiries only. Then the existing clients move to the new price at their next project, or they do not, and you have stopped depending on them either way.
 
 One client raised her prices and her clients accepted it. That is the common outcome and it is almost always less dramatic than the version people imagine.
 
@@ -51,13 +51,13 @@ One client raised her prices and her clients accepted it. That is the common out
 
 **Do not justify it.** You are not explaining a rise, you are quoting a price. Justification invites negotiation.
 
-**Expect to lose some work.** Losing a proportion of enquiries on price is normal and healthy. Winning every job you quote for means you are too cheap.
+**Expect to lose some work.** Losing a proportion of inquiries on price is normal and healthy. Winning every job you quote for means you are too cheap.
 
 ## What if I feel I do not deserve it yet?
 
 Common, and worth separating from the business question.
 
-The feeling usually comes from the backlog, which is exactly what the higher price fixes. Waiting to feel ready is the same mechanism as waiting to get organised before hiring: a condition that never arrives.
+The feeling usually comes from the backlog, which is exactly what the higher price fixes. Waiting to feel ready is the same mechanism as waiting to get organized before hiring: a condition that never arrives.
 
 Price on what the work is worth to the client, not on how you currently feel about your reliability.
 
@@ -70,10 +70,10 @@ Enough to notice. A small rise produces the same awkward conversation for a much
 Some will go. The question is whether total income and delivery pressure improve, and usually both do.
 
 **Should I warn existing clients?**
-Only if you are moving them. For new enquiries there is nothing to warn anyone about.
+Only if you are moving them. For new inquiries there is nothing to warn anyone about.
 
 **When is the right time?**
-At the next enquiry. Waiting for a better moment is the thing that has already cost you a year.
+At the next inquiry. Waiting for a better moment is the thing that has already cost you a year.
 
 ## Read next
 

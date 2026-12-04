@@ -1,5 +1,5 @@
 ---
-title: "How do I reply to client enquiries I have been ignoring?"
+title: "How do I reply to client inquiries I have been ignoring?"
 slug: how-do-i-reply-to-client-enquiries-i-have-been-ignoring-adhd
 post_number: 46
 segment: freelance
@@ -10,7 +10,7 @@ medical_review_required: false
 cta: focus-audit
 image: p16.webp
 ---
-# How do I reply to client enquiries I have been ignoring?
+# How do I reply to client inquiries I have been ignoring?
 
 > **Quick answer:** Open them all in one pass without replying to anything, then send two-line replies from a template. Most of the paralysis is in composing an apology from scratch for each one. Write the apology once and reuse it, and reply before you feel ready, because the silence is costing you more than the delay.
 
@@ -35,7 +35,7 @@ Then there is the compounding problem. A message unanswered for two days needs a
 
 **Three: reply shortest first.** The easiest message first, not the most important. The purpose of the first reply is to prove the task is possible.
 
-**Four: send before it is good.** A two-line reply today beats a considered one never sent. Most enquiries want to know whether you are available, not to read prose.
+**Four: send before it is good.** A two-line reply today beats a considered one never sent. Most inquiries want to know whether you are available, not to read prose.
 
 **Five: give a date you can keep.** Under-promise. You are rebuilding trust with someone who has waited, and a second missed date is much worse than a slow first reply.
 
@@ -59,7 +59,7 @@ Do these in a separate session from the current ones, so the dread of the old pi
 
 A fixed slot, two or three times a week, outside your best hours, and one person who knows it exists. Notifications have already been tried and they do not work, because the problem is not awareness.
 
-The other change worth making is replying to new enquiries within a day even when you cannot take the work. A quick no costs nothing and keeps you in the running for the next one.
+The other change worth making is replying to new inquiries within a day even when you cannot take the work. A quick no costs nothing and keeps you in the running for the next one.
 
 ## FAQ
 
@@ -67,13 +67,13 @@ The other change worth making is replying to new enquiries within a day even whe
 As little as possible. One line, no explanation. Long apologies make the message harder to write and harder to read.
 
 **Should I admit I was overwhelmed?**
-With a long-standing client, sometimes. With a new enquiry, no. They are buying an outcome.
+With a long-standing client, sometimes. With a new inquiry, no. They are buying an outcome.
 
 **What if I have hundreds of unread emails?**
 Deal with the last two weeks properly and archive the rest. Anything important comes back.
 
 **How do I know what to charge after a long gap?**
-Your current rate. The delay is not a reason to discount, and discounting to apologise sets up the next problem.
+Your current rate. The delay is not a reason to discount, and discounting to apologize sets up the next problem.
 
 ## Read next
 

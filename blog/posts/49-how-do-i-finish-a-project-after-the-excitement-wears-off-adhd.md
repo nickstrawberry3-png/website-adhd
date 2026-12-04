@@ -45,7 +45,7 @@ Every column moves the wrong way at once. So the project does not stall because 
 
 ## Why does finishing feel like nothing?
 
-Worth naming, because it is part of the cycle. Many people with ADHD get very little reward from completing something, so the brain learns that finishing costs a lot and pays nothing, while starting pays immediately.
+Worth naming, because it is part of the cycle. ADHD brains respond to rewards differently, and a reward that only comes at the end pulls less. So finishing can feel flat, while starting something new feels good right away.
 
 That is why the next new idea is so attractive at exactly the eighty percent mark.
 
@@ -60,7 +60,7 @@ Then decide honestly about the rest. Some should be killed in writing rather tha
 ## FAQ
 
 **Is it normal to lose interest at the end?**
-With ADHD, extremely. It is the most common point of abandonment and it is predictable enough to plan for.
+With ADHD, very. It is a common place for projects to stall, and it is predictable enough to plan for.
 
 **Should I force myself through it?**
 Forcing works occasionally and costs more each time. Attaching a person to the deadline works better and is repeatable.

@@ -34,7 +34,7 @@ Common examples from the women I work with:
 
 Because we do our real work and the hiding at the same time. In the same study, people described the costs as exhaustion, mental health problems and feeling less close to people. That's what they reported, not a measured cause, and one 2026 editorial argues camouflaging isn't yet a well-tested idea in ADHD.
 
-Other studies point the same way. In 171 employees, ADHD was linked to more job burnout, through trouble with time and organising. In one large US survey, 47% of adults with ADHD had an anxiety disorder in the past year, against about 20% without ADHD. Many women get treated for anxiety or depression before anyone checks for ADHD.
+Other studies point the same way. In 171 employees, ADHD was linked to more job burnout, through trouble with time and organizing. In one large US survey, 47% of adults with ADHD had an anxiety disorder in the past year, against about 20% without ADHD. Many women get treated for anxiety or depression before anyone checks for ADHD.
 
 ## What does the Burnout Loop look like when we're hiding ADHD?
 
@@ -43,7 +43,7 @@ The Burnout Loop: you push hard with systems that don't fit your ADHD brain, you
 | Step | What it often looks like |
 |---|---|
 | Push hard with the wrong systems | Staying late, saying yes to everything, keeping it all in our head |
-| Crash | A weekend in bed, cancelled plans, a week of doing the minimum |
+| Crash | A weekend in bed, canceled plans, a week of doing the minimum |
 | Feel exhausted and guilty, even when not busy | "I did nothing today" on a day off |
 | Start over | A new planner, a new promise, the same pace |
 

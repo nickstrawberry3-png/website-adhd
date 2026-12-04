@@ -15,7 +15,7 @@ image: p40.webp
 > **Quick answer:** Re-reading happens because your eyes continue while your attention has already left, and going back feels like the responsible fix. It is not. Stop re-reading, read with a question in mind, and test yourself at the end of each section instead of checking whether you absorbed it.
 
 
-You reach the bottom of the page and realise you have no idea what it said. So you go back to the top. Three paragraphs in, it happens again. Twenty minutes later you are on the same page, increasingly frustrated.
+You reach the bottom of the page and realize you have no idea what it said. So you go back to the top. Three paragraphs in, it happens again. Twenty minutes later you are on the same page, increasingly frustrated.
 
 This is one of the most common experiences people describe, and the instinct to go back is what turns it from a moment into an evening.
 
@@ -23,7 +23,7 @@ This is one of the most common experiences people describe, and the instinct to 
 
 Because reading is largely automatic once you are fluent. The mechanical part continues without attention, so there is no signal telling you that you have stopped taking anything in.
 
-With ADHD this gap opens faster and more often, particularly on dense or uninteresting material. It is not that you are not trying. The tell is that it almost never happens on something you find interesting.
+With ADHD this gap opens faster and more often, particularly on dense or uninteresting material. It is not that you are not trying. The tell is that it happens much less on something you find interesting.
 
 ## Why doesn't going back fix it?
 
@@ -63,7 +63,7 @@ Then reading is the wrong first tool. Go to questions on the topic first, get so
 Not usually. If reading has been difficult since childhood in a way that goes beyond attention, that is worth mentioning to your doctor, since dyslexia and ADHD often occur together.
 
 **Does reading on screen make it worse?**
-For many people yes, mostly because the device carries other things. Paper or a dedicated reader removes that.
+A little, for many people, mostly on dense or timed reading. A screen also brings other things to look at, so paper or a plain e-reader can help. Paper or a dedicated reader removes that.
 
 **Should I take notes while reading?**
 Short notes from memory at the end of a section, yes. Copying as you go is passive and tends to replace attention rather than support it.

@@ -62,7 +62,7 @@ You do not need to prepare. People who do get more out of it.
 
 That is fine and it is most people. The call is useful on its own, and you will leave with something to try whether or not you go further.
 
-If you already know you cannot afford it, say so at the start. We will keep the call useful and skip the part about the programme.
+If you already know you cannot afford it, say so at the start. We will keep the call useful and skip the part about the program.
 
 ## FAQ
 

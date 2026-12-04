@@ -15,7 +15,7 @@ image: p10.webp
 > **Quick answer:** The simplest one you will still be using in week six. One fixed daily block with a floor you can hit on a bad day, a topic chosen the night before, and a weekly review to adjust. Detailed hour-by-hour timetables fail because they assume consistent motivation, which is the one thing you do not have.
 
 
-Almost everyone studying for something big has built a timetable. Colour coded, every topic allocated, the whole period covered. It usually takes an evening and feels excellent.
+Almost everyone studying for something big has built a timetable. Color coded, every topic allocated, the whole period covered. It usually takes an evening and feels excellent.
 
 It also usually breaks within two weeks, and then it stops being a plan and becomes a reminder of failure.
 

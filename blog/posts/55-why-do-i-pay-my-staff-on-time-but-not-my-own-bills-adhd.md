@@ -39,9 +39,9 @@ None of that is a cash flow problem. It is a starting problem that produces a ca
 
 ## What to change
 
-**Automate everything that can be automated.** Direct debits and standing orders for anything fixed. This is not a system, it is removing the task entirely, and it is the highest-value change available.
+**Automate everything that can be automated.** Set up autopay for anything fixed. This is not a system, it is removing the task entirely, and it is the highest-value change available.
 
-**Put the variable ones in one fixed slot.** Same day each week or fortnight, attached to something that already happens. Not when they come in.
+**Put the variable ones in one fixed slot.** Same day each week or two weeks, attached to something that already happens. Not when they come in.
 
 **Make them visible.** Bills that arrive by email into a general inbox are invisible. A filter, a label, a physical tray, anything that puts them in one place you look at in the slot.
 

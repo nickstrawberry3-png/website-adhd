@@ -1,5 +1,5 @@
 ---
-title: "When should I hire help if I cannot organise myself first?"
+title: "When should I hire help if I cannot organize myself first?"
 slug: when-should-i-hire-help-if-i-cannot-organise-myself-first-adhd
 post_number: 53
 segment: business
@@ -10,12 +10,12 @@ medical_review_required: false
 cta: focus-audit
 image: p36.webp
 ---
-# When should I hire help if I cannot organise myself first?
+# When should I hire help if I cannot organize myself first?
 
 > **Quick answer:** Now, or close to it. Waiting until your systems are documented is the most common way owners stay stuck for years, because documenting the systems is itself the task you avoid. Hire for the work you reliably do not do, start them on one narrow job, and build the process with them rather than before them.
 
 
-Almost every owner we work with says a version of the same thing. They would hire, but they need to get organised first. Write the processes down, tidy the systems, work out exactly how they do things, then bring someone in.
+Almost every owner we work with says a version of the same thing. They would hire, but they need to get organized first. Write the processes down, tidy the systems, work out exactly how they do things, then bring someone in.
 
 That sentence has been true for them for two years.
 
@@ -43,7 +43,7 @@ There is a second problem. Your processes probably are not as fixed as you think
 |---|---|---|
 | Prerequisite | Document everything first | Document it with them, after |
 | Scope | A general assistant | One narrow function |
-| Hiring trigger | When organised | When the avoided work is costing money |
+| Hiring trigger | When organized | When the avoided work is costing money |
 | Process | Written in advance by you | Written by them from watching you |
 | Their role | Takes instructions | Also chases you |
 
@@ -51,20 +51,20 @@ There is a second problem. Your processes probably are not as fixed as you think
 
 Work out what the avoided work is costing, which most owners have never done.
 
-Unsent invoices. Enquiries not replied to. Follow-ups not made. Late fees. The price increase you have not implemented. Put a number on six months of that. For most people we work with, that number makes the decision obvious.
+Unsent invoices. Inquiries not replied to. Follow-ups not made. Late fees. The price increase you have not implemented. Put a number on six months of that. For most people we work with, that number makes the decision obvious.
 
 One client had around five years of unsent billing, somewhere between fifty and seventy-five thousand dollars of work already done. The cost of help was never the issue.
 
 ## What if I cannot afford anyone yet?
 
-Then start smaller than a hire. A few hours a month of a bookkeeper. A virtual assistant for one task. Someone who does your invoicing once a fortnight.
+Then start smaller than a hire. A few hours a month of a bookkeeper. A virtual assistant for one task. Someone who does your invoicing once two weeks.
 
 The principle is the same. A person attached to the work you avoid is worth more than a system, at almost any scale.
 
 ## FAQ
 
 **What should I hand over first?**
-Whatever has the clearest right answer and the least judgement. Invoicing and scheduling are usually the easiest first handovers.
+Whatever has the clearest right answer and the least judgment. Invoicing and scheduling are usually the easiest first handovers.
 
 **What if I cannot explain how I do things?**
 Then have them watch and write it. You do not need to be able to explain it in the abstract, only to do it once while someone takes notes.
@@ -77,12 +77,12 @@ Possible, which is why one narrow function is the right start. Managing one pers
 
 ## Read next
 
-- [How do I do the admin when I would rather be doing the actual job?](/blog/how-do-i-do-the-admin-when-i-would-rather-be-doing-the-actual-job-adhd)
+- [Why is admin harder than the actual work I'm good at?](/blog/why-is-admin-harder-than-the-actual-work-im-good-at-adhd)
 - [How do I delegate when I have never written down how I do anything?](/blog/how-do-i-delegate-when-i-have-never-written-down-how-i-do-anything-adhd)
 
 ---
 
-**If getting organised is the thing standing between you and help, you will be waiting a long time.**
+**If getting organized is the thing standing between you and help, you will be waiting a long time.**
 
 Book a free Focus Audit. We will work out what to hand over first and what it is costing you to keep.
 

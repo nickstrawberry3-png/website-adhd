@@ -69,7 +69,7 @@ Usually not to a client. They are buying an outcome. Fix the delivery rather tha
 **How long does it take to rebuild?**
 Faster than people expect. Three kept promises changes how most clients describe you.
 
-**Should I discount to apologise?**
+**Should I discount to apologize?**
 Rarely. It sets a precedent and it does not address the thing they actually minded, which was not being told.
 
 **What if I am still behind on the work right now?**

@@ -15,11 +15,11 @@ image: p11.webp
 > **Quick answer:** Start with the part you did best in, not the part you failed. The first session has to prove the work is possible, because the material now carries the memory of failing and that is what is stopping you from opening it. Then get the breakdown, work on specifics, and have one person checking daily.
 
 
-A resit is a different task from a first attempt, and treating it the same way is why so many second attempts go badly.
+A retake is a different task from a first attempt, and treating it the same way is why so many second attempts go badly.
 
 The material has not changed. What has changed is that opening it now means remembering the result, so avoidance has a layer on it that was not there before.
 
-## Why is a resit harder to start than the first attempt?
+## Why is a retake harder to start than the first attempt?
 
 Three reasons, and none of them are about the content.
 
@@ -39,7 +39,7 @@ So the first obstacle is not knowledge. It is getting the book open at all.
 
 **Set a very low floor for the first two weeks.** Ten questions a day. The goal is the habit, not the volume. Volume without a habit is what you did last time.
 
-**Tell one person, with a daily report.** A resit over four months needs a pull that is not the exam, and the exam is now actively unpleasant to think about.
+**Tell one person, with a daily report.** A retake over four months needs a pull that is not the exam, and the exam is now actively unpleasant to think about.
 
 | | First attempt | Resit |
 |---|---|---|
@@ -59,11 +59,11 @@ Separate three possibilities honestly, because they need different fixes.
 
 **You knew it and the exam went badly.** Timing, nerves, running out of time. Then the fix is timed past papers under exam conditions, not more content.
 
-Most people assume the first and it is often the second. Be honest about which one, because preparing for the wrong problem is the most common reason a resit repeats the result.
+Most people assume the first and it is often the second. Be honest about which one, because preparing for the wrong problem is the most common reason a retake repeats the result.
 
 ## What about the shame?
 
-Worth naming, because it affects the work. Most people retaking something are carrying a version of this that is far heavier than anyone around them realises, and it is the thing driving the avoidance.
+Worth naming, because it affects the work. Most people retaking something are carrying a version of this that is far heavier than anyone around them realizes, and it is the thing driving the avoidance.
 
 The useful move is not to resolve the feeling. It is to get one small session done, because finished work is the only reliable contradiction to it. Three days of sessions does more for how you feel about this than any amount of thinking about it.
 
@@ -78,8 +78,8 @@ Long enough to prepare properly, short enough that the material is still partly 
 **Should I tell people I am resitting?**
 At least one person, because you need someone checking. Beyond that it is your call.
 
-**Can I get extra time or adjustments for the resit?**
-Worth asking the exam board about, and the paperwork usually takes longer than expected, so ask early.
+**Can I get extra time or adjustments for the retake?**
+Worth asking the testing body about. In the US, the ADA covers licensing exams, and people with ADHD can get extra time. The paperwork takes a while, so ask early.
 
 ## Read next
 

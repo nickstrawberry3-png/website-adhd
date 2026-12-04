@@ -53,7 +53,7 @@ A separate problem, and the answer is usually yes, raise them anyway.
 
 Being behind is often a volume problem. Fewer jobs at a higher price produces the same income with less to deliver, which is the most direct fix available to someone in this position.
 
-Raise the price for new enquiries only. You do not need to renegotiate existing work, and trying to is usually what stops people doing it at all.
+Raise the price for new inquiries only. You do not need to renegotiate existing work, and trying to is usually what stops people doing it at all.
 
 ## How do I quote confidently when I do not feel confident?
 

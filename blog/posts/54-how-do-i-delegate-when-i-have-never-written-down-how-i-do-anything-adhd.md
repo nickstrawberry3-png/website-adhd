@@ -59,7 +59,7 @@ It feels unprofessional and it works. The person watching will extract a better 
 
 Those are the ones to hand over last, and they are usually fewer than people think.
 
-Split the work honestly into the part that is the same every time and the part that needs judgement. Hand over the repeatable part first. Most owners discover the repeatable part is larger than they assumed, and that it is also the part they avoid.
+Split the work honestly into the part that is the same every time and the part that needs judgment. Hand over the repeatable part first. Most owners discover the repeatable part is larger than they assumed, and that it is also the part they avoid.
 
 ## What do I do with the finished process?
 
@@ -83,7 +83,7 @@ That is the argument for the document existing, which is exactly what this metho
 
 ## Read next
 
-- [When should I hire help if I cannot organise myself first?](/blog/when-should-i-hire-help-if-i-cannot-organise-myself-first-adhd)
+- [When should I hire help if I cannot organize myself first?](/blog/when-should-i-hire-help-if-i-cannot-organise-myself-first-adhd)
 - [Why do I pay my staff on time but not my own bills?](/blog/why-do-i-pay-my-staff-on-time-but-not-my-own-bills-adhd)
 
 ---

@@ -21,9 +21,9 @@ It is a reasonable plan for someone whose motivation is constant. It fails for m
 
 ## Why do evenings feel impossible?
 
-Because the capacity the study needs has already been spent at work. This is not an excuse, it is the actual mechanism, and it is why the honest answer is to lower the target rather than raise the effort.
+Because after a full day of work most of us are tired, and starting is harder when tired. That is not an excuse. It is why the honest answer is to lower the target rather than raise the effort.
 
-There is also a transition problem. Getting home means stopping one mode and starting another, and transitions cost more with ADHD than the tasks on either side of them.
+There is also a transition problem. Getting home means stopping one mode and starting another, and many of us with ADHD find that switch hard.
 
 ## What works on a full-time schedule
 
@@ -31,7 +31,7 @@ There is also a transition problem. Getting home means stopping one mode and sta
 
 **Set the floor low enough to survive a bad day.** Ten questions. Fifteen minutes. The floor is the thing that keeps the run intact, and the run is what produces the result over four months.
 
-**Do not go home first if you can avoid it.** For a lot of people, stopping somewhere on the way home works far better than getting home and trying to start again. Once you sit down at home the transition cost doubles.
+**Do not go home first if you can avoid it.** For a lot of people, stopping somewhere on the way home works far better than getting home and trying to start again. Once you sit down at home, starting again gets much harder.
 
 **Decide tomorrow's topic tonight.** Thirty seconds. Removes the hardest moment from the session.
 
@@ -63,7 +63,7 @@ And put the phone in another room. The evening block is the most vulnerable sess
 A short active session while tired is worth considerably more than nothing, and considerably more than a long passive one. Keep it short and keep it retrieval based.
 
 **Should I study before work instead?**
-It works well for some people, because capacity is higher. It only works if you will actually do it, so test it for a week before committing.
+It works well for some people. Many adults with ADHD are night owls, though, so test it for a week before committing. It only works if you will actually do it, so test it for a week before committing.
 
 **What if I work shifts rather than nine to five?**
 Anchor the block to the shift rather than the clock, and lower the floor on night shifts rather than skipping.

@@ -3,7 +3,7 @@ title: "Should I tell occupational health that I have ADHD?"
 slug: should-i-tell-occupational-health-that-i-have-adhd
 post_number: 36
 segment: healthcare
-summary: "Often yes, and it is usually a better first conversation than your line manager, because occupational health can recommend adjustments without necessarily passing on the detail. Ask what they share before you tell them anything, and go in with a specific adjustment in mind rather than a diagnosis alone."
+summary: "Often yes, and it is usually a better first conversation than your manager, because occupational health can recommend adjustments without necessarily passing on the detail. Ask what they share before you tell them anything, and go in with a specific adjustment in mind rather than a diagnosis alone."
 publish_date: 2027-02-03
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -12,7 +12,7 @@ image: p21.webp
 ---
 # Should I tell occupational health that I have ADHD?
 
-> **Quick answer:** Often yes, and it is usually a better first conversation than your line manager, because occupational health can recommend adjustments without necessarily passing on the detail. Ask what they share before you tell them anything, and go in with a specific adjustment in mind rather than a diagnosis alone.
+> **Quick answer:** Often yes, and it is usually a better first conversation than your manager, because occupational health can recommend adjustments without necessarily passing on the detail. Ask what they share before you tell them anything, and go in with a specific adjustment in mind rather than a diagnosis alone.
 
 
 This is general information, not legal or medical advice. What occupational health can do, and what they pass to your employer, varies by country, by employer and sometimes by service. Ask before you disclose.
@@ -29,7 +29,7 @@ That distinction is the main reason this route is usually safer than telling a m
 
 ## When is it worth doing?
 
-**Worth doing when you have a specific ask.** Protected documentation time. A more predictable rota. Written rather than verbal task handover. Extra time in an exam. Going in with the adjustment makes the conversation concrete and much more likely to produce something.
+**Worth doing when you have a specific ask.** Protected documentation time. A more predictable shift schedule. Written rather than verbal task handover. Extra time in an exam. Going in with the adjustment makes the conversation concrete and much more likely to produce something.
 
 **Worth doing when something is already slipping.** Earlier is better. A referral you initiate reads completely differently from one triggered by an incident.
 
@@ -55,25 +55,25 @@ Five questions worth having ready:
 
 1. What exactly will you pass to my employer, and what will you not
 2. Will the diagnosis itself be named, or only the recommendations
-3. Who in the organisation sees the report
+3. Who in the organization sees the report
 4. Can I see the report before it goes
 5. What adjustments have you seen work for people in my role
 
-The fourth one matters more than people realise and is often available if you ask.
+The fourth one matters more than people realize and is often available if you ask.
 
 ## What adjustments are worth requesting?
 
-The ones that address the actual difficulty rather than the diagnosis. Protected time for documentation inside the shift. Non-urgent tasks given in writing rather than verbally. Predictable or forward-rotating rota patterns. A quieter space for administrative work. Regular short check-ins rather than long infrequent reviews.
+The ones that address the actual difficulty rather than the diagnosis. Protected time for documentation inside the shift. Non-urgent tasks given in writing rather than verbally. Predictable or forward-rotating shift patterns. A quieter space for administrative work. Regular short check-ins rather than long infrequent reviews.
 
 Each of those is a reasonable operational request that happens to solve an ADHD problem.
 
 ## FAQ
 
 **Will telling occupational health affect my registration?**
-Under many healthcare regulators, a diagnosis alone does not trigger fitness to practise action unless it affects safe practice. Rules vary widely in other countries and in safety-critical industries, where disclosure of a diagnosis or a prescription is sometimes mandatory regardless of impairment. Check your own regulator's published guidance.
+Under many healthcare regulators, a diagnosis alone does not trigger fitness to practice action unless it affects safe practice. Rules vary widely in other countries and in safety-critical industries, where disclosure of a diagnosis or a prescription is sometimes mandatory regardless of impairment. Check your own regulator's published guidance.
 
 **Does my employer have to make adjustments?**
-In many countries ADHD can qualify as a disability with a duty to make reasonable adjustments. The detail varies a great deal, so check locally.
+In many countries ADHD can count as a disability. In the US, the ADA can require employers to make reasonable accommodations (changes at work). The detail varies a great deal, so check locally.
 
 **Can I ask for adjustments without disclosing?**
 Often yes. Many useful changes, like written task handover, can be requested as a working preference without naming anything.

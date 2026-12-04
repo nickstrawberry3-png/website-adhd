@@ -29,7 +29,7 @@ Four things stack up.
 
 **Opening creates work.** An email read is an email you now owe a reply to. So not opening it feels like keeping the workload down, which is why unread counts grow.
 
-**It is a transition.** Picking up the phone means stopping what you are doing and entering a different mode. Transitions cost more with ADHD than the task on either side of them.
+**It is a transition.** Picking up the phone means stopping what you are doing and entering a different mode. Switching from one thing to another can feel extra hard with ADHD.
 
 **Time adds shame.** A message unanswered for three days needs a short reply. At three weeks it needs an apology, and the apology is what you are now avoiding, not the reply.
 
@@ -74,7 +74,7 @@ The thing that stops it returning is the fixed slot plus someone who knows it ex
 **Why is a phone call harder than an email?**
 It happens in real time, so there is no editing and no exit. For some people the reverse is true, because a call ends and an email sits there.
 
-**Should I apologise for a late reply?**
+**Should I apologize for a late reply?**
 One line, no explanation. Long apologies make it about you and are harder to write, which is part of why the message never gets sent.
 
 **What if I have hundreds of unread emails?**

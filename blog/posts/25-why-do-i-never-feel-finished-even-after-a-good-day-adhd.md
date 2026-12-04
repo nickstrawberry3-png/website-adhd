@@ -21,7 +21,7 @@ A client who had worked to the last minute on a major deadline described finishi
 
 ## Why doesn't finishing feel like anything?
 
-Because the reward that normally arrives on completion often does not arrive. For most people, finishing produces a small lift that both closes the task and makes starting the next one easier. With ADHD that lift is frequently missing or very faint.
+With ADHD, the brain's reward system works differently. For many of us, finishing a task does not feel as good as we expect.
 
 This has two consequences.
 
@@ -54,7 +54,7 @@ Add a faint completion signal to an environment that only displays the backlog, 
 
 ## Is this why I keep taking on more?
 
-Often, yes. If finishing does not pay, the brain looks for reward in starting, which is where the reward actually lives. That produces the pattern of many started projects and few finished ones.
+Often, yes. If finishing does not feel good, starting something new can feel more exciting. That is one reason we end up with lots of half-done projects. That produces the pattern of many started projects and few finished ones.
 
 So this is not only an emotional issue. It has a direct effect on output.
 

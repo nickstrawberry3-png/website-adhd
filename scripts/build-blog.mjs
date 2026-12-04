@@ -38,9 +38,9 @@ const PERSON = {
   '@id': `${SITE}/#nick`,
   name: 'Dr Nick Straw',
   honorificSuffix: 'MBChB, BMedSci',
-  jobTitle: 'ADHD Coach',
+  jobTitle: 'Doctor and ADHD Coach',
   description:
-    'Former doctor in the UK and Australia, now an ADHD coach. Runs Frictionless Focus, monthly 1:1 coaching for business owners and professionals with ADHD.',
+    'Doctor (registered medical practitioner in Australia, worked in the UK and Australia) and ADHD coach, member of the ADHD Coaches Organization. Runs Frictionless Focus, monthly 1:1 coaching for business owners and professionals with ADHD.',
   url: `${SITE}/`,
   image: `${SITE}/assets/profile.webp`,
   alumniOf: { '@type': 'CollegeOrUniversity', name: 'University of Edinburgh' },
@@ -156,7 +156,7 @@ const AUTHOR_BOX = `
       <img src="/assets/profile.webp" alt="Dr Nick Straw" width="72" height="72" loading="lazy" />
       <div>
         <p class="author-name">Dr Nick Straw, MBChB, BMedSci, University of Edinburgh</p>
-        <p>He worked as a doctor in the UK and Australia before moving into ADHD coaching, and now runs Frictionless Focus, monthly 1:1 coaching for business owners and professionals with ADHD.</p>
+        <p>Registered medical practitioner (Australia) who worked as a doctor in the UK and Australia. Member of the ADHD Coaches Organization (ACO). Now runs Frictionless Focus, monthly 1:1 coaching for business owners and professionals with ADHD.</p>
         <p><a href="/#about">More about Dr Nick</a> · <a href="https://www.instagram.com/dr_nickyyy/" rel="noopener">73K+ on Instagram</a></p>
       </div>
     </aside>`
@@ -228,7 +228,7 @@ function renderPost(p, live) {
       <p class="crumbs"><a href="/blog/">Blog</a> · ${STAGES[p.stage]}</p>
       <h1>${esc(p.title)}</h1>
       <blockquote class="quick"><p><strong>Quick answer:</strong> ${marked.parseInline(p.quick)}</p></blockquote>
-      <p class="byline">Written by <a href="/#about" rel="author">Dr Nick Straw</a>, MBChB, BMedSci (University of Edinburgh). Former doctor, now ADHD coach. <time datetime="${p.publish_date}">${longDate(p.publish_date)}</time></p>
+      <p class="byline">Written by <a href="/#about" rel="author">Dr Nick Straw</a>, MBChB, BMedSci (University of Edinburgh). Doctor and ADHD coach, registered medical practitioner (Australia). <time datetime="${p.publish_date}">${longDate(p.publish_date)}</time></p>
       <figure class="hero"><img src="/blog/img/${p.image}" alt="Dr Nick Straw at work" width="1200" height="800" /></figure>
       <div class="prose">
 ${body}
@@ -258,7 +258,7 @@ function renderIndex(posts) {
     '@type': 'Blog',
     '@id': `${SITE}/blog/#blog`,
     name: 'Dr Nick Straw blog',
-    description: 'Straight answers to the questions ADHD business owners, professionals and freelancers ask, from a former doctor turned ADHD coach.',
+    description: 'Straight answers to the questions ADHD business owners, professionals and freelancers ask, from a doctor and ADHD coach.',
     url,
     author: PERSON,
     publisher: ORG,
@@ -273,7 +273,7 @@ function renderIndex(posts) {
     head({
       title: 'ADHD at work: questions answered | Dr Nick Straw',
       description:
-        'Straight answers to the questions ADHD business owners, professionals and freelancers ask, from Dr Nick Straw, MBChB, BMedSci, former doctor and ADHD coach.',
+        'Straight answers to the questions ADHD business owners, professionals and freelancers ask, from Dr Nick Straw, MBChB, BMedSci, doctor and ADHD coach.',
       url,
       image: `${SITE}/assets/profile.webp`,
       extra: ld(schema),
@@ -281,7 +281,7 @@ function renderIndex(posts) {
     `
   <main class="index">
     <h1>ADHD at work, answered</h1>
-    <p class="lede">Straight answers to the questions ADHD business owners, professionals and freelancers ask. Written by Dr Nick Straw, MBChB, BMedSci (University of Edinburgh). Former doctor, now ADHD coach.</p>
+    <p class="lede">Straight answers to the questions ADHD business owners, professionals and freelancers ask. Written by Dr Nick Straw, MBChB, BMedSci (University of Edinburgh). Doctor and ADHD coach, registered medical practitioner (Australia).</p>
     <ul class="list">
 ${posts
   .map(
@@ -329,7 +329,7 @@ ${items}
 function renderLlms(posts) {
   return `# Dr Nick Straw
 
-> Dr Nick Straw, MBChB, BMedSci (University of Edinburgh), is a former doctor in the UK and Australia who now coaches ADHD business owners and professionals. He runs Frictionless Focus, monthly 1:1 coaching built on the Fuel, Focus, Finish Method. Energy first. Systems second.
+> Dr Nick Straw, MBChB, BMedSci (University of Edinburgh), is a doctor (registered medical practitioner in Australia, worked in the UK and Australia) and ADHD coach for business owners and professionals. He runs Frictionless Focus, monthly 1:1 coaching built on the Fuel, Focus, Finish Method: focus on our energy first, then build systems.
 
 ## Key pages
 

@@ -52,19 +52,19 @@ Rules that make it work: write it immediately, include small things, never delet
 
 ## Does writing things down actually change how you feel?
 
-Not on its own, and not immediately. What it changes is the evidence available when you make the judgement.
+Not on its own, and not immediately. What it changes is the evidence available when you make the judgment.
 
 At the moment you decide you are failing, you are doing it from memory, and memory is holding the backlog. The Proof List puts something else on the table. People are usually surprised by their own list, which tells you how wrong the internal version was.
 
-One client, a salon owner, put it simply. When she got more organised, she felt more confident. The organisation was not the point. Being able to see what she had done was.
+One client, a salon owner, put it simply. When she got more organized, she felt more confident. The organization was not the point. Being able to see what she had done was.
 
 ## What else helps?
 
-**Tell someone when you finish.** Completion with ADHD often produces very little internal reward, so the reward has to come from outside. Telling a person closes the loop that your brain does not close on its own.
+**Tell someone when you finish.** With ADHD, the brain's reward system can work differently, so a finished task may not feel like much. Telling a person helps close the loop. Telling a person closes the loop that your brain does not close on its own.
 
 **Count the effort, not just the output.** A day spent getting one hard thing started is not a wasted day. It is the expensive part of the task, paid.
 
-**Stop comparing to your best week.** Most people in this pattern benchmark themselves against the week they were hyperfocused and producing at four times normal rate. That week was not sustainable and it is not the baseline.
+**Stop comparing to your best week.** Most of us judge ourselves against the week we were hyperfocused and getting far more done than usual. That week was not sustainable and it is not the baseline.
 
 ## FAQ
 

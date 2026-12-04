@@ -25,9 +25,9 @@ Five people, five countries, five industries, one sentence.
 
 ## Why is self-discipline the wrong tool?
 
-Because discipline asks you to generate pressure internally, and internal pressure is precisely what ADHD does not produce reliably.
+Because discipline asks you to make pressure from the inside, and with ADHD that inside pressure is often weaker. Pressure from outside tends to work better.
 
-That is not a metaphor. The reason a deadline works and an intention does not is that one supplies external urgency and the other does not. Asking someone to be more disciplined is asking them to manufacture the thing they cannot manufacture.
+The reason a deadline works and an intention does not is that one supplies external urgency and the other does not. Asking someone to be more disciplined is asking them to make the thing they find hardest to make.
 
 It also fails in a particular way. Discipline produces short bursts of overriding, followed by a crash, which is the Burnout Loop. So the more disciplined you try to be, the faster the cycle runs.
 

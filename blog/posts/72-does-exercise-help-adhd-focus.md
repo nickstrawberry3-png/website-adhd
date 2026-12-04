@@ -3,7 +3,7 @@ title: "Does exercise help ADHD focus?"
 slug: does-exercise-help-adhd-focus
 post_number: 72
 segment: energy
-summary: "For many people, yes, a small but real boost, and the effect is short lived. It helps most in the hours immediately after, so timing matters more than volume. Twenty minutes before the work that needs focus beats an hour in the evening, and consistency beats intensity by a long way."
+summary: "For many people, yes, a small but real boost, and the effect is short lived. It helps most in the short time after a workout. A short walk before the work that needs focus may help more than an hour in the evening. And a habit you keep beats a hard workout you skip."
 publish_date: 2027-02-05
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -12,7 +12,7 @@ image: p13.webp
 ---
 # Does exercise help ADHD focus?
 
-> **Quick answer:** For many people, yes, a small but real boost, and the effect is short lived. It helps most in the hours immediately after, so timing matters more than volume. Twenty minutes before the work that needs focus beats an hour in the evening, and consistency beats intensity by a long way.
+> **Quick answer:** For many people, yes, a small but real boost, and the effect is short lived. It helps most in the short time after a workout. A short walk before the work that needs focus may help more than an hour in the evening. And a habit you keep beats a hard workout you skip.
 
 
 This is general information, not medical advice, and not a substitute for treatment. If you have health conditions affecting exercise, check with your own doctor first.
@@ -21,7 +21,7 @@ Almost every client we work with who exercises regularly reports the same thing:
 
 ## What does exercise actually do?
 
-The practical effect people describe is a window of better focus and lower restlessness afterwards, usually for a few hours. Some also sleep better that night, which matters more than the direct effect, since sleep is the foundation everything else runs on.
+Many of us get a small focus boost in the short time after a workout. How long it lasts isn't well studied, so test it on your own days. Some also sleep better that night, which matters more than the direct effect, since sleep is the foundation everything else runs on.
 
 It is not a replacement for medication or for structure. Nobody we work with has exercised their way out of needing a system. But it is the cheapest available input and the effect is real enough to plan around.
 
@@ -29,7 +29,7 @@ It is not a replacement for medication or for structure. Nobody we work with has
 
 This is where most people get it wrong, because the standard advice is about health rather than focus.
 
-**Before the work that needs attention.** If the benefit lasts a few hours, use those hours on the thing that matters. One client is sharpest straight after early morning tennis, and her clinical work is scheduled accordingly.
+**Before the work that needs attention.** Use the time straight after on the thing that matters. One client is sharpest straight after early morning tennis, and her clinical work is scheduled accordingly.
 
 **Not immediately before sleep** for most people, though this varies more than the general advice suggests. Test it.
 

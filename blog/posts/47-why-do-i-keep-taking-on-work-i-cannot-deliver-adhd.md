@@ -3,7 +3,7 @@ title: "Why do I keep taking on work I cannot deliver?"
 slug: why-do-i-keep-taking-on-work-i-cannot-deliver-adhd
 post_number: 47
 segment: freelance
-summary: "Because saying yes happens at the exciting stage and delivering happens at the boring one, and the version of you agreeing is not the version doing the work. Add a delay before you answer, quote from your real past timings rather than your optimistic ones, and count what is already open before you add to it."
+summary: "Because saying yes happens at the exciting stage and delivering happens at the boring one, and the version of you agreeing is not the version doing the work. Add a delay before you answer, quote from your real past timings rather than your optimiztic ones, and count what is already open before you add to it."
 publish_date: 2026-12-24
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -12,10 +12,10 @@ image: p17.webp
 ---
 # Why do I keep taking on work I cannot deliver?
 
-> **Quick answer:** Because saying yes happens at the exciting stage and delivering happens at the boring one, and the version of you agreeing is not the version doing the work. Add a delay before you answer, quote from your real past timings rather than your optimistic ones, and count what is already open before you add to it.
+> **Quick answer:** Because saying yes happens at the exciting stage and delivering happens at the boring one, and the version of you agreeing is not the version doing the work. Add a delay before you answer, quote from your real past timings rather than your optimiztic ones, and count what is already open before you add to it.
 
 
-The pattern is familiar. An interesting enquiry arrives, you are enthusiastic, you say yes immediately and agree to a date. Weeks later you are behind on three things and wondering what you were thinking.
+The pattern is familiar. An interesting inquiry arrives, you are enthusiastic, you say yes immediately and agree to a date. Weeks later you are behind on three things and wondering what you were thinking.
 
 You were not thinking badly. You were thinking at the point of maximum novelty, which is the worst possible moment to estimate anything.
 
@@ -25,11 +25,11 @@ Because at the moment of agreeing, every attractive part of the job is present a
 
 That is the same mechanism that makes a new project beat an existing one. You are comparing the best part of the new thing against the current reality of everything else.
 
-There is also often a fear of turning work down, particularly for anyone who has had a quiet period. Saying no feels like it might end the flow of enquiries, so you say yes and deal with it later.
+There is also often a fear of turning work down, particularly for anyone who has had a quiet period. Saying no feels like it might end the flow of inquiries, so you say yes and deal with it later.
 
 ## What to change
 
-**Put a delay between the enquiry and the answer.** Twenty-four hours, as a rule, for anything with a deadline attached. Reply immediately to say you are interested and will confirm tomorrow. The enthusiasm fades enough overnight for a realistic answer.
+**Put a delay between the inquiry and the answer.** Twenty-four hours, as a rule, for anything with a deadline attached. Reply immediately to say you are interested and will confirm tomorrow. The enthusiasm fades enough overnight for a realistic answer.
 
 **Quote from your actual history, not your estimate.** Look at how long the last three similar jobs really took, start to delivery. Most people in this pattern quote the time the work would take if nothing went wrong, which has never happened.
 
@@ -37,7 +37,7 @@ There is also often a fear of turning work down, particularly for anyone who has
 
 **Cap the number of open jobs.** Three is usually right. A new one replaces an existing one rather than joining it.
 
-**Price the realistic timeline, not the optimistic one.** A longer quoted lead time loses fewer jobs than people fear, and loses far fewer clients than a missed delivery.
+**Price the realistic timeline, not the optimiztic one.** A longer quoted lead time loses fewer jobs than people fear, and loses far fewer clients than a missed delivery.
 
 | | What happens | What to do |
 |---|---|---|
@@ -57,7 +57,7 @@ Taking a fourth job you cannot deliver does not produce income, it produces a la
 
 Usually you are not saying no, you are offering a later date. Something like: I would like to do this, the earliest I can start properly is the 20th, does that work. A lot of clients will wait, and the ones who cannot were going to be a problem anyway.
 
-For work you genuinely cannot take, referring someone else keeps the relationship and often brings the next enquiry back to you.
+For work you genuinely cannot take, referring someone else keeps the relationship and often brings the next inquiry back to you.
 
 ## FAQ
 
@@ -75,7 +75,7 @@ If it is true, yes. A realistic lead time communicated upfront reads as being in
 
 ## Read next
 
-- [How do I reply to client enquiries I have been ignoring?](/blog/how-do-i-reply-to-client-enquiries-i-have-been-ignoring-adhd)
+- [How do I reply to client inquiries I have been ignoring?](/blog/how-do-i-reply-to-client-enquiries-i-have-been-ignoring-adhd)
 - [How do I price my work when I have no idea how long it will take me?](/blog/how-do-i-price-my-work-when-i-have-no-idea-how-long-it-will-take-me-adhd)
 
 ---

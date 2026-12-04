@@ -69,7 +69,7 @@ Working next to someone else, in person or on a video call, helps many of us sta
 ## FAQ
 
 **How much time do I need for my own work each week?**
-Less than most people think. Two blocks of 45 minutes, kept every week, will move a project further than one long day that keeps getting cancelled.
+Less than most people think. Two blocks of 45 minutes, kept every week, will move a project further than one long day that keeps getting canceled.
 
 **What if my best focus time is when my family needs me?**
 Pick the next best time you can protect. A good hour you keep beats a perfect hour you lose every week.
