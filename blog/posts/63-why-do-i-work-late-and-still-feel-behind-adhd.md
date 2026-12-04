@@ -72,7 +72,7 @@ Occasionally, for a genuine deadline. As a pattern it produces less work, not mo
 Because the deadline is real and proximate. That is the mechanism to replicate with smaller pressure points, not with longer days.
 
 **Should I come in early instead?**
-Sometimes. Nobody is asking you for things yet. But many of us with ADHD are night owls, so test it for two weeks before you decide. Worth testing for two weeks.
+Sometimes. Nobody is asking you for things yet. But many of us with ADHD are night owls, so test it for two weeks before you decide.
 
 **How do I say no to requests?**
 Usually you are saying later, with a specific time. Thursday afternoon is accepted far more often than people expect.

@@ -12,7 +12,7 @@ image: p19.webp
 ---
 # How do I ask for workplace adjustments for ADHD?
 
-> **Quick answer:** Lead with the specific change you want, not with the diagnosis. Many useful adjustments can be requested as a working preference with nothing disclosed at all. Where you do disclose, occupational health is usually a better first conversation than your manager, and ask what they pass on before you say anything.
+> **Quick answer:** Lead with the specific change you want, not with the diagnosis. Many useful adjustments can be requested as a working preference with nothing disclosed at all. If you do disclose, ask HR how requests are handled and who will see your medical details before you say anything. (In the UK, occupational health is often the best first step.)
 
 
 This is general information, not legal advice. Employment rights and duties vary a great deal by country, so check the position where you work, and a union or professional body is a useful first call.

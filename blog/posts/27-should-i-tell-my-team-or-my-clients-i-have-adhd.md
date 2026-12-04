@@ -12,7 +12,7 @@ image: p35.webp
 ---
 # Should I tell my team or my clients I have ADHD?
 
-> **Quick answer:** Usually no for clients, sometimes yes for a manager, and it depends heavily on the person rather than the policy. Disclose when you want something specific that disclosure unlocks, like an adjustment. Do not disclose as an explanation for work that is late, because it lands as an excuse even when it is not one.
+> **Quick answer:** Usually no for clients, sometimes yes for a manager, and it depends heavily on the person rather than the policy. Tell people when you want something specific, like an accommodation (a change at work). Do not disclose as an explanation for work that is late, because it lands as an excuse even when it is not one.
 
 
 This is general information, not legal or medical advice. Employment rights around disclosure vary a great deal by country, so check the position where you are.

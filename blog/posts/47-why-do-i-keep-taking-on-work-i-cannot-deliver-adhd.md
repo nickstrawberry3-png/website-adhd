@@ -3,7 +3,7 @@ title: "Why do I keep taking on work I cannot deliver?"
 slug: why-do-i-keep-taking-on-work-i-cannot-deliver-adhd
 post_number: 47
 segment: freelance
-summary: "Because saying yes happens at the exciting stage and delivering happens at the boring one, and the version of you agreeing is not the version doing the work. Add a delay before you answer, quote from your real past timings rather than your optimiztic ones, and count what is already open before you add to it."
+summary: "Because saying yes happens at the exciting stage and delivering happens at the boring one, and the version of you agreeing is not the version doing the work. Add a delay before you answer, quote from your real past timings rather than your optimistic ones, and count what is already open before you add to it."
 publish_date: 2026-12-24
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -12,7 +12,7 @@ image: p17.webp
 ---
 # Why do I keep taking on work I cannot deliver?
 
-> **Quick answer:** Because saying yes happens at the exciting stage and delivering happens at the boring one, and the version of you agreeing is not the version doing the work. Add a delay before you answer, quote from your real past timings rather than your optimiztic ones, and count what is already open before you add to it.
+> **Quick answer:** Because saying yes happens at the exciting stage and delivering happens at the boring one, and the version of you agreeing is not the version doing the work. Add a delay before you answer, quote from your real past timings rather than your optimistic ones, and count what is already open before you add to it.
 
 
 The pattern is familiar. An interesting inquiry arrives, you are enthusiastic, you say yes immediately and agree to a date. Weeks later you are behind on three things and wondering what you were thinking.
@@ -37,7 +37,7 @@ There is also often a fear of turning work down, particularly for anyone who has
 
 **Cap the number of open jobs.** Three is usually right. A new one replaces an existing one rather than joining it.
 
-**Price the realistic timeline, not the optimiztic one.** A longer quoted lead time loses fewer jobs than people fear, and loses far fewer clients than a missed delivery.
+**Price the realistic timeline, not the optimistic one.** A longer quoted lead time loses fewer jobs than people fear, and loses far fewer clients than a missed delivery.
 
 | | What happens | What to do |
 |---|---|---|

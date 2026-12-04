@@ -12,7 +12,7 @@ image: p17.webp
 ---
 # Why does one piece of criticism wreck my whole day?
 
-> **Quick answer:** Because rejection sensitivity is common with ADHD, and the reaction is immediate and physical rather than reasoned. Knowing it is disproportionate does not stop it. What helps is a plan you run in the first hour, before the reaction has finished making decisions for you.
+> **Quick answer:** Criticism can hit hard and fast. Some people with ADHD say they feel it in the body before they can think it through. Knowing it is disproportionate does not stop it. What helps is a plan you run in the first hour, before the reaction has finished making decisions for you.
 
 
 This is general information, not medical advice. If this is affecting you badly or persistently, your own doctor or a therapist is the right place to go.

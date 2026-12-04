@@ -65,7 +65,7 @@ And put the phone in another room. The evening block is the most vulnerable sess
 A short active session while tired is worth considerably more than nothing, and considerably more than a long passive one. Keep it short and keep it retrieval based.
 
 **Should I study before work instead?**
-It works well for some people. Many adults with ADHD are night owls, though, so test it for a week before committing. It only works if you will actually do it, so test it for a week before committing.
+It works well for some people. Many adults with ADHD are night owls, though, and it only works if you will actually do it, so test it for a week before committing.
 
 **What if I work shifts rather than nine to five?**
 Anchor the block to the shift rather than the clock, and lower the floor on night shifts rather than skipping.

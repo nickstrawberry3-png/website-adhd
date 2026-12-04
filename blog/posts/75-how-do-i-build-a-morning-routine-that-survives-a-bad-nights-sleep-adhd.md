@@ -43,7 +43,7 @@ Then one bad night arrives, the whole thing is skipped, and skipping it once tur
 |---|---|---|
 | Number of parts | Six to ten | Three |
 | On a bad morning | Skipped entirely | A thirty-second floor version |
-| Designed by | The optimiztic version of you | Tested over two weeks |
+| Designed by | The optimistic version of you | Tested over two weeks |
 | First action | Decided in the moment | Written last night |
 | Phone | First thing | After the three things |
 

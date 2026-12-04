@@ -12,7 +12,7 @@ image: p21.webp
 ---
 # Why do I miss out on work I actually want?
 
-> **Quick answer:** Because the work goes to whoever replies, and the reply is the thing you cannot start. Inquiries that sit unopened for a week are inquiries someone else has already answered. This is usually the most expensive single consequence of ADHD in a freelance business, and it is also the most fixable.
+> **Quick answer:** Because the work goes to whoever replies, and the reply is the thing you cannot start. Inquiries that sit unopened for a week are inquiries someone else has already answered. For many freelancers with ADHD, this is one of the most expensive problems, and one of the most fixable.
 
 
 A videographer we worked with was approached by a football club and a restaurant in the same period. He wanted both. He answered neither, because opening the message meant facing everything else he had not done.

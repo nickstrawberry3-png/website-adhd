@@ -23,7 +23,7 @@ I can too. At medical school, I lifted weights two or three times a week. When I
 
 ## What does exercise actually do?
 
-Many of us get a small focus boost in the short time after a workout. How long it lasts isn't well studied, so test it on your own days. Some also sleep better that night, which matters more than the direct effect, since sleep is the foundation everything else runs on.
+Many of us get a small focus boost in the short time after a workout. How long it lasts isn't well studied, so test it on your own days. Some also sleep better that night, which helps focus the next day too.
 
 It is not a replacement for medication or for structure. Nobody we work with has exercised their way out of needing a system. But it is the cheapest available input and the effect is real enough to plan around.
 

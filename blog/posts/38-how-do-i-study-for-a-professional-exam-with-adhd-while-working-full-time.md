@@ -55,7 +55,7 @@ Two things help. Start with the section you did best in, not the worst, because 
 
 ## How do I fit it around shifts?
 
-Anchor to the shift rather than the clock. Thirty minutes before the shift, or immediately after getting home, whichever is more consistent for your shifts. Trying to hold the same clock time across a rotating rota does not work.
+Anchor to the shift rather than the clock. Thirty minutes before the shift, or immediately after getting home, whichever is more consistent for your shifts. Trying to hold the same clock time across a rotating schedule does not work.
 
 On night shifts, lower the floor rather than skipping. Ten minutes of questions keeps the thread. Nothing breaks it.
 

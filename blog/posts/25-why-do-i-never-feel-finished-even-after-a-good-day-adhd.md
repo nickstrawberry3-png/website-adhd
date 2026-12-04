@@ -54,7 +54,7 @@ Add a faint completion signal to an environment that only displays the backlog, 
 
 ## Is this why I keep taking on more?
 
-Often, yes. If finishing does not feel like much, starting something new can feel more exciting. That may be one reason we end up with lots of half-done projects. That produces the pattern of many started projects and few finished ones.
+Often, yes. If finishing does not feel like much, starting something new can feel more exciting. That may be one reason we end up with lots of half-done projects.
 
 So this is not only an emotional issue. It has a direct effect on output.
 

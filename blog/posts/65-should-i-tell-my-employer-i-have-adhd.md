@@ -12,7 +12,7 @@ image: p22.webp
 ---
 # Should I tell my employer I have ADHD?
 
-> **Quick answer:** Only when something specific depends on it. Disclose to get an adjustment, not to explain a problem, because an explanation without a change tends to be heard as a prediction that it will continue. Occupational health is usually the safer first conversation, and disclosure cannot be undone.
+> **Quick answer:** Only when something specific depends on it. Disclose to get an adjustment, not to explain a problem, because an explanation without a change tends to be heard as a prediction that it will continue. In the UK, occupational health is usually the safer first conversation. In the US, HR usually handles accommodation requests, so ask them first who will see your details. Either way, disclosure cannot be undone.
 
 
 This is general information, not legal or medical advice. Rights and duties around disclosure differ substantially by country and employer, so get local advice before deciding.

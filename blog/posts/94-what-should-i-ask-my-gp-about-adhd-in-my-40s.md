@@ -3,7 +3,7 @@ title: "What should I ask my doctor about ADHD in my 40s?"
 slug: what-should-i-ask-my-gp-about-adhd-in-my-40s
 post_number: 94
 segment: women-40
-summary: "Ask whether your symptoms could be ADHD, perimenopause or both, whether other causes of tiredness and brain fog should be ruled out first, and whether you can be referred for an ADHD assessment. Bring examples from work, home and childhood. In the UK a doctor can't diagnose ADHD but can refer you to a specialist who can."
+summary: "Ask whether your symptoms could be ADHD, perimenopause or both, whether other causes of tiredness and brain fog should be ruled out first, and whether you can be referred for an ADHD assessment. Bring examples from work, home and childhood. In the UK your family doctor can't diagnose ADHD, but can refer you to a specialist who can."
 publish_date: 2026-12-17
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -12,11 +12,11 @@ image: p20.webp
 ---
 # What should I ask my doctor about ADHD in my 40s?
 
-> **Quick answer:** Ask whether your symptoms could be ADHD, perimenopause or both, whether other causes of tiredness and brain fog should be ruled out first, and whether you can be referred for an ADHD assessment. Bring examples from work, home and childhood. In the UK a doctor can't diagnose ADHD but can refer you to a specialist who can.
+> **Quick answer:** Ask whether your symptoms could be ADHD, perimenopause or both, whether other causes of tiredness and brain fog should be ruled out first, and whether you can be referred for an ADHD assessment. Bring examples from work, home and childhood. In the UK your family doctor can't diagnose ADHD, but can refer you to a specialist who can.
 
 I'm a doctor, but this post is general information, not medical advice. These are questions to take to your doctor. Your doctor decides what fits you.
 
-doctor appointments go fast. With ADHD it's easy to walk in with ten points and walk out having said two. A short list of questions on paper makes the appointment count.
+Doctor appointments go fast. With ADHD it's easy to walk in with ten points and walk out having said two. A short list of questions on paper makes the appointment count.
 
 ## Who diagnoses ADHD in adults?
 

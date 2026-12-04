@@ -41,7 +41,7 @@ Put together, life gets harder even when ADHD itself has not changed much. For w
 
 ## Why do so many people get diagnosed in their thirties and forties?
 
-Often for this reason. We coped while the structure was there, and the first time it genuinely goes away, usually at a promotion, a move to self-employment, parenthood or working from home, the coping stops working. For many women, perimenopause is what tips it over.
+Often for this reason. We coped while the structure was there, and the first time it genuinely goes away, usually at a promotion, a move to self-employment, parenthood or working from home, the coping stops working. For some women, perimenopause is what tips it over.
 
 That is also why the common self-test of but I managed before is misleading. Managing before says a lot about the environment then.
 

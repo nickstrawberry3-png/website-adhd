@@ -35,7 +35,7 @@ Two things, and neither is the price.
 
 **Whether your problem is a doing problem.** If you know what to do and cannot make yourself do it, coaching addresses that directly. If your main difficulty is depression, anxiety or something from your past, the money is better spent on therapy and you will get more from it.
 
-**Whether anything happens between sessions.** This is the one most people do not ask about. A every two weeks conversation with nothing in between is a every two weeks conversation. The reason most of our clients were stuck was that nobody was checking on them, and a session every two weeks does not change that on its own.
+**Whether anything happens between sessions.** This is the one most people do not ask about. A chat every two weeks with nothing in between is just a chat every two weeks. The reason most of our clients were stuck was that nobody was checking on them, and a session every two weeks does not change that on its own.
 
 | | Likely worth it | Likely not |
 |---|---|---|

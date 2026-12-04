@@ -66,7 +66,7 @@ Decide the three things the night before, start in your best hours, and tell som
 ## FAQ
 
 **Is it better to get up early instead?**
-For some people yes, because nothing has interrupted you yet. Many of us with ADHD are night owls, though, so test it for two weeks before deciding. Test it for two weeks before deciding.
+For some people yes, because nothing has interrupted you yet. Many of us with ADHD are night owls, though, so test it for two weeks before deciding.
 
 **What if my job is physically exhausting?**
 Then weekday evenings are probably not available at all, and the weekend morning becomes the whole plan. That is workable.

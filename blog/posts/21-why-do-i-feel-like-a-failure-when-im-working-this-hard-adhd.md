@@ -60,7 +60,7 @@ One client, a salon owner, put it simply. When she got more organized, she felt 
 
 ## What else helps?
 
-**Tell someone when you finish.** With ADHD, the brain's reward system can work differently, so a finished task may not feel like much. Telling a person helps close the loop. Telling a person closes the loop that your brain does not close on its own.
+**Tell someone when you finish.** With ADHD, the brain's reward system can work differently, so a finished task may not feel like much. Telling a person helps close the loop.
 
 **Count the effort, not just the output.** A day spent getting one hard thing started is not a wasted day. It is the expensive part of the task, paid.
 

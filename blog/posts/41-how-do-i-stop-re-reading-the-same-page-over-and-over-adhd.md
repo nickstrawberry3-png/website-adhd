@@ -63,7 +63,7 @@ Then reading is the wrong first tool. Go to questions on the topic first, get so
 Not usually. If reading has been difficult since childhood in a way that goes beyond attention, that is worth mentioning to your doctor, since dyslexia and ADHD often occur together.
 
 **Does reading on screen make it worse?**
-A little, for many people, mostly on dense or timed reading. A screen also brings other things to look at, so paper or a plain e-reader can help. Paper or a dedicated reader removes that.
+A little, for many people, mostly on dense or timed reading. A screen also brings other things to look at, so paper or a plain e-reader can help.
 
 **Should I take notes while reading?**
 Short notes from memory at the end of a section, yes. Copying as you go is passive and tends to replace attention rather than support it.

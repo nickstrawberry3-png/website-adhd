@@ -66,7 +66,7 @@ The pattern underneath all of them is the same. The ward supplies structure and 
 ## FAQ
 
 **Will having ADHD stop me getting into medicine or nursing?**
-Under many healthcare regulators, no. The UK General Medical Council states plainly that a health condition does not itself mean there is a fitness to practice concern, and that where problems arise it is the behavior and not the condition that causes them. Rules vary widely between countries, and some licensing boards and safety-critical industries do require disclosure of a diagnosis or a stimulant prescription regardless of impairment. Check your own regulator's published guidance.
+Under many healthcare regulators, no. The UK General Medical Council says a health condition does not by itself mean there is a fitness to practice concern. What matters is how it affects safe practice. Rules vary widely between countries, and some licensing boards and safety-critical industries do require disclosure of a diagnosis or a stimulant prescription regardless of impairment. Check your own regulator's published guidance.
 
 **Is it safe to work clinically with ADHD?**
 Having ADHD does not by itself make you unsafe, and plenty of clinicians work safely with it. Where risk concentrates is fatigue and documentation, which are addressable.

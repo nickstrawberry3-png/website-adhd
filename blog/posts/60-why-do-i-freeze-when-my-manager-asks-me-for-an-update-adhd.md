@@ -63,7 +63,7 @@ It also protects you. A written record of what you flagged and when is the diffe
 ## FAQ
 
 **Is this anxiety or ADHD?**
-Often both. Working memory trouble is common with ADHD, and anxiety often comes along with it. Both get easier with the running note, because it removes the demand. Both improve with the running note, because it removes the demand.
+Often both. Working memory trouble is common with ADHD, and anxiety often comes along with it. Both get easier with the running note, because it removes the demand.
 
 **What if my manager asks constantly?**
 Usually a signal they do not feel informed. The weekly written update tends to reduce it quickly.

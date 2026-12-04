@@ -3,7 +3,7 @@ title: "How do I stay focused on call when my sleep is already wrecked?"
 slug: how-do-i-stay-focused-on-call-when-my-sleep-is-already-wrecked-adhd
 post_number: 35
 segment: healthcare
-summary: "You cannot think your way through sleep deprivation, so the aim is to reduce what you are asking of your attention rather than increase your effort. Externalise everything onto paper, do the judgment work early, use checklists for anything repetitive, and protect the one sleep block you can actually get."
+summary: "You cannot think your way through sleep deprivation, so the aim is to reduce what you are asking of your attention rather than increase your effort. Externalize everything onto paper, do the judgment work early, use checklists for anything repetitive, and protect the one sleep block you can actually get."
 publish_date: 2027-02-02
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -12,7 +12,7 @@ image: p20.webp
 ---
 # How do I stay focused on call when my sleep is already wrecked?
 
-> **Quick answer:** You cannot think your way through sleep deprivation, so the aim is to reduce what you are asking of your attention rather than increase your effort. Externalise everything onto paper, do the judgment work early, use checklists for anything repetitive, and protect the one sleep block you can actually get.
+> **Quick answer:** You cannot think your way through sleep deprivation, so the aim is to reduce what you are asking of your attention rather than increase your effort. Externalize everything onto paper, do the judgment work early, use checklists for anything repetitive, and protect the one sleep block you can actually get.
 
 
 This is general information, not medical advice. If you are regularly unsafe through fatigue, that is a conversation for occupational health and your own doctor, and it is a reasonable one to start.
@@ -59,7 +59,7 @@ If you are driving home after nights, treat that as part of the shift rather tha
 
 ## When is this not a personal problem?
 
-If you are consistently working beyond safe fatigue limits, that is a scheduling problem, not a focus problem, and no amount of personal strategy fixes it. Raise it formally. Clinicians are unusually reluctant to do this, and the reluctance does not make the rota safer.
+If you are consistently working beyond safe fatigue limits, that is a scheduling problem, not a focus problem, and no amount of personal strategy fixes it. Raise it formally. Clinicians are unusually reluctant to do this, and the reluctance does not make the schedule safer.
 
 ## FAQ
 

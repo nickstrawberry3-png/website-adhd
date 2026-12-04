@@ -57,7 +57,7 @@ One client had around five years of unsent billing, somewhere between fifty and 
 
 ## What if I cannot afford anyone yet?
 
-Then start smaller than a hire. A few hours a month of a bookkeeper. A virtual assistant for one task. Someone who does your invoicing once two weeks.
+Then start smaller than a hire. A few hours a month of a bookkeeper. A virtual assistant for one task. Someone who does your invoicing every two weeks.
 
 The principle is the same. A person attached to the work you avoid is worth more than a system, at almost any scale.
 

@@ -12,7 +12,7 @@ image: p39.webp
 ---
 # Why do I study for hours and remember nothing?
 
-> **Quick answer:** Because reading and highlighting feel like studying and produce almost no recall. The method that works is uncomfortable: close the book and try to retrieve the material from memory. If a study session feels easy and pleasant, it is probably not doing much.
+> **Quick answer:** Because reading and highlighting feel like studying but do much less for memory than testing yourself. The method that works is uncomfortable: close the book and try to retrieve the material from memory. If a study session feels easy and pleasant, it is probably not doing much.
 
 
 This is one of the most demoralising experiences in studying. Four hours at the desk, genuinely concentrating, and a week later it has gone. People conclude their memory is broken.
