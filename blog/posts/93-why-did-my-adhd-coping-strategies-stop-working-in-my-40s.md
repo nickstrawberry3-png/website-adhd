@@ -44,7 +44,7 @@ For some women, perimenopause adds to this. Scientists think estrogen helps the 
 
 ## Is it my ADHD getting worse, or something else?
 
-It can be ADHD, perimenopause, poor sleep, low mood, or a mix. Only a doctor can sort out which, so take your notes to your doctor. One clue: ADHD traits usually go back to childhood, while perimenopause symptoms are new.
+It can be ADHD, perimenopause, poor sleep, low mood, or a mix. A doctor or a mental health professional can help sort out which, so take your notes with you. One clue: ADHD traits usually go back to childhood, while perimenopause symptoms are new.
 
 ## What works instead?
 

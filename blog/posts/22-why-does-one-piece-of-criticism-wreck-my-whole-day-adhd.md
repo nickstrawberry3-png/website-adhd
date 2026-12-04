@@ -4,7 +4,7 @@ slug: why-does-one-piece-of-criticism-wreck-my-whole-day-adhd
 post_number: 22
 stage: finish
 tool: "Burnout Loop Breaker"
-summary: "Many of us with ADHD say criticism hits fast and hard, often as a feeling in the body before any thinking. Knowing it is disproportionate does not stop it. What helps is a plan you run in the first hour, before the reaction has finished making decisions for you."
+summary: "Criticism can hit hard and fast. Some people with ADHD say they feel it in the body before they can think it through. Knowing it is disproportionate does not stop it. What helps is a plan you run in the first hour, before the reaction has finished making decisions for you."
 publish_date: 2026-12-07
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
@@ -70,7 +70,7 @@ It is not in the formal diagnostic manuals. It is widely described clinically in
 Some people report it helps, some do not. Worth raising with your prescriber rather than acting on anything you read here.
 
 **Is this the same as being oversensitive?**
-Not quite. Many people with ADHD describe it as fast and very physical, and they often know the reaction is too big while it is happening.
+Not quite. Some people with ADHD describe it as fast and very physical, and say they know the reaction is too big while it is happening. The research on this in adults is still thin.
 
 **Should I tell people I react this way?**
 With people close to you, often helpful. In a workplace, depends entirely on the workplace.

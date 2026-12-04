@@ -23,7 +23,7 @@ This is one of the most common experiences people describe, and the instinct to 
 
 Because reading is largely automatic once you are fluent. The mechanical part continues without attention, so there is no signal telling you that you have stopped taking anything in.
 
-With ADHD this gap opens faster and more often, particularly on dense or uninteresting material. It is not that you are not trying. The tell is that it happens much less on something you find interesting.
+Many of us with ADHD notice this a lot, especially on dense or boring material. It is not that you are not trying.
 
 ## Why doesn't going back fix it?
 

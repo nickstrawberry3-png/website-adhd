@@ -58,7 +58,7 @@ What matters more than disclosure is the changes being visible. A manager whose 
 ## FAQ
 
 **Am I a bad manager because of this?**
-Not inherently. Many of us with ADHD say we are good in a crisis and full of ideas, and those strengths are worth using. The weak points are follow-through and consistency, and both are fixable with structure. The weak points are follow-through and consistency, and both are fixable with structure.
+Not inherently. Many of us with ADHD say we are good in a crisis and full of ideas, and those strengths are worth using. The harder parts for many of us are follow-through and consistency, and that is where structure and support help most.
 
 **What if I keep being the bottleneck?**
 Reduce what needs your approval. A lot of it does not, and deciding that once removes the recurring problem.

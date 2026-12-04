@@ -29,7 +29,7 @@ Three things stack up.
 
 **Medication timing gets complicated.** A drug designed around a daytime working pattern does not map onto a night schedule, and most people end up guessing. That guessing is a conversation for your prescriber, not something to solve alone.
 
-**The quiet hours are the worst hours.** Between about 3am and 6am, everyone's body clock is at its lowest. With ADHD, the quiet and lack of outside pull make it even harder., and when documentation and admin tend to pile up.
+**The quiet hours are the worst hours.** For most people, alertness is at its lowest in the early hours of the morning. On a quiet shift there is also less going on to keep us going, and that is when documentation and admin tend to pile up.
 
 ## What actually helps?
 
@@ -73,7 +73,7 @@ Only with your prescriber. Timing around shift work is a known question and wort
 Attention and working memory both drop with sleep pressure, and both are already the weak points. Front-loading the work that needs judgment is the main defense.
 
 **Are rotating shifts worse than permanent nights?**
-It is not clear. Rotating shifts tend to hurt sleep more, but most people on permanent nights never fully adjust either.
+It is not clear which is worse. Most people on permanent nights never fully adjust their body clock either.
 
 ## Read next
 

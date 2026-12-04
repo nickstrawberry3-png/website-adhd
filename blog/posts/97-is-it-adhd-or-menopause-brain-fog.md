@@ -3,7 +3,7 @@ title: "Is it ADHD or menopause brain fog?"
 slug: is-it-adhd-or-menopause-brain-fog
 post_number: 97
 segment: women-40
-summary: "It can be either, or both. Menopause brain fog usually starts in your 40s or 50s, often with hot flushes, night sweats, poor sleep or period changes. ADHD symptoms usually go back to childhood. Both can bring poor focus and forgetfulness. Only a doctor can tell which it is, so track your symptoms and take them to your doctor."
+summary: "It can be either, or both. Menopause brain fog usually starts in your 40s or 50s, often with hot flashes, night sweats, poor sleep or period changes. ADHD symptoms usually go back to childhood. Both can bring poor focus and forgetfulness. A doctor or a mental health professional can help tell which it is, so track your symptoms and take them with you."
 publish_date: 2026-12-30
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
@@ -12,7 +12,7 @@ image: p39.webp
 ---
 # Is it ADHD or menopause brain fog?
 
-> **Quick answer:** It can be either, or both. Menopause brain fog usually starts in your 40s or 50s, often with hot flushes, night sweats, poor sleep or period changes. ADHD symptoms usually go back to childhood. Both can bring poor focus and forgetfulness. Only a doctor can tell which it is, so track your symptoms and take them to your doctor.
+> **Quick answer:** It can be either, or both. Menopause brain fog usually starts in your 40s or 50s, often with hot flashes, night sweats, poor sleep or period changes. ADHD symptoms usually go back to childhood. Both can bring poor focus and forgetfulness. A doctor or a mental health professional can help tell which it is, so track your symptoms and take them with you.
 
 This is general information, not medical advice. If you're worried about your memory, see your doctor.
 
@@ -22,7 +22,7 @@ Losing words mid-sentence, walking into a room and forgetting why, reading the s
 
 Very common. Many women report memory or concentration problems during the menopause transition. In some studies it is most women. When women take memory tests, their scores may dip a little but usually stay in the normal range, even though daily life feels harder.
 
-Brain fog is linked to changing hormones, hot flushes and night sweats, poor sleep and mood. It's usually not dementia. Menopause brain fog tends to come and go, while dementia is more likely to get steadily worse and show up on tests. If you're worried, talk to a doctor.
+Brain fog is linked to changing hormones, hot flashes and night sweats, poor sleep and mood. It's usually not dementia. Menopause brain fog tends to come and go, while dementia is more likely to get steadily worse and show up on tests. If you're worried, talk to a doctor.
 
 ## What are the clues?
 
@@ -31,7 +31,7 @@ The biggest clue is when it started. ADHD symptoms usually begin before age 12. 
 | Clue | More likely perimenopause | More likely ADHD |
 |---|---|---|
 | When it started | New, in your 40s or 50s | Goes back to childhood |
-| Other signs | Hot flushes, night sweats, period changes, joint aches | Lifelong trouble with starting, organizing and time |
+| Other signs | Hot flashes, night sweats, period changes, joint aches | Lifelong trouble with starting, organizing and time |
 | Family | | ADHD often runs in families |
 | Common with both | Poor focus, brain fog, memory lapses, poor sleep, mood swings | Poor focus, brain fog, memory lapses, poor sleep, mood swings |
 
@@ -59,7 +59,7 @@ On the medical side:
 
 - **Track for 2 months.** Each evening, rate focus, mood, energy and sleep from 0 to 3, and mark your period days. Take it to your doctor.
 - **Don't expect a blood test.** For women over 45, UK guidance says doctors usually spot perimenopause from symptoms, not hormone tests.
-- **Ask about treatment.** UK guidance says doctors should offer HRT for hot flushes and night sweats, and may suggest menopause CBT for hot flushes, sleep problems and low mood. Talk to your doctor about what fits you.
+- **Ask about treatment.** UK guidance says doctors should offer HRT for hot flashes and night sweats, and may suggest menopause CBT for hot flashes, sleep problems and low mood. Talk to your doctor about what fits you.
 
 ## Sources
 

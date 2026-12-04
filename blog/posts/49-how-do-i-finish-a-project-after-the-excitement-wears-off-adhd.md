@@ -45,7 +45,7 @@ Every column moves the wrong way at once. So the project does not stall because 
 
 ## Why does finishing feel like nothing?
 
-Worth naming, because it is part of the cycle. ADHD brains respond to rewards differently, and a reward that only comes at the end pulls less. So finishing can feel flat, while starting something new feels good right away.
+Worth naming, because it is part of the cycle. Some research suggests ADHD brains respond to rewards differently, though the studies are mixed. For some of us, a reward that only comes at the end pulls less, so finishing can feel flat while starting something new feels good right away.
 
 That is why the next new idea is so attractive at exactly the eighty percent mark.
 

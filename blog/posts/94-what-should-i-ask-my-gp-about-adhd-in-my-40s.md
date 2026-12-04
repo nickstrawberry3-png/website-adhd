@@ -33,7 +33,7 @@ Take these to your doctor and tick them off as you go.
 | Could my symptoms be perimenopause, ADHD, or both? | The two share symptoms, and it can be both |
 | My focus and memory problems go back to school. Can you refer me for an ADHD assessment? | Childhood symptoms are part of the criteria |
 | Should we rule out other causes of tiredness and brain fog first? | Lets your doctor check for other causes |
-| Is HRT an option for me, and what are the benefits and risks in my case? | UK guidance says doctors should offer HRT for hot flushes and night sweats, with the risks worked out for each woman |
+| Is HRT an option for me, and what are the benefits and risks in my case? | UK guidance says doctors should offer HRT for hot flashes and night sweats, with the risks worked out for each woman |
 | If I already take ADHD medication, could perimenopause change how well it works? | Many women say their medication feels weaker before a period |
 | Can I track my symptoms for a few months and bring them back to you? | Gives you both real information |
 | Could talking therapy, like CBT, help alongside other treatment? | UK guidance includes CBT-type support for adult ADHD and menopause CBT for some symptoms |
@@ -66,7 +66,7 @@ Ask what would need to change for a referral, and ask for your request to be not
 - [NHS: ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/): who diagnoses, doctor referral
 - [NICE NG87](https://www.nice.org.uk/guidance/ng87/chapter/Recommendations): full assessment, criteria, checks before medication, non-drug support
 - American Psychiatric Association, DSM-5, 2013: 5 symptoms for adults, several before age 12
-- [NICE NG23](https://www.nice.org.uk/guidance/ng23/chapter/Recommendations): HRT for hot flushes and night sweats, menopause CBT, no hormone tests at 45 and over
+- [NICE NG23](https://www.nice.org.uk/guidance/ng23/chapter/Recommendations): HRT for hot flashes and night sweats, menopause CBT, no hormone tests at 45 and over
 - [Kessler et al. 2005](https://pubmed.ncbi.nlm.nih.gov/15841682/): the ASRS screen
 - [de Jong et al. 2023](https://doi.org/10.3389/fpsyt.2023.1306194): medication feeling weaker before a period
 - [Wynchank, de Jong and Kooij 2025](https://doi.org/10.1192/j.eurpsy.2025.10120): tracking symptoms for 2 months, medication feeling weaker before a period

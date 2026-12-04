@@ -32,7 +32,7 @@ When energy drops, the usual answer is to push harder. That leads into the Burno
 
 ## How do I sleep better?
 
-The approach with the best evidence is CBT for insomnia, or CBT-I. It's a short, structured sleep program, done with a therapist or an app, and your doctor can refer you. In one trial of 106 women aged 40 to 65 with insomnia and hot flushes, 6 phone sessions over 8 weeks helped 70% stop having insomnia, against 24% in the comparison group. In another trial in women after menopause, CBT-I worked better than general sleep tips and improved fatigue, energy and work.
+The approach with the best evidence is CBT for insomnia, or CBT-I. It's a short, structured sleep program, done with a therapist or an app, and your doctor can refer you. In one trial of 106 women aged 40 to 65 with insomnia and hot flashes, 6 phone sessions over 8 weeks helped 70% stop having insomnia, against 24% in the comparison group. In another trial in women after menopause, CBT-I worked better than general sleep tips and improved fatigue, energy and work.
 
 The core habits are simple:
 
@@ -62,7 +62,7 @@ Then set the length of each work block by your Drift Point, the number of minute
 
 ## Does exercise help my energy?
 
-It can. One workout gave a small, short-term improvement in ADHD symptoms in early studies. In menopause, a review of 16 trials found exercise lowered low mood. Strength training also protects bones, and the 40s are a good time to start. Exercise hasn't been shown to stop hot flushes, so don't expect that.
+It can. One workout gave a small, short-term improvement in ADHD symptoms in early studies. In menopause, a review of 16 trials found exercise lowered low mood. Strength training also protects bones, and the 40s are a good time to start. Exercise hasn't been shown to stop hot flashes, so don't expect that.
 
 ## Sources
 
@@ -79,7 +79,7 @@ It can. One workout gave a small, short-term improvement in ADHD symptoms in ear
 - [Watson et al. 2018](https://pubmed.ncbi.nlm.nih.gov/28975661/): strength training and bones
 - [WHO physical activity guidelines 2020](https://www.who.int/publications/i/item/9789240015128) and [Bull et al. 2020](https://doi.org/10.1136/bjsports-2020-102955): strength training on 2 or more days a week
 - Barkley, Taking Charge of Adult ADHD, 2nd edition, 2021: exercise advice
-- [Daley et al. 2014, Cochrane](https://pubmed.ncbi.nlm.nih.gov/25431132/): exercise and hot flushes
+- [Daley et al. 2014, Cochrane](https://pubmed.ncbi.nlm.nih.gov/25431132/): exercise and hot flashes
 
 ## FAQ
 

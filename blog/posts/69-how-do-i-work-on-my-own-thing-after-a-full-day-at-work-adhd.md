@@ -23,7 +23,7 @@ One client who does photography on the side set a goal of three paid jobs this y
 
 ## Why do evenings fail?
 
-**The capacity has been spent.** Not general tiredness. After a full day at work, most of us have little left for a hard start, and that is normal.
+**We are tired.** After a full day at work, many of us find a hard start much harder, and that is normal.
 
 **Getting home is a transition.** Stopping one mode and starting another costs more with ADHD than either mode does. Once you have sat down at home, getting going again is much harder.
 
