@@ -8,7 +8,8 @@ publish_date: 2026-12-23
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p15.webp
+image: b46.webp
+image_alt: "Hands typing a message on a phone"
 ---
 # How do I reply to client inquiries I have been ignoring?
 

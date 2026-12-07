@@ -8,7 +8,8 @@ publish_date: 2027-01-18
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p15.webp
+image: b78.webp
+image_alt: "Laptop glowing in a dark bedroom"
 ---
 # Why am I more productive at 11pm than 11am?
 

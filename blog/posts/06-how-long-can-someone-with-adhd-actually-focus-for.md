@@ -8,7 +8,8 @@ summary: "There is no fixed number, and the honest figure for most adults with A
 publish_date: 2026-11-23
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p11.webp
+image: b6.webp
+image_alt: "Dr Nick Straw with a countdown timer on his laptop"
 ---
 # How long can someone with ADHD actually focus for?
 

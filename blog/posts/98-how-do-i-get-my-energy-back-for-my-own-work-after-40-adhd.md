@@ -8,7 +8,8 @@ publish_date: 2027-01-04
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p40.webp
+image: b98.webp
+image_alt: "Woman walking along the shore"
 ---
 # How do I get my energy back for my own work after 40 with ADHD?
 

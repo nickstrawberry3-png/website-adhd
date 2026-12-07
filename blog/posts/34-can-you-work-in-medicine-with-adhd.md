@@ -8,7 +8,8 @@ publish_date: 2027-02-01
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p39.webp
+image: b34.webp
+image_alt: "Dr Nick Straw with his hospital team"
 ---
 # Can you work in medicine with ADHD?
 

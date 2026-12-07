@@ -8,7 +8,8 @@ publish_date: 2027-02-10
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p50.webp
+image: b88.webp
+image_alt: "Hand sorting tablets and capsules into bowls"
 ---
 # Can ADHD coaching work alongside medication?
 

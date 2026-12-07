@@ -8,7 +8,8 @@ publish_date: 2027-01-22
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p53.webp
+image: b82.webp
+image_alt: "Couple talking at the kitchen table"
 ---
 # How do I explain ADHD to my partner?
 

@@ -8,7 +8,8 @@ publish_date: 2027-01-08
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p53.webp
+image: b62.webp
+image_alt: "Dr Nick Straw at his laptop in his doctor's shirt"
 ---
 # How do I ask for workplace adjustments for ADHD?
 

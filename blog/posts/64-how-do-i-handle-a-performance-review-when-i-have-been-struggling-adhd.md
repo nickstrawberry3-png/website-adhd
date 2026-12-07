@@ -8,7 +8,8 @@ publish_date: 2027-01-10
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p51.webp
+image: b64.webp
+image_alt: "Manager across a desk in a meeting"
 ---
 # How do I handle a performance review when I have been struggling?
 

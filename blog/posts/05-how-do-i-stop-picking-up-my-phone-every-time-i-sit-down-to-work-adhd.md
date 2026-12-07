@@ -8,7 +8,8 @@ summary: "Blocking apps mostly fail because the phone is still within reach, and
 publish_date: 2026-11-22
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p55.webp
+image: b5.webp
+image_alt: "Dr Nick Straw at his laptop with his phone next to him"
 ---
 # How do I stop picking up my phone every time I sit down to work?
 

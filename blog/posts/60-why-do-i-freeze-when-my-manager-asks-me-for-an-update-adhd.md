@@ -8,7 +8,8 @@ publish_date: 2027-01-06
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p51.webp
+image: b60.webp
+image_alt: "Man at an office computer rubbing his face"
 ---
 # Why do I freeze when my manager asks me for an update?
 

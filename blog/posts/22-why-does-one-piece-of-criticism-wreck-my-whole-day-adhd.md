@@ -8,7 +8,8 @@ summary: "Criticism can hit hard and fast. Some people with ADHD say they feel i
 publish_date: 2026-12-07
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p51.webp
+image: b22.webp
+image_alt: "Dr Nick Straw with his hands over his face"
 ---
 # Why does one piece of criticism wreck my whole day?
 

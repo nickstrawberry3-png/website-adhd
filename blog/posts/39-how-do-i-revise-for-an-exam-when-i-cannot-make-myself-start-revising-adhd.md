@@ -8,7 +8,8 @@ publish_date: 2026-12-16
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p11.webp
+image: b39.webp
+image_alt: "Dr Nick Straw at a desk in front of a blank page"
 ---
 # How do I revise for an exam when I cannot make myself start revising?
 

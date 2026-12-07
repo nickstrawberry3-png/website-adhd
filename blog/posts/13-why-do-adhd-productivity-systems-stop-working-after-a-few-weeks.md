@@ -8,7 +8,8 @@ summary: "Because the system was never the problem. Most productivity systems as
 publish_date: 2026-11-29
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p13.webp
+image: b13.webp
+image_alt: "Dr Nick Straw writing a plan on a whiteboard"
 ---
 # Why do ADHD productivity systems stop working after a few weeks?
 

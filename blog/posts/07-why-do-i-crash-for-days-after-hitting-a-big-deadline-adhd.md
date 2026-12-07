@@ -8,7 +8,8 @@ summary: "Because the deadline did not make you productive, it made you override
 publish_date: 2026-11-24
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p51.webp
+image: b7.webp
+image_alt: "Dr Nick Straw collapsed face down on his bed"
 ---
 # Why do I crash for days after hitting a big deadline?
 

@@ -8,7 +8,8 @@ publish_date: 2027-01-24
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p51.webp
+image: b84.webp
+image_alt: "Dr Nick Straw sitting alone on the stairs, head down"
 ---
 # Why do I avoid people when I am behind on work?
 

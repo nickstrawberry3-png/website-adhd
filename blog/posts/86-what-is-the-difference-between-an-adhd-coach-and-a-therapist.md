@@ -8,7 +8,8 @@ publish_date: 2027-01-26
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p53.webp
+image: b86.webp
+image_alt: "Dr Nick Straw talking to camera"
 ---
 # What is the difference between an ADHD coach and a therapist?
 

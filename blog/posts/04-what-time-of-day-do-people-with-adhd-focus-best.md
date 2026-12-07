@@ -8,7 +8,8 @@ summary: "There is no universal best time, but almost everyone has two to three 
 publish_date: 2026-11-21
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p15.webp
+image: b4.webp
+image_alt: "Dr Nick Straw focused on his laptop by a window"
 ---
 # What time of day do people with ADHD focus best?
 

@@ -8,7 +8,8 @@ publish_date: 2027-01-20
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p40.webp
+image: b80.webp
+image_alt: "Man checking his watch, running late"
 ---
 # How do I stop apologizing for being late?
 

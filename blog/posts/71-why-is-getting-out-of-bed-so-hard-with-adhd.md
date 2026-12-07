@@ -8,7 +8,8 @@ publish_date: 2027-02-04
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p55.webp
+image: b71.webp
+image_alt: "Dr Nick Straw lying on his bed"
 ---
 # Why is getting out of bed so hard with ADHD?
 

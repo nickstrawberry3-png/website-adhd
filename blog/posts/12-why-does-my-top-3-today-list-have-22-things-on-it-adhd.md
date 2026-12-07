@@ -8,7 +8,8 @@ summary: "Because a list with no removal process only grows. Adding is easy and 
 publish_date: 2026-11-28
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p20.webp
+image: b12.webp
+image_alt: "Laptop covered in sticky notes"
 ---
 # Why does my "top 3 today" list have 22 things on it?
 

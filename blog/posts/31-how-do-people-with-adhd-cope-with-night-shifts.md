@@ -8,7 +8,8 @@ publish_date: 2027-01-30
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p39.webp
+image: b31.webp
+image_alt: "Dr Nick Straw in his doctor's shirt with a stethoscope"
 ---
 # How do people with ADHD cope with night shifts?
 

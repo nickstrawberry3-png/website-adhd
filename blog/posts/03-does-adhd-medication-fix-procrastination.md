@@ -8,7 +8,8 @@ summary: "For many people medication makes starting easier, which is a real part
 publish_date: 2026-11-20
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p39.webp
+image: b3.webp
+image_alt: "Blister packs of tablets"
 ---
 # Does ADHD medication fix procrastination?
 

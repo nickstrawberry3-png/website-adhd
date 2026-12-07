@@ -8,7 +8,8 @@ publish_date: 2027-01-09
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p15.webp
+image: b63.webp
+image_alt: "Man asleep at his desk"
 ---
 # Why do I work late and still feel behind?
 

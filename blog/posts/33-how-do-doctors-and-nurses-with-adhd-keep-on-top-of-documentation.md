@@ -8,7 +8,8 @@ publish_date: 2027-01-31
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p39.webp
+image: b33.webp
+image_alt: "Dr Nick Straw and a colleague in scrubs working on laptops"
 ---
 # How do doctors and nurses with ADHD keep on top of documentation?
 

@@ -8,7 +8,8 @@ publish_date: 2027-01-23
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p53.webp
+image: b83.webp
+image_alt: "Family in the kitchen with young children"
 ---
 # How do I stop my ADHD affecting my family?
 

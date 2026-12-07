@@ -8,7 +8,8 @@ summary: "Do not restart. Restarting means rebuilding everything at once, which 
 publish_date: 2026-12-08
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p40.webp
+image: b23.webp
+image_alt: "Dr Nick Straw climbing stone steps on a hiking trail"
 ---
 # How do I get back on track after a bad week?
 

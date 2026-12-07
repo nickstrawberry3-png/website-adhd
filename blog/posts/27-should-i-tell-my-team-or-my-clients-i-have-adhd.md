@@ -8,7 +8,8 @@ summary: "Usually no for clients, sometimes yes for a manager, and it depends he
 publish_date: 2026-12-11
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p54.webp
+image: b27.webp
+image_alt: "Dr Nick Straw with two colleagues at an event"
 ---
 # Should I tell my team or my clients I have ADHD?
 

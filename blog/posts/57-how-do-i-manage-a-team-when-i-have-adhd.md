@@ -8,7 +8,8 @@ publish_date: 2027-01-03
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p50.webp
+image: b57.webp
+image_alt: "Dr Nick Straw presenting to a room of people"
 ---
 # How do I manage a team when I have ADHD?
 

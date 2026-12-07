@@ -8,7 +8,8 @@ publish_date: 2026-12-15
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p11.webp
+image: b38.webp
+image_alt: "Dr Nick Straw studying with a book and notebook"
 ---
 # How do I study for a professional exam with ADHD while working full time?
 

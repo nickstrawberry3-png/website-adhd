@@ -8,7 +8,8 @@ publish_date: 2027-01-01
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p20.webp
+image: b55.webp
+image_alt: "Bills and envelopes"
 ---
 # Why do I pay my staff on time but not my own bills?
 

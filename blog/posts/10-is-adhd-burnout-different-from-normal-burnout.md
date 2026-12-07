@@ -8,7 +8,8 @@ summary: "Yes, in cause and in pattern. Normal burnout usually comes from sustai
 publish_date: 2026-11-14
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p51.webp
+image: b10.webp
+image_alt: "Dr Nick Straw slumped in his office chair, hand on his face"
 ---
 # Is ADHD burnout different from normal burnout?
 

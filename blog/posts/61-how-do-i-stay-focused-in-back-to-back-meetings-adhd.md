@@ -8,7 +8,8 @@ publish_date: 2027-01-07
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p50.webp
+image: b61.webp
+image_alt: "Meeting around a table"
 ---
 # How do I stay focused in back to back meetings?
 

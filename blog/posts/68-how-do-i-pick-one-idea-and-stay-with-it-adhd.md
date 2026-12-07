@@ -8,7 +8,8 @@ publish_date: 2027-01-14
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p52.webp
+image: b68.webp
+image_alt: "Wall of sticky notes"
 ---
 # How do I pick one idea and stay with it?
 

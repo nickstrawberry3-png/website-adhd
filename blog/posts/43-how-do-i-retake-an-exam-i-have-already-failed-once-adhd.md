@@ -8,7 +8,8 @@ publish_date: 2026-12-20
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p11.webp
+image: b43.webp
+image_alt: "Person with their head down on a desk of crumpled paper"
 ---
 # How do I retake an exam I have already failed once?
 

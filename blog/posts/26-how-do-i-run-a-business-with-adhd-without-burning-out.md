@@ -8,7 +8,8 @@ summary: "Treat energy as the resource the business runs on, not time. Protect y
 publish_date: 2026-11-16
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p15.webp
+image: b26.webp
+image_alt: "Dr Nick Straw resting on a rooftop above the city"
 ---
 # How do I run a business with ADHD without burning out?
 

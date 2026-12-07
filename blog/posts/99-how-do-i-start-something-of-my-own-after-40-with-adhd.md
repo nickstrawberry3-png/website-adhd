@@ -8,7 +8,8 @@ publish_date: 2027-01-08
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p35.webp
+image: b99.webp
+image_alt: "Woman carrying a box for her small business"
 ---
 # How do I start something of my own after 40 with ADHD?
 

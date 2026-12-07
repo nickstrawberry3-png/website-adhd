@@ -8,7 +8,8 @@ summary: "For most people with ADHD, accountability. Discipline means generating
 publish_date: 2026-12-09
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p40.webp
+image: b24.webp
+image_alt: "Dr Nick Straw in boxing gloves at a gym"
 ---
 # Do I need more discipline or do I need accountability?
 

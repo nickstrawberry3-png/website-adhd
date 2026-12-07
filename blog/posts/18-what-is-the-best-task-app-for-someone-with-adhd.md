@@ -8,7 +8,8 @@ summary: "The one you already have. App choice makes almost no difference to whe
 publish_date: 2026-12-04
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p13.webp
+image: b18.webp
+image_alt: "To-do list on a clipboard"
 ---
 # What is the best task app for someone with ADHD?
 

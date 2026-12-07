@@ -8,7 +8,8 @@ publish_date: 2027-02-05
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p40.webp
+image: b72.webp
+image_alt: "Dr Nick Straw running outdoors"
 ---
 # Does exercise help ADHD focus?
 

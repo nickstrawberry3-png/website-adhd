@@ -8,7 +8,8 @@ publish_date: 2026-12-17
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p39.webp
+image: b94.webp
+image_alt: "Woman talking with her doctor"
 ---
 # What should I ask my doctor about ADHD in my 40s?
 

@@ -8,7 +8,8 @@ summary: "They do different things. A therapist works on mental health, past exp
 publish_date: 2026-11-17
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p53.webp
+image: b30.webp
+image_alt: "A therapy session"
 ---
 # Can an ADHD coach help, or do I need a therapist?
 

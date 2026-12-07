@@ -229,7 +229,7 @@ function renderPost(p, live) {
       <h1>${esc(p.title)}</h1>
       <blockquote class="quick"><p><strong>Quick answer:</strong> ${marked.parseInline(p.quick)}</p></blockquote>
       <p class="byline">Written by <a href="/#about" rel="author">Dr Nick Straw</a>, MBChB, BMedSci (University of Edinburgh). Doctor and ADHD coach, registered medical practitioner (Australia). <time datetime="${p.publish_date}">${longDate(p.publish_date)}</time></p>
-      <figure class="hero"><img src="/blog/img/${p.image}" alt="Dr Nick Straw at work" width="1200" height="800" /></figure>
+      <figure class="hero"><img src="/blog/img/${p.image}" alt="${(p.image_alt || 'Dr Nick Straw at work').replace(/"/g, '&quot;')}" width="1200" height="800" /></figure>
       <div class="prose">
 ${body}
       </div>

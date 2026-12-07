@@ -8,7 +8,8 @@ publish_date: 2027-01-13
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p51.webp
+image: b100.webp
+image_alt: "Hand holding a white mask"
 ---
 # Can years of hiding ADHD lead to burnout?
 

@@ -8,7 +8,8 @@ publish_date: 2027-02-06
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p36.webp
+image: b73.webp
+image_alt: "Healthy lunch box in front of a laptop"
 ---
 # What should I eat to stop the afternoon crash?
 

@@ -8,7 +8,8 @@ publish_date: 2026-12-17
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p11.webp
+image: b40.webp
+image_alt: "Dr Nick Straw reading at a desk piled with books"
 ---
 # Why do I study for hours and remember nothing?
 

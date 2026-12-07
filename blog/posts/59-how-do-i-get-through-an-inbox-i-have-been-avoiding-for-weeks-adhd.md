@@ -8,7 +8,8 @@ publish_date: 2027-01-05
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p15.webp
+image: b59.webp
+image_alt: "Email inbox open on a computer"
 ---
 # How do I get through an inbox I have been avoiding for weeks?
 

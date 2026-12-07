@@ -8,7 +8,8 @@ summary: "The requirement is the same as anyone else, around seven to nine hours
 publish_date: 2026-11-25
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p55.webp
+image: b8.webp
+image_alt: "Alarm clock showing 3:00"
 ---
 # How much sleep do people with ADHD need, and why is it so hard to get?
 

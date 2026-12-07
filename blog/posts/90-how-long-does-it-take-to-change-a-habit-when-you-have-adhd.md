@@ -8,7 +8,8 @@ publish_date: 2027-01-29
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p40.webp
+image: b90.webp
+image_alt: "Habit tracker with ticks on a whiteboard"
 ---
 # How long does it take to change a habit when you have ADHD?
 

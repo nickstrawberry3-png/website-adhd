@@ -8,7 +8,8 @@ publish_date: 2027-01-27
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p50.webp
+image: b87.webp
+image_alt: "Dr Nick Straw teaching a workshop"
 ---
 # How much does ADHD coaching cost, and is it worth it?
 

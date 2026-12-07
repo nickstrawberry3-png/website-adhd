@@ -8,7 +8,8 @@ publish_date: 2027-01-15
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p35.webp
+image: b69.webp
+image_alt: "Dr Nick Straw opening his laptop at the dining table"
 ---
 # How do I work on my own thing after a full day at work?
 

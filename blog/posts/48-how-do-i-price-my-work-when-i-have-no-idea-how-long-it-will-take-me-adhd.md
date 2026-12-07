@@ -8,7 +8,8 @@ publish_date: 2026-12-25
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p20.webp
+image: b48.webp
+image_alt: "Dr Nick Straw at his desk with an envelope"
 ---
 # How do I price my work when I have no idea how long it will take me?
 

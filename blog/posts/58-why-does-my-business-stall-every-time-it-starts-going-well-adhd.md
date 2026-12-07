@@ -8,7 +8,8 @@ publish_date: 2027-01-04
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p52.webp
+image: b58.webp
+image_alt: "Dr Nick Straw at a city viewpoint, hand on his head"
 ---
 # Why does my business stall every time it starts going well?
 

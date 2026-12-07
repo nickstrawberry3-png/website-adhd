@@ -8,7 +8,8 @@ publish_date: 2026-12-26
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p52.webp
+image: b49.webp
+image_alt: "Dr Nick Straw resting halfway up a flight of steps"
 ---
 # How do I finish a project after the excitement wears off?
 

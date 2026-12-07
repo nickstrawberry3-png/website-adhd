@@ -8,7 +8,8 @@ publish_date: 2027-01-17
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p55.webp
+image: b75.webp
+image_alt: "Dr Nick Straw tired at the bathroom mirror"
 ---
 # How do I build a morning routine that survives a bad night's sleep?
 

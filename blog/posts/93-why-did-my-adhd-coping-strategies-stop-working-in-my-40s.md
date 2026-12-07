@@ -8,7 +8,8 @@ publish_date: 2026-12-12
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p53.webp
+image: b93.webp
+image_alt: "Woman with her head in her hands at her laptop"
 ---
 # Why did my ADHD coping strategies stop working in my 40s?
 

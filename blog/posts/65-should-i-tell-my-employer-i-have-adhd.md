@@ -8,7 +8,8 @@ publish_date: 2027-01-11
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p54.webp
+image: b65.webp
+image_alt: "Two people in an office meeting"
 ---
 # Should I tell my employer I have ADHD?
 

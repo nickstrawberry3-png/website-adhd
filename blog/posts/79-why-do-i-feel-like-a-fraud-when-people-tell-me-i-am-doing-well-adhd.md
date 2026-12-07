@@ -8,7 +8,8 @@ publish_date: 2027-01-19
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p51.webp
+image: b79.webp
+image_alt: "Dr Nick Straw looking at himself in the mirror"
 ---
 # Why do I feel like a fraud when people tell me I am doing well?
 

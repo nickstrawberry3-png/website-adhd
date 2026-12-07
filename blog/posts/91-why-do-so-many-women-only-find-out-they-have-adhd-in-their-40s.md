@@ -8,7 +8,8 @@ publish_date: 2026-12-03
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p50.webp
+image: b91.webp
+image_alt: "Woman working at her laptop at home"
 ---
 # Why do so many women only find out they have ADHD in their 40s?
 

@@ -8,7 +8,8 @@ publish_date: 2026-12-19
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p20.webp
+image: b42.webp
+image_alt: "Calendar with dates pinned"
 ---
 # What study timetable actually works for ADHD?
 

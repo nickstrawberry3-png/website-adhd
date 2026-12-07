@@ -8,7 +8,8 @@ summary: "An empty morning removes the one thing that was making you start, whic
 publish_date: 2026-11-18
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p52.webp
+image: b1.webp
+image_alt: "Dr Nick Straw at his laptop, chin in hand, struggling to start"
 ---
 # Why can't I start work in the morning even when my day is empty?
 

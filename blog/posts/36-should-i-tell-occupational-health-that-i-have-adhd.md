@@ -8,7 +8,8 @@ publish_date: 2027-02-03
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p39.webp
+image: b36.webp
+image_alt: "A doctor talking with a patient"
 ---
 # Should I tell occupational health that I have ADHD?
 

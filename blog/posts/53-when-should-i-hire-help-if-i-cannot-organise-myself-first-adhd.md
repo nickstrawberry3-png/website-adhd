@@ -8,7 +8,8 @@ publish_date: 2026-12-30
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p54.webp
+image: b53.webp
+image_alt: "Two coworkers at a laptop"
 ---
 # When should I hire help if I cannot organize myself first?
 
