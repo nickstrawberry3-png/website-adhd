@@ -8,7 +8,7 @@ publish_date: 2027-02-10
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p16.webp
+image: p50.webp
 ---
 # Can ADHD coaching work alongside medication?
 

@@ -8,7 +8,7 @@ summary: "Because the brain reaches for something more stimulating the moment th
 publish_date: 2026-11-26
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p20.webp
+image: p52.webp
 ---
 # Why do I get a random urge to do something else halfway through a task?
 

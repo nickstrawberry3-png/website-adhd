@@ -8,7 +8,7 @@ publish_date: 2027-01-19
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p22.webp
+image: p51.webp
 ---
 # Why do I feel like a fraud when people tell me I am doing well?
 

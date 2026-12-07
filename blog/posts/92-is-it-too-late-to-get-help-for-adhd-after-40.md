@@ -8,7 +8,7 @@ publish_date: 2026-12-08
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p10.webp
+image: p53.webp
 ---
 # Is it too late to get help for ADHD after 40?
 

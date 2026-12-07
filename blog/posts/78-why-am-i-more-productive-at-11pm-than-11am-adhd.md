@@ -8,7 +8,7 @@ publish_date: 2027-01-18
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p21.webp
+image: p15.webp
 ---
 # Why am I more productive at 11pm than 11am?
 

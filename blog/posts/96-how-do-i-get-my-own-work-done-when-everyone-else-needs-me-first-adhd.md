@@ -8,7 +8,7 @@ publish_date: 2026-12-26
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p36.webp
+image: p35.webp
 ---
 # How do I get my own work done when everyone else needs me first?
 

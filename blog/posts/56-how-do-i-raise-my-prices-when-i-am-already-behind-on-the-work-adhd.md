@@ -8,7 +8,7 @@ publish_date: 2027-01-02
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p10.webp
+image: p15.webp
 ---
 # How do I raise my prices when I am already behind on the work?
 

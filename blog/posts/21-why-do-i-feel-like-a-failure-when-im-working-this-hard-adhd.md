@@ -8,7 +8,7 @@ summary: "Because effort is invisible and output is not. You are measuring yours
 publish_date: 2026-12-06
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p11.webp
+image: p51.webp
 ---
 # Why do I feel like a failure when I'm working this hard?
 

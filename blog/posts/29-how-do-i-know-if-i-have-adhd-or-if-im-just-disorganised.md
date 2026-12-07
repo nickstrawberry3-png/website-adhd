@@ -8,7 +8,7 @@ summary: "Disorganisation is a habit. ADHD is a difference in how the brain hand
 publish_date: 2026-11-13
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p39.webp
+image: p52.webp
 ---
 # How do I know if I have ADHD or if I'm just disorganised?
 

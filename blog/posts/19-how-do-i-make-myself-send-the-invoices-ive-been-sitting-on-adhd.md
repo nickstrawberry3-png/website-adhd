@@ -8,7 +8,7 @@ summary: "Break the invoice into a step so small it is boring, and do only that 
 publish_date: 2026-11-15
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p21.webp
+image: p20.webp
 ---
 # How do I make myself send the invoices I've been sitting on?
 

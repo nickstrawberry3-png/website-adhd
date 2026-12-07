@@ -8,7 +8,7 @@ publish_date: 2027-01-01
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p40.webp
+image: p20.webp
 ---
 # Why do I pay my staff on time but not my own bills?
 

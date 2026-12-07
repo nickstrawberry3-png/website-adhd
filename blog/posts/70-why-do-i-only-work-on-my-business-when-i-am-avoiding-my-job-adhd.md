@@ -8,7 +8,7 @@ publish_date: 2027-01-16
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p10.webp
+image: p35.webp
 ---
 # Why do I only work on my business when I am avoiding my job?
 

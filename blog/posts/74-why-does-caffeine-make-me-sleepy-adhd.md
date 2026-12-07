@@ -8,7 +8,7 @@ publish_date: 2027-02-07
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p16.webp
+image: p36.webp
 ---
 # Why does caffeine make me sleepy?
 

@@ -8,7 +8,7 @@ summary: "Everything feels urgent because ADHD flattens priority, so a reply to 
 publish_date: 2026-11-30
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p16.webp
+image: p20.webp
 ---
 # How do I decide what to do first when everything feels urgent?
 

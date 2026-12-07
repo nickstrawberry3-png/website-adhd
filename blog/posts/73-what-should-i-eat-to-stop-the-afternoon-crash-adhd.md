@@ -8,7 +8,7 @@ publish_date: 2027-02-06
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p15.webp
+image: p36.webp
 ---
 # What should I eat to stop the afternoon crash?
 

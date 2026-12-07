@@ -8,7 +8,7 @@ summary: "Because each one is an unknown quantity with no script, and opening it
 publish_date: 2026-12-05
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p19.webp
+image: p55.webp
 ---
 # Why do I avoid phone calls and emails I know I have to make?
 

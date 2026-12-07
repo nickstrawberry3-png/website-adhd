@@ -8,7 +8,7 @@ summary: "Because a new project is the most rewarding thing available: it is nov
 publish_date: 2026-12-02
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p10.webp
+image: p35.webp
 ---
 # How do I stop starting new projects before I finish the old ones?
 

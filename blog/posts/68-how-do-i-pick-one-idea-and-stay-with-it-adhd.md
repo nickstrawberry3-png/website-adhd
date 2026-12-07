@@ -8,7 +8,7 @@ publish_date: 2027-01-14
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p39.webp
+image: p52.webp
 ---
 # How do I pick one idea and stay with it?
 

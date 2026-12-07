@@ -8,7 +8,7 @@ publish_date: 2027-01-10
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p21.webp
+image: p51.webp
 ---
 # How do I handle a performance review when I have been struggling?
 

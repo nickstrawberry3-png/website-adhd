@@ -8,7 +8,7 @@ publish_date: 2026-12-13
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p16.webp
+image: p39.webp
 ---
 # Why do I leave my notes and paperwork until the end of the shift?
 

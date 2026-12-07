@@ -8,7 +8,7 @@ publish_date: 2026-12-26
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p20.webp
+image: p52.webp
 ---
 # How do I finish a project after the excitement wears off?
 

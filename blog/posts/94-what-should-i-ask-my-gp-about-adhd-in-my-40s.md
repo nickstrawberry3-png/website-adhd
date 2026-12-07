@@ -8,7 +8,7 @@ publish_date: 2026-12-17
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p20.webp
+image: p39.webp
 ---
 # What should I ask my doctor about ADHD in my 40s?
 

@@ -8,7 +8,7 @@ summary: "Because caring is not what makes a deadline work. Proximity is. A dead
 publish_date: 2026-12-12
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p16.webp
+image: p52.webp
 ---
 # Why do I keep missing deadlines when I genuinely care about the work?
 

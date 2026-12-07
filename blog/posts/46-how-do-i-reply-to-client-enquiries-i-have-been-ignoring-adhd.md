@@ -8,7 +8,7 @@ publish_date: 2026-12-23
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p16.webp
+image: p15.webp
 ---
 # How do I reply to client inquiries I have been ignoring?
 

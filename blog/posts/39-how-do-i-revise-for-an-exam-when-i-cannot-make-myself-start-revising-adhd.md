@@ -8,7 +8,7 @@ publish_date: 2026-12-16
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p36.webp
+image: p11.webp
 ---
 # How do I revise for an exam when I cannot make myself start revising?
 

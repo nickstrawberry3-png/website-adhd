@@ -8,7 +8,7 @@ publish_date: 2026-12-24
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p17.webp
+image: p35.webp
 ---
 # Why do I keep taking on work I cannot deliver?
 

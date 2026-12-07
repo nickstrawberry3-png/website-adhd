@@ -8,7 +8,7 @@ publish_date: 2027-01-07
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p17.webp
+image: p50.webp
 ---
 # How do I stay focused in back to back meetings?
 

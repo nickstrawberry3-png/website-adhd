@@ -8,7 +8,7 @@ summary: "Because a deadline supplies urgency, and urgency is one of the few thi
 publish_date: 2026-12-01
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p35.webp
+image: p15.webp
 ---
 # Why can I only work when there's a deadline?
 

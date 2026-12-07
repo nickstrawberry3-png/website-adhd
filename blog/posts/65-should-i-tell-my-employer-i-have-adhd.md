@@ -8,7 +8,7 @@ publish_date: 2027-01-11
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p22.webp
+image: p54.webp
 ---
 # Should I tell my employer I have ADHD?
 

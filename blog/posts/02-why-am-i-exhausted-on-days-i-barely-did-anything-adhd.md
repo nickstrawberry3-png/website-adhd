@@ -8,7 +8,7 @@ summary: "Because effort and output are different things. With ADHD, a day spent
 publish_date: 2026-11-19
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p17.webp
+image: p51.webp
 ---
 # Why am I exhausted on days I barely did anything?
 

@@ -8,7 +8,7 @@ summary: "Because wanting to do something and being able to begin it use differe
 publish_date: 2026-11-27
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p21.webp
+image: p52.webp
 ---
 # Why can't I start a task I actually want to do?
 

@@ -8,7 +8,7 @@ publish_date: 2027-01-31
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p17.webp
+image: p39.webp
 ---
 # How do doctors and nurses with ADHD keep on top of documentation?
 

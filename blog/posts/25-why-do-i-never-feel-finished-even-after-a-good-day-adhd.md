@@ -8,7 +8,7 @@ summary: "Because completion often produces very little reward with ADHD, so fin
 publish_date: 2026-12-10
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 cta: focus-audit
-image: p15.webp
+image: p52.webp
 ---
 # Why do I never feel finished, even after a good day?
 

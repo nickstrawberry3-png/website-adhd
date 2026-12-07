@@ -8,7 +8,7 @@ publish_date: 2026-12-28
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p22.webp
+image: p54.webp
 ---
 # How do I rebuild my reputation after missing deadlines?
 

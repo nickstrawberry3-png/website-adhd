@@ -8,7 +8,7 @@ publish_date: 2027-01-08
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p19.webp
+image: p53.webp
 ---
 # How do I ask for workplace adjustments for ADHD?
 

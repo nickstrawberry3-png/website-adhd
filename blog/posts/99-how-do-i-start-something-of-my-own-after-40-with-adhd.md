@@ -8,7 +8,7 @@ publish_date: 2027-01-08
 author: Dr Nick Straw, MBChB, BMedSci (University of Edinburgh)
 medical_review_required: false
 cta: focus-audit
-image: p21.webp
+image: p35.webp
 ---
 # How do I start something of my own after 40 with ADHD?
 
