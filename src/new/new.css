@@ -8,6 +8,8 @@
   --color-dodger: #1e90ff;
   --color-sky: #00bfff;
   --color-band: #fbf8e6;
+  /* The homepage switches from the phone layout to the desktop layout here. */
+  --breakpoint-desk: 75rem;
   --font-sans: "Poppins", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
 }
 
@@ -47,5 +49,38 @@
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* Homepage (Dec 2026): sizes measured on adhdwell.io at 390px and 1440px. First value = phone, desk = desktop. */
+@layer components {
+  .wrap2 { width: calc(100% - 96px); max-width: 1276px; margin-inline: auto; }
+  .t-hero { font-size: 36px; line-height: 54px; font-weight: 600; letter-spacing: 0; }
+  .t-h { font-size: 36px; line-height: 54px; font-weight: 600; letter-spacing: 0; }
+  .t-xl { font-size: 48px; line-height: 72px; font-weight: 600; letter-spacing: 0; }
+  .t-sub { font-size: 24px; line-height: 36px; }
+  .t-list { font-size: 24px; line-height: 36px; }
+  .t-card { font-size: 24px; line-height: 36px; font-weight: 500; }
+  .t-faq { font-size: 20px; line-height: 30px; }
+  .t-h4 { font-size: 20px; line-height: 30px; font-weight: 700; letter-spacing: 0; }
+  .btn2 {
+    display: inline-flex; align-items: center; justify-content: center; text-align: center;
+    border-radius: 8px; padding: 12px 16px; font-size: 18px; line-height: 30px; font-weight: 600;
+    color: var(--color-navy); border: 1px solid transparent;
+  }
+  .btn2-gold { background: var(--color-gold); }
+  .btn2-gold:hover { background: #f2cc00; }
+  .btn2-line { border-color: var(--color-navy); }
+  .btn2-line:hover { background: var(--color-band); }
+
+  @media (min-width: 75rem) {
+    .t-hero, .t-h { font-size: 64px; line-height: 96px; }
+    .t-xl { font-size: 80px; line-height: 120px; font-weight: 700; }
+    .t-sub { font-size: 32px; line-height: 48px; }
+    .t-list { font-size: 36px; line-height: 54px; }
+    .t-card { font-size: 48px; line-height: 72px; }
+    .t-faq { font-size: 36px; line-height: 54px; }
+    .t-h4 { font-size: 36px; line-height: 54px; }
+    .btn2 { padding: 24px 32px; font-size: 32px; line-height: 36px; }
   }
 }

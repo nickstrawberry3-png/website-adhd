@@ -1,144 +1,145 @@
-// Homepage text for the redesign. Shortened from the old homepage wording (Dec 2026).
-// "[[words]]" marks the blue highlight in big headings.
-import type { Lang, Quote } from '../ui'
-
-const img = (name: string) => `/assets/new/${name}.webp`
+// Homepage text for the redesign (Dec 2026). "[[words]]" marks the blue highlight in big headings.
+import type { Lang } from '../ui'
 
 type Copy = {
+  book: string
   h1: string
   sub: string
   cta: string
-  cred: string
-  proofLabel: string
-  proof: Quote[]
-  howTitle: string
-  steps: { title: string; text: string }[]
+  watch: string
+  creds: string[]
   aboutTitle: string
   aboutBody: string
-  ffTitle: string
-  ffBody: string
-  ffLink: string
+  howTitle: string
+  steps: { title: string; text: string }[]
+  playLabel: string
+  closeLabel: string
+  result: string
+  resultWho: string
+  jaredQuote: string
+  jaredWho: string
+  methodTitle: string
+  stages: { name: string; line: string; alt: string }[]
+  faqTitle: string
+  faqs: { q: string; a: string }[]
+  finalTitle: string
   guideTitle: string
   guideBody: string
   guideLink: string
-  finalTitle: string
-  finalBody: string
-  contactTitle: string
-  formName: string
-  formEmail: string
-  formMessage: string
-  formSend: string
-  phName: string
-  phEmail: string
-  phMessage: string
+  footBlog: string
+  footQuiz: string
+  footPractitioners: string
+  rights: string
 }
 
 export const translations: Record<Lang, Copy> = {
   en: {
+    book: 'Book a call',
     h1: 'Helping women with ADHD over 40 [[finally do the work]] they keep putting off',
-    sub: 'Focus on our energy first, then build systems. Your first call, the Focus Audit, is free.',
+    sub: 'Focus on our energy first, then build systems.',
     cta: 'Book Your Free Focus Audit',
-    cred: 'UK-trained doctor with ADHD · Listed coach, ADHD Coaches Organization (ACO)',
-    proofLabel: 'What people say',
-    proof: [
-      {
-        img: img('zainab'),
-        quote: '"I couldn\'t get out of bed. I couldn\'t set goals… This has helped my life tremendously."',
-        who: 'Zainab',
-        role: 'Self-employed HR consultant',
-      },
-      {
-        img: img('almila'),
-        quote: '"My ADHD symptoms are just getting lower and lower, so it makes me really happy."',
-        who: 'Almila',
-        role: 'Business owner in Belgium',
-      },
-      {
-        img: img('jared'),
-        quote:
-          '"I\'ve coached for more than 35 years, and I\'d put Nick Straw on my short list of coaches I\'d recommend to a woman over 40 with ADHD."',
-        who: 'Jared Kallen',
-        role: 'ADHD coach for 35 years',
-      },
-    ],
-    howTitle: 'How it [[works]]',
-    steps: [
-      { title: 'Free Focus Audit (45 to 60 minutes)', text: "We find what's keeping you stuck." },
-      { title: 'Your plan', text: 'You leave with a plan for your goal, whether you work with me or not.' },
-      { title: 'Monthly 1:1 coaching', text: 'Stop at the end of any month.' },
+    watch: 'Watch how it works (3 min)',
+    creds: [
+      'MBChB, University of Edinburgh',
+      'Registered doctor in Australia',
+      'ADHD Coaches Organization',
+      '78K on Instagram',
     ],
     aboutTitle: "I'm Dr Nick and I have [[ADHD]]",
     aboutBody:
       "In medical school I kept thinking: I know I'm capable, so why does everything feel this hard? At 26 I was diagnosed with ADHD. I stopped forcing my brain into systems built for other people, and now I help others do the same.",
-    ffTitle: 'Frictionless Focus',
-    ffBody:
-      'Monthly 1:1 ADHD coaching built on the Fuel, Focus, Finish Method. Most people feel the first change within two weeks.',
-    ffLink: 'See how it works →',
-    guideTitle: 'ADHD Survival Guide',
-    guideBody:
-      "The practical guide I wish I had when I was first diagnosed. Real strategies for adults with ADHD, from someone who's lived it.",
-    guideLink: 'Get the free guide →',
+    howTitle: 'How it [[works]]',
+    steps: [
+      { title: 'Free Focus Audit (45 to 60 minutes).', text: "We find what's keeping you stuck." },
+      { title: 'Your plan.', text: 'You leave with a plan for your goal, whether you work with me or not.' },
+      { title: 'Monthly 1:1 coaching.', text: 'Stop at the end of any month.' },
+    ],
+    playLabel: "Play Zainab's video",
+    closeLabel: 'Close video',
+    result: '14 hours a day on Instagram down to 3, in two weeks',
+    resultWho: 'Zainab, self-employed HR consultant',
+    jaredQuote: '"I\'d put Nick Straw on my short list of coaches I\'d recommend to a woman over 40 with ADHD."',
+    jaredWho: 'Jared Kallen, ADHD coach for 35 years',
+    methodTitle: 'The [[Fuel, Focus, Finish]] Method',
+    stages: [
+      { name: 'Fuel.', line: 'Get your energy back first.', alt: 'Dr Nick boxing at the gym' },
+      { name: 'Focus.', line: 'Choose what matters, then start and finish your work.', alt: 'Dr Nick writing at a desk' },
+      { name: 'Finish.', line: 'One bad week no longer sends you back to zero.', alt: 'Dr Nick sitting on a rooftop' },
+    ],
+    faqTitle: 'Common [[questions]]',
+    faqs: [
+      {
+        q: 'How long is the program?',
+        a: "It's monthly, and you can stop at the end of any month. Most people feel the first change within two weeks. When you hit your goal, most people set the next one.",
+      },
+      {
+        q: 'I already take ADHD meds. Is this still for me?',
+        a: "Meds help the brain focus. They don't build the systems. Coaching builds the systems your work runs on, with or without meds. Any change to your meds is something to talk to your doctor about.",
+      },
+      {
+        q: 'What happens on the free Focus Audit?',
+        a: "In under an hour we find what's keeping you stuck and you leave with a plan for your goal, whether you work with me or not.",
+      },
+    ],
     finalTitle: 'Ready to get [[unstuck]]?',
-    finalBody: 'Your Focus Audit is free, so no pressure.',
-    contactTitle: 'Or send me a message',
-    formName: 'Name',
-    formEmail: 'Email',
-    formMessage: 'Message',
-    formSend: 'Send',
-    phName: 'Your name',
-    phEmail: 'your@email.com',
-    phMessage: "What's on your mind?",
+    guideTitle: 'Free ADHD Survival Guide',
+    guideBody: 'The practical guide I wish I had when I was first diagnosed, for adults with ADHD.',
+    guideLink: 'Get the free guide',
+    footBlog: 'Blog',
+    footQuiz: 'Focus Quiz',
+    footPractitioners: 'Recommended practitioners',
+    rights: '© 2026 Dr Nick. All rights reserved.',
   },
   zh: {
+    book: '預約通話',
     h1: '幫助 40 歲以上有 ADHD 的女性[[終於完成]]一直拖著沒做的事',
-    sub: '先照顧好我們的能量，再建立系統。第一次通話「Focus Audit 專注力健檢」完全免費。',
+    sub: '先照顧好我們的能量，再建立系統。',
     cta: '預約免費 Focus Audit',
-    cred: '英國受訓、有 ADHD 的醫師 · ADHD Coaches Organization（ACO）名錄教練',
-    proofLabel: '大家怎麼說',
-    proof: [
-      {
-        img: img('zainab'),
-        quote: '「我之前連床都下不了，也沒辦法設目標…這真的對我的生活幫助超大。」',
-        who: 'Zainab',
-        role: '自雇人資顧問',
-      },
-      {
-        img: img('almila'),
-        quote: '「我的 ADHD 症狀越來越輕，真的讓我很開心。」',
-        who: 'Almila',
-        role: '比利時創業者',
-      },
-      {
-        img: img('jared'),
-        quote: '「我當教練超過 35 年了，如果要推薦教練給 40 歲以上有 ADHD 的女性，Nick Straw 一定在我的名單上。」',
-        who: 'Jared Kallen',
-        role: '35 年資歷的 ADHD 教練',
-      },
-    ],
-    howTitle: '怎麼[[進行]]',
-    steps: [
-      { title: '免費 Focus Audit（45 到 60 分鐘）', text: '一起找出是什麼讓你卡住。' },
-      { title: '你的計畫', text: '不管之後有沒有跟我合作，你都會帶著一份達成目標的計畫離開。' },
-      { title: '每月一對一教練', text: '任何一個月結束都可以停。' },
-    ],
+    watch: '看看怎麼進行（3 分鐘）',
+    creds: ['MBChB，愛丁堡大學', '澳洲註冊醫師', 'ADHD Coaches Organization', 'Instagram 78K 追蹤'],
     aboutTitle: '我是 Dr Nick，我也有 [[ADHD]]',
     aboutBody:
       '在醫學院的時候我一直想：我知道自己有能力，但為什麼每件事都這麼難？26 歲那年，我被診斷出有 ADHD。我不再硬逼自己去適應那些為別人設計的系統，現在我幫其他人做到一樣的事。',
-    ffTitle: '無摩擦專注計畫',
-    ffBody: '以 Fuel、Focus、Finish 方法為基礎的每月一對一 ADHD 教練。大多數人兩週內就感覺到第一個改變。',
-    ffLink: '看看怎麼進行 →',
-    guideTitle: 'ADHD 生存指南',
-    guideBody: '我希望確診時就有這本指南。給有 ADHD 的大人的實用策略，來自一個親身走過的人。',
-    guideLink: '免費拿指南 →',
+    howTitle: '怎麼[[進行]]',
+    steps: [
+      { title: '免費 Focus Audit（45 到 60 分鐘）。', text: '一起找出是什麼讓你卡住。' },
+      { title: '你的計畫。', text: '不管之後有沒有跟我合作，你都會帶著一份達成目標的計畫離開。' },
+      { title: '每月一對一教練。', text: '任何一個月結束都可以停。' },
+    ],
+    playLabel: '播放 Zainab 的影片',
+    closeLabel: '關閉影片',
+    result: '每天滑 14 小時 Instagram，兩週內降到 3 小時',
+    resultWho: 'Zainab，自雇人資顧問',
+    jaredQuote: '「如果要推薦教練給 40 歲以上有 ADHD 的女性，Nick Straw 一定在我的名單上。」',
+    jaredWho: 'Jared Kallen，35 年資歷的 ADHD 教練',
+    methodTitle: '[[Fuel、Focus、Finish]] 方法',
+    stages: [
+      { name: 'Fuel。', line: '先把能量找回來。', alt: 'Dr Nick 在健身房打拳' },
+      { name: 'Focus。', line: '選出重要的事，然後開始、做完。', alt: 'Dr Nick 在書桌前寫字' },
+      { name: 'Finish。', line: '一個糟糕的禮拜，不會再讓你回到原點。', alt: 'Dr Nick 坐在頂樓' },
+    ],
+    faqTitle: '常見[[問題]]',
+    faqs: [
+      {
+        q: '教練計畫要多久？',
+        a: '按月進行，任何一個月結束都可以停。大多數人兩週內就感覺到第一個改變。達成目標後，大多數人會再設下一個目標。',
+      },
+      {
+        q: '我已經在吃 ADHD 的藥了，這還適合我嗎？',
+        a: '藥物幫大腦專注，但不會幫你建立系統。教練是幫你建立工作需要的系統，不管有沒有吃藥都一樣。任何用藥上的調整，都要跟你的醫師討論。',
+      },
+      {
+        q: '免費的 Focus Audit 會做什麼？',
+        a: '不到一小時，我們一起找出是什麼讓你卡住。不管之後有沒有跟我合作，你都會帶著一份達成目標的計畫離開。',
+      },
+    ],
     finalTitle: '準備好[[突破]]了嗎？',
-    finalBody: '你的 Focus Audit 免費，不用有壓力。',
-    contactTitle: '或是留言給我',
-    formName: '姓名',
-    formEmail: '電子郵件',
-    formMessage: '訊息',
-    formSend: '送出',
-    phName: '你的姓名',
-    phEmail: '你的信箱',
-    phMessage: '有什麼想說的嗎？',
+    guideTitle: '免費 ADHD 生存指南',
+    guideBody: '我希望確診時就有這本指南，給有 ADHD 的大人。',
+    guideLink: '免費拿指南',
+    footBlog: '部落格',
+    footQuiz: '專注力測驗',
+    footPractitioners: '推薦的專業人士',
+    rights: '© 2026 Dr Nick. 版權所有。',
   },
 }

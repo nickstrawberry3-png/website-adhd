@@ -228,8 +228,15 @@ export default function App() {
                   className="mx-auto size-52 rounded-full object-cover"
                 />
                 <div>
-                  <h3 className={h3c}>From burnout to working less and earning more</h3>
-                  <p className={`${body} mt-5`}>She raised her prices, hired help and moved to a 9 to 6 schedule.</p>
+                  <h3 className={h3c}>
+                    From burnout and overwhelm to working less, earning more, and getting her energy back
+                  </h3>
+                  <p className={`${body} mt-5`}>
+                    A nail salon owner came in working 60+ hours a week, feeling lost and unable to act on the
+                    opportunities she could see. With the Fuel, Focus, Finish Method she got her priorities straight,
+                    raised her prices, hired help, moved to a 9 to 6 schedule, and now works fewer hours while earning
+                    more.
+                  </p>
                   <p className="mt-4 text-base font-bold">Emma, nail salon owner</p>
                 </div>
               </article>
