@@ -296,6 +296,11 @@ export default function App() {
           </a>
         </p>
         <p className="mt-1 text-[0.8125rem] text-muted">{plain(t.footer)}</p>
+        <p className="mt-1 text-[0.8125rem] text-muted">
+          <a href="/recommended-practitioners/" className="hover:text-sky">
+            Recommended practitioners
+          </a>
+        </p>
       </footer>
     </>
   )

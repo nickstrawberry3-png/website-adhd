@@ -18,6 +18,7 @@ export default defineConfig({
         programme: fileURLToPath(new URL('./work-with-me/index.html', import.meta.url)),
         quiz: fileURLToPath(new URL('./quiz/index.html', import.meta.url)),
         free: fileURLToPath(new URL('./free/index.html', import.meta.url)),
+        practitioners: fileURLToPath(new URL('./recommended-practitioners/index.html', import.meta.url)),
       },
     },
   },

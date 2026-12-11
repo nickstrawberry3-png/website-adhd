@@ -391,6 +391,11 @@ export default function App() {
 
       <footer className="px-5 py-8 text-center">
         <p className="text-[0.8125rem] text-muted">© 2026 Dr Nick. All rights reserved.</p>
+        <p className="mt-1 text-[0.8125rem] text-muted">
+          <a href="/recommended-practitioners/" className="hover:text-sky">
+            Recommended practitioners
+          </a>
+        </p>
       </footer>
     </>
   )
