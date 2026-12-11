@@ -1,0 +1,51 @@
+/* Light redesign (Dec 2026). Only the pages in src/new use this file; the live pages keep src/index.css. */
+@import "tailwindcss" source(none);
+@source "./";
+
+@theme {
+  --color-navy: #1a1a2e;
+  --color-gold: #ffd700;
+  --color-dodger: #1e90ff;
+  --color-sky: #00bfff;
+  --color-band: #fbf8e6;
+  --font-sans: "Poppins", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    background: #fff;
+    color: var(--color-navy);
+    font-family: var(--font-sans);
+    font-size: 1.125rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 {
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  p { text-wrap: pretty; }
+
+  :focus-visible {
+    outline: 3px solid var(--color-dodger);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  [id] { scroll-margin-top: 6rem; }
+
+  summary::-webkit-details-marker { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

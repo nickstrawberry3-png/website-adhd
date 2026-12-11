@@ -1,0 +1,49 @@
+import { useRef, useState } from 'react'
+import { Play } from 'lucide-react'
+
+// Same VSL as the live page (Dec 2026). Captions are burned into the video; the .vtt is the same text for
+// screen readers and search.
+const VSL_SRC = '/assets/vsl-dec.mp4'
+const VSL_POSTER = '/assets/vsl-dec-poster.jpg'
+const VSL_CAPTIONS = '/assets/vsl-dec-captions.vtt'
+
+/** Nothing moves until the visitor taps play: a still cover first, then the video with normal controls. */
+export default function Vsl() {
+  const ref = useRef<HTMLVideoElement>(null)
+  const [started, setStarted] = useState(false)
+
+  const start = () => {
+    setStarted(true)
+    ref.current?.play().catch(() => {})
+  }
+
+  return (
+    <div className="relative aspect-[9/16] overflow-hidden rounded-3xl bg-band">
+      <video
+        ref={ref}
+        className="absolute inset-0 h-full w-full object-cover"
+        src={VSL_SRC}
+        poster={VSL_POSTER}
+        controls={started}
+        playsInline
+        preload="none"
+        aria-label="How we finally do the work we keep putting off, video by Dr Nick Straw"
+      >
+        <track kind="captions" src={VSL_CAPTIONS} srcLang="en" label="English" />
+      </video>
+      {!started && (
+        <button
+          type="button"
+          onClick={start}
+          aria-label="Play the video (3 minutes)"
+          className="absolute inset-0 flex items-center justify-center"
+        >
+          <span className="flex min-h-14 items-center gap-2 rounded-xl bg-gold px-6 text-lg font-bold text-navy">
+            <Play className="size-5 fill-current" aria-hidden="true" />
+            Play video
+          </span>
+        </button>
+      )}
+    </div>
+  )
+}

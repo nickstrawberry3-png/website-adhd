@@ -19,6 +19,9 @@ export default defineConfig({
         quiz: fileURLToPath(new URL('./quiz/index.html', import.meta.url)),
         free: fileURLToPath(new URL('./free/index.html', import.meta.url)),
         practitioners: fileURLToPath(new URL('./recommended-practitioners/index.html', import.meta.url)),
+        // Preview of the redesign (Dec 2026), not linked from the live pages.
+        newHome: fileURLToPath(new URL('./new/index.html', import.meta.url)),
+        newProgramme: fileURLToPath(new URL('./new/work-with-me/index.html', import.meta.url)),
       },
     },
   },

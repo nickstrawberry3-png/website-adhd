@@ -15,6 +15,9 @@ const pages = [
   { entry: 'src/quiz/server.tsx', name: 'quiz', html: 'dist/quiz/index.html', url: '/quiz/', src: ['src/quiz', 'quiz/index.html', 'src/components/Quiz.tsx'] },
   { entry: 'src/free/server.tsx', name: 'free', html: 'dist/free/index.html', url: '/free/', src: ['src/free', 'free/index.html'] },
   { entry: 'src/practitioners/server.tsx', name: 'practitioners', html: 'dist/recommended-practitioners/index.html', url: '/recommended-practitioners/', src: ['src/practitioners', 'recommended-practitioners/index.html'] },
+  // Preview of the redesign: prerendered, but kept out of the sitemap.
+  { entry: 'src/new/home/server.tsx', name: 'newHome', html: 'dist/new/index.html', url: '/new/', src: ['src/new'], sitemap: false },
+  { entry: 'src/new/programme/server.tsx', name: 'newProgramme', html: 'dist/new/work-with-me/index.html', url: '/new/work-with-me/', src: ['src/new'], sitemap: false },
 ]
 
 // Static pages that are not built by React but still belong in the sitemap.
@@ -60,6 +63,7 @@ for (const p of pages) {
 await rm(ssrDir, { recursive: true, force: true })
 
 const entries = [...pages, ...extraPages]
+  .filter((p) => p.sitemap !== false)
   .map((p) => `  <url>\n    <loc>https://drnickstraw.com${p.url}</loc>\n    <lastmod>${lastmod(p.src)}</lastmod>\n  </url>`)
   .join('\n')
 await writeFile(
