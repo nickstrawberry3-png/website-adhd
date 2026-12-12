@@ -100,17 +100,9 @@ export default function App() {
 
       <main id="main" tabIndex={-1} className="outline-none">
         {/* 2. Hero */}
-        <section className="wrap2 flex flex-col items-center pt-24 text-center desk:grid desk:grid-cols-[1fr_344px] desk:items-center desk:gap-x-16 desk:pt-[204px] desk:text-left">
-          <img
-            src="/assets/new/nick-hero.webp"
-            alt="Dr Nick Straw"
-            width={720}
-            height={720}
-            fetchPriority="high"
-            className="size-[216px] rounded-full object-cover desk:order-last desk:size-[344px]"
-          />
+        <section className="wrap2 flex flex-col items-center pt-8 text-center desk:grid desk:grid-cols-[1fr_344px] desk:items-center desk:gap-x-16 desk:pt-[148px] desk:text-left">
           <div>
-            <h1 className="t-hero mt-8 max-w-[844px] desk:mt-0">
+            <h1 className="t-hero max-w-[844px]">
               <Hl text={t.h1} />
             </h1>
             <p className="t-sub mt-6">{t.sub}</p>
@@ -123,18 +115,29 @@ export default function App() {
               </a>
             </div>
           </div>
+          {/* After the text in the code, so on a phone it sits under the buttons. */}
+          <img
+            src="/assets/new/nick-hero.webp"
+            alt="Dr Nick Straw"
+            width={720}
+            height={720}
+            fetchPriority="high"
+            className="mt-8 size-[200px] rounded-full object-cover desk:mt-0 desk:size-[344px]"
+          />
         </section>
 
         {/* 3. Credentials row (where his logo strip sits) */}
-        <section aria-label="Credentials" className="wrap2 mt-[108px] desk:mt-[253px]">
-          <ul className="flex flex-col items-center gap-2 text-center text-[18px] font-medium leading-7 desk:h-[104px] desk:flex-row desk:justify-between desk:gap-0 desk:whitespace-nowrap desk:text-[20px]">
+        <section aria-label="Credentials" className="wrap2 mt-16 desk:mt-20">
+          <ul className="grid grid-cols-2 items-start gap-x-4 gap-y-6 text-center text-[22px] font-semibold leading-[30px] text-navy desk:flex desk:items-center desk:justify-center desk:gap-x-5 desk:gap-y-0">
             {t.creds.flatMap((c, i) => [
               i > 0 && (
                 <li key={`dot-${c}`} aria-hidden="true" className="hidden desk:block">
                   ·
                 </li>
               ),
-              <li key={c}>{c}</li>,
+              <li key={c} className="desk:max-w-[220px] desk:text-balance">
+                {c}
+              </li>,
             ])}
           </ul>
         </section>
@@ -142,7 +145,7 @@ export default function App() {
         {/* 4. About */}
         <section
           id="about"
-          className="wrap2 mt-[108px] flex flex-col items-center text-center desk:mt-[252px] desk:grid desk:grid-cols-[344px_1fr] desk:items-start desk:gap-x-[92px] desk:text-left"
+          className="wrap2 mt-16 flex flex-col items-center text-center desk:mt-20 desk:grid desk:grid-cols-[344px_1fr] desk:items-start desk:gap-x-[92px] desk:text-left"
         >
           <img
             src="/assets/new/nick-about.webp"
@@ -161,7 +164,7 @@ export default function App() {
         </section>
 
         {/* 5. How it works */}
-        <section className="wrap2 mt-[108px] desk:mt-[252px]">
+        <section className="wrap2 mt-16 desk:mt-[140px]">
           <h2 className="t-h mb-16 desk:mb-14">
             <Hl text={t.howTitle} />
           </h2>
@@ -186,7 +189,7 @@ export default function App() {
         </section>
 
         {/* 6. One large testimonial */}
-        <section className="mt-[84px] bg-band py-[60px] desk:mt-[196px] desk:py-24">
+        <section className="mt-16 bg-ice py-[60px] desk:mt-[140px] desk:py-24">
           <div className="wrap2">
             <div className="flex flex-col items-center text-center desk:grid desk:grid-cols-[344px_1fr] desk:items-center desk:gap-x-[103px] desk:text-left">
               <button
@@ -234,7 +237,7 @@ export default function App() {
             controls
             playsInline
             preload="none"
-            className="max-h-[88vh] w-auto max-w-[92vw] rounded-2xl bg-band"
+            className="max-h-[88vh] w-auto max-w-[92vw] rounded-2xl bg-ice"
           />
           <button
             type="button"
@@ -247,11 +250,11 @@ export default function App() {
         </dialog>
 
         {/* 7. Fuel, Focus, Finish cards */}
-        <section className="wrap2 mt-[124px] desk:mt-[196px]">
+        <section className="wrap2 mt-16 desk:mt-[140px]">
           <h2 className="t-xl desk:text-center">
             <Hl text={t.methodTitle} />
           </h2>
-          <div className="mt-14 grid gap-[120px] desk:mt-[104px] desk:gap-[274px]">
+          <div className="mt-14 grid gap-12 md:grid-cols-3 md:gap-8 desk:mt-[104px]">
             {t.stages.map((s, i) => (
               <a key={s.name} href={PROGRAMME} className="group block">
                 <img
@@ -260,9 +263,9 @@ export default function App() {
                   width={1200}
                   height={675}
                   loading="lazy"
-                  className="mx-auto h-[165px] w-full max-w-[787px] rounded-2xl object-cover desk:h-[443px]"
+                  className="aspect-[16/10] w-full rounded-2xl object-cover"
                 />
-                <p className="t-card mx-auto mt-6 max-w-[787px] text-center group-hover:underline desk:mt-5">
+                <p className="t-card mt-6 text-center group-hover:underline desk:mt-5">
                   <span className="text-dodger">{s.name}</span> {s.line}
                 </p>
               </a>
@@ -271,11 +274,11 @@ export default function App() {
         </section>
 
         {/* 9. FAQ */}
-        <section className="wrap2 mt-[73px] desk:mt-[257px]">
+        <section className="wrap2 mt-16 desk:mt-[140px]">
           <h2 className="t-h mb-6 desk:mb-24">
             <Hl text={t.faqTitle} />
           </h2>
-          <div className="divide-y divide-navy/20 rounded-[32px] bg-band">
+          <div className="divide-y divide-navy/20 rounded-[32px] bg-ice">
             {t.faqs.map((f) => (
               <details key={f.q} className="group">
                 <summary className="t-faq flex cursor-pointer list-none items-center justify-between gap-4 p-6 font-semibold desk:px-10 desk:py-12">
@@ -289,7 +292,7 @@ export default function App() {
         </section>
 
         {/* 10. Closing CTA, then the guide where his newsletter row sits */}
-        <section id="contact" className="wrap2 mt-[140px] desk:mt-[284px]">
+        <section id="contact" className="wrap2 mt-16 desk:mt-[140px]">
           <h2 className="t-h max-w-[898px]">
             <Hl text={t.finalTitle} />
           </h2>
@@ -298,7 +301,7 @@ export default function App() {
           </a>
         </section>
 
-        <section id="ebook" className="mt-[60px] bg-band px-6 pb-8 pt-10 text-center desk:mt-[140px] desk:pb-[120px] desk:pt-20">
+        <section id="ebook" className="mt-16 bg-ice px-6 pb-8 pt-10 text-center desk:mt-[140px] desk:pb-[120px] desk:pt-20">
           <h2 className="t-h4">{t.guideTitle}</h2>
           <p className="mx-auto mt-2 max-w-[716px] text-[18px] leading-7 desk:text-[20px] desk:leading-[30px]">
             {t.guideBody}

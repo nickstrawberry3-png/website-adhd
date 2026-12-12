@@ -8,6 +8,8 @@
   --color-dodger: #1e90ff;
   --color-sky: #00bfff;
   --color-band: #fbf8e6;
+  /* Homepage bands and FAQ boxes (12 Dec): light blue, so the page is one colour family. Yellow = buttons only. */
+  --color-ice: #eaf4ff;
   /* The homepage switches from the phone layout to the desktop layout here. */
   --breakpoint-desk: 75rem;
   --font-sans: "Poppins", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
@@ -52,10 +54,12 @@
   }
 }
 
-/* Homepage (Dec 2026): sizes measured on adhdwell.io at 390px and 1440px. First value = phone, desk = desktop. */
+/* Homepage (Dec 2026): sizes measured on adhdwell.io at 390px and 1440px. First value = phone, desk = desktop.
+   Spacing brief (12 Dec): side padding 24px phone / 96px desktop, content max 1200px, hero headline 32/40 phone
+   and 56/68 desktop, 64px (phone) / 140px (desktop) between sections, set in App.tsx. */
 @layer components {
-  .wrap2 { width: calc(100% - 96px); max-width: 1276px; margin-inline: auto; }
-  .t-hero { font-size: 36px; line-height: 54px; font-weight: 600; letter-spacing: 0; }
+  .wrap2 { width: calc(100% - 48px); max-width: 1200px; margin-inline: auto; }
+  .t-hero { font-size: 32px; line-height: 40px; font-weight: 600; letter-spacing: 0; }
   .t-h { font-size: 36px; line-height: 54px; font-weight: 600; letter-spacing: 0; }
   .t-xl { font-size: 48px; line-height: 72px; font-weight: 600; letter-spacing: 0; }
   .t-sub { font-size: 24px; line-height: 36px; }
@@ -71,14 +75,19 @@
   .btn2-gold { background: var(--color-gold); }
   .btn2-gold:hover { background: #f2cc00; }
   .btn2-line { border-color: var(--color-navy); }
-  .btn2-line:hover { background: var(--color-band); }
+  .btn2-line:hover { background: var(--color-ice); }
 
   @media (min-width: 75rem) {
-    .t-hero, .t-h { font-size: 64px; line-height: 96px; }
+    .wrap2 { width: calc(100% - 192px); }
+    /* 56/68 at full width. The headline needs a 756px column to sit on 3 lines at 56px, and the column is
+       (content width - 344px photo - 64px gap), so on narrower desktops the size steps down to keep 3 lines
+       (50px at 1280). */
+    .t-hero { font-size: min(56px, (min(100vw - 192px, 1200px) - 408px) * 0.0735); line-height: calc(68 / 56); }
+    .t-h { font-size: 64px; line-height: 96px; }
     .t-xl { font-size: 80px; line-height: 120px; font-weight: 700; }
     .t-sub { font-size: 32px; line-height: 48px; }
     .t-list { font-size: 36px; line-height: 54px; }
-    .t-card { font-size: 48px; line-height: 72px; }
+    .t-card { font-size: 28px; line-height: 40px; }
     .t-faq { font-size: 36px; line-height: 54px; }
     .t-h4 { font-size: 36px; line-height: 54px; }
     .btn2 { padding: 24px 32px; font-size: 32px; line-height: 36px; }
