@@ -6,6 +6,7 @@ type Copy = {
   h1: string
   sub: string
   cta: string
+  ctaNote: string
   watch: string
   creds: string[]
   aboutTitle: string
@@ -16,6 +17,8 @@ type Copy = {
   closeLabel: string
   result: string
   resultWho: string
+  result2: string
+  result2Who: string
   jaredQuote: string
   jaredWho: string
   methodTitle: string
@@ -34,10 +37,11 @@ type Copy = {
 
 export const translations: Record<Lang, Copy> = {
   en: {
-    book: 'Book a call',
+    book: 'Free Focus Audit',
     h1: 'Helping women with ADHD over 40 [[finally do the work]] they keep putting off',
     sub: 'Focus on our energy first, then build systems.',
     cta: 'Book Your Free Focus Audit',
+    ctaNote: 'Free, 45 to 60 minutes. You leave with a plan, whether you work with me or not.',
     watch: 'Watch how it works (3 min)',
     creds: [
       'MBChB, University of Edinburgh',
@@ -58,6 +62,8 @@ export const translations: Record<Lang, Copy> = {
     closeLabel: 'Close video',
     result: '14 hours a day on Instagram down to 3, in two weeks',
     resultWho: 'Zainab, self-employed HR consultant',
+    result2: 'From 60+ hour weeks to a 9 to 6 schedule, earning more.',
+    result2Who: 'Emma, nail salon owner',
     jaredQuote: '"I\'d put Nick Straw on my short list of coaches I\'d recommend to a woman over 40 with ADHD."',
     jaredWho: 'Jared Kallen, ADHD coach for 35 years',
     methodTitle: 'The [[Fuel, Focus, Finish]] Method',
@@ -91,10 +97,11 @@ export const translations: Record<Lang, Copy> = {
     rights: '© 2026 Dr Nick. All rights reserved.',
   },
   zh: {
-    book: '預約通話',
+    book: '免費 Focus Audit',
     h1: '幫助 40 歲以上有 ADHD 的女性[[終於完成]]一直拖著沒做的事',
     sub: '先照顧好我們的能量，再建立系統。',
     cta: '預約免費 Focus Audit',
+    ctaNote: '免費，45 到 60 分鐘。不管之後有沒有跟我合作，你都會帶著一份計畫離開。',
     watch: '看看怎麼進行（3 分鐘）',
     creds: ['MBChB，愛丁堡大學', '澳洲註冊醫師', 'ADHD Coaches Organization', 'Instagram 78K 追蹤'],
     aboutTitle: '我是 Dr Nick，我也有 [[ADHD]]',
@@ -110,6 +117,8 @@ export const translations: Record<Lang, Copy> = {
     closeLabel: '關閉影片',
     result: '每天滑 14 小時 Instagram，兩週內降到 3 小時',
     resultWho: 'Zainab，自雇人資顧問',
+    result2: '從每週工作 60 多小時，到朝九晚六，收入還更高。',
+    result2Who: 'Emma，美甲店老闆',
     jaredQuote: '「如果要推薦教練給 40 歲以上有 ADHD 的女性，Nick Straw 一定在我的名單上。」',
     jaredWho: 'Jared Kallen，35 年資歷的 ADHD 教練',
     methodTitle: '[[Fuel、Focus、Finish]] 方法',

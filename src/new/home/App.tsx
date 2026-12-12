@@ -7,7 +7,7 @@ import { translations } from './i18n'
 // Homepage of the redesign. The layout follows adhdwell.io section by section; the sizes live in
 // new.css (.wrap2, .t-*, .btn2). Phone values first, "desk:" = 1200px and wider.
 
-/** My own mark: a lightning bolt (energy first) + "Dr Nick" in the blue gradient. */
+/** My own mark: a stethoscope (Lucide icon, ISC licence) + "Dr Nick", both in the blue gradient. big = the footer one, dark on the blue band. */
 function Logo({ big = false }: { big?: boolean }) {
   return (
     <span className="inline-flex items-center gap-1.5 desk:gap-2.5">
@@ -15,22 +15,32 @@ function Logo({ big = false }: { big?: boolean }) {
         viewBox="0 0 24 24"
         aria-hidden="true"
         fill="none"
+        stroke={big ? '#1A1A2E' : 'url(#logo-a)'}
         strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"
         className={big ? 'size-[30px] desk:size-[44px]' : 'size-[22px] desk:size-[38px]'}
       >
-        <defs>
-          <linearGradient id={big ? 'logo-b' : 'logo-a'} x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stopColor="#1E90FF" />
-            <stop offset="1" stopColor="#00BFFF" />
-          </linearGradient>
-        </defs>
-        <path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z" stroke={`url(#${big ? 'logo-b' : 'logo-a'})`} />
+        {!big && (
+          <defs>
+            {/* userSpaceOnUse: the two straight lines have no width, so a box-based gradient would not paint them. */}
+            <linearGradient id="logo-a" gradientUnits="userSpaceOnUse" x1="2" y1="0" x2="22" y2="0">
+              <stop offset="0" stopColor="#1E90FF" />
+              <stop offset="1" stopColor="#00BFFF" />
+            </linearGradient>
+          </defs>
+        )}
+        <path d="M11 2v2" />
+        <path d="M5 2v2" />
+        <path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1" />
+        <path d="M8 15a6 6 0 0 0 12 0v-3" />
+        <circle cx="20" cy="10" r="2" />
       </svg>
       <span
-        className={`bg-gradient-to-r from-dodger to-sky bg-clip-text font-bold leading-none text-transparent ${
-          big ? 'text-[28px] desk:text-[44px]' : 'text-[21px] desk:text-[40px]'
+        className={`font-bold leading-none ${
+          big
+            ? 'text-[28px] text-navy desk:text-[44px]'
+            : 'bg-gradient-to-r from-dodger to-sky bg-clip-text text-[21px] text-transparent desk:text-[40px]'
         }`}
       >
         Dr Nick
@@ -38,6 +48,9 @@ function Logo({ big = false }: { big?: boolean }) {
     </span>
   )
 }
+
+// The one line under every yellow booking button.
+const note = 'text-[16px] leading-6 text-navy'
 
 // Fuel, Focus, Finish: one line icon each, in the step-circle blue.
 const stageIcons = [BatteryFull, Target, Flag]
@@ -75,7 +88,7 @@ export default function App() {
     <>
       <SkipLink />
 
-      {/* 1. Nav: logo, 中文, one button */}
+      {/* 1. Nav: logo, 中文, one button (48px tall on phones) */}
       <header className="sticky top-0 z-40 bg-white shadow-[0_12px_16px_-4px_rgba(16,24,40,0.08),0_4px_6px_-2px_rgba(16,24,40,0.03)]">
         <nav aria-label="Main" className="wrap2 flex h-[76px] items-center justify-between desk:h-[112px]">
           <a href={HOME} aria-label="Dr Nick, home" className="inline-flex min-h-11 items-center">
@@ -93,7 +106,7 @@ export default function App() {
             </button>
             <a
               href={CALENDLY}
-              className="inline-flex min-h-11 items-center rounded-lg bg-gold px-3.5 text-[16px] font-semibold leading-5 hover:bg-[#f2cc00] desk:min-h-[60px] desk:px-6 desk:text-[24px]"
+              className="inline-flex min-h-12 items-center whitespace-nowrap rounded-lg bg-gold px-3.5 text-[16px] font-semibold leading-5 hover:bg-[#f2cc00] desk:min-h-[60px] desk:px-6 desk:text-[24px]"
             >
               {t.book}
             </a>
@@ -103,36 +116,39 @@ export default function App() {
 
       <main id="main" tabIndex={-1} className="outline-none">
         {/* 2. Hero */}
-        <section className="wrap2 flex flex-col items-center pt-8 text-center desk:grid desk:grid-cols-[1fr_344px] desk:items-start desk:gap-x-16 desk:pt-12 desk:text-left">
-          <div>
+        <section className="wrap2 flex flex-col items-center pt-8 text-center desk:grid desk:grid-cols-[1fr_420px] desk:items-center desk:gap-x-12 desk:pt-6 desk:text-left">
+          <div className="min-w-0">
             <h1 className="t-hero max-w-[844px]">
               <Hl text={t.h1} />
             </h1>
             <p className="t-sub mt-6">{t.sub}</p>
-            {/* Desktop: side by side, 16px apart. At the full 32px button size the pair is wider than the
-                text column, so these two are 20px on desktop. They wrap if a screen is too narrow. */}
-            <div className="mt-8 grid gap-4 desk:mt-12 desk:flex desk:flex-wrap">
-              <a href={CALENDLY} className="btn2 btn2-gold desk:whitespace-nowrap desk:px-6 desk:py-4 desk:text-[20px] desk:leading-7">
+            {/* Desktop: side by side, 16px apart, 62px tall. At the full 32px button size the pair is wider than
+                the text column, so these two are 18px on desktop (16px on windows under 1280px, so they stay side by side). The small line sits under the yellow button:
+                between the two buttons on a phone, under the row on desktop. */}
+            <div className="mt-8 grid gap-x-4 gap-y-3 desk:flex desk:flex-wrap">
+              <a href={CALENDLY} className="btn2 btn2-gold desk:whitespace-nowrap desk:px-4 desk:py-4 desk:text-[16px] desk:leading-7 xl:px-5 xl:text-[18px]">
                 {t.cta}
               </a>
-              <a href={PROGRAMME} className="btn2 btn2-line desk:whitespace-nowrap desk:px-6 desk:py-4 desk:text-[20px] desk:leading-7">
+              <p className={`${note} desk:order-last desk:basis-full xl:whitespace-nowrap`}>{t.ctaNote}</p>
+              <a href={PROGRAMME} className="btn2 btn2-line mt-1 desk:mt-0 desk:whitespace-nowrap desk:px-4 desk:py-4 desk:text-[16px] desk:leading-7 xl:px-5 xl:text-[18px]">
                 {t.watch}
               </a>
             </div>
           </div>
           {/* After the text in the code, so on a phone it sits under the buttons. */}
           <img
-            src="/assets/new/nick-hero.webp"
+            src="/assets/new/nick-hero-cut.webp"
             alt="Dr Nick Straw"
             width={720}
             height={720}
             fetchPriority="high"
-            className="mt-8 size-[200px] rounded-full object-cover desk:mt-0 desk:size-[344px] desk:self-start"
+            className="photo-grad mt-8 size-[200px] rounded-full object-cover desk:mt-0 desk:size-[420px]"
           />
         </section>
 
-        {/* 3. Credentials row (where his logo strip sits) */}
-        <section aria-label="Credentials" className="wrap2 mt-16 desk:mt-20">
+        {/* 3. Credentials row (where his logo strip sits). Close under the hero on desktop, so the whole row
+            shows on the first screen of a 1280 x 680 window and is not cut by the bottom edge. */}
+        <section aria-label="Credentials" className="wrap2 mt-16 desk:mt-10">
           <ul className="grid grid-cols-2 items-start gap-x-4 gap-y-6 text-center text-[22px] font-semibold leading-[30px] text-navy desk:flex desk:items-center desk:justify-center desk:gap-x-5 desk:gap-y-0">
             {t.creds.flatMap((c, i) => [
               i > 0 && (
@@ -147,60 +163,8 @@ export default function App() {
           </ul>
         </section>
 
-        {/* 4. About */}
-        <section
-          id="about"
-          className="wrap2 mt-16 flex flex-col items-center text-center desk:mt-20 desk:grid desk:grid-cols-[344px_1fr] desk:items-start desk:gap-x-[92px] desk:text-left"
-        >
-          <img
-            src="/assets/new/nick-about.webp"
-            alt="Dr Nick"
-            width={640}
-            height={640}
-            loading="lazy"
-            className="size-[216px] rounded-full object-cover desk:mt-3 desk:size-[344px]"
-          />
-          <div>
-            <h2 className="t-h mt-12 desk:mt-0">
-              <Hl text={t.aboutTitle} />
-            </h2>
-            <p className="t-sub mt-6 desk:mt-8">{t.aboutBody}</p>
-          </div>
-        </section>
-
-        {/* 5. How it works */}
-        <section className="wrap2 mt-16 desk:mt-[140px]">
-          <h2 className="t-h mb-16 desk:mb-14">
-            <Hl text={t.howTitle} />
-          </h2>
-          <ol className="grid gap-14">
-            {t.steps.map((s, i) => (
-              <li key={s.title} className="flex items-center">
-                <span
-                  aria-hidden="true"
-                  className="flex size-12 shrink-0 items-center justify-center rounded-full bg-sky text-[32px] font-semibold leading-9"
-                >
-                  {i + 1}
-                </span>
-                <p className="t-list ml-6">
-                  <strong className="font-semibold">{s.title}</strong> {s.text}
-                </p>
-              </li>
-            ))}
-          </ol>
-          {/* Yellow first, so on a phone it sits on top. Side by side on desktop. */}
-          <div className="mt-14 grid gap-4 desk:mt-16 desk:flex desk:flex-wrap">
-            <a href={CALENDLY} className="btn2 btn2-gold desk:whitespace-nowrap">
-              {t.cta}
-            </a>
-            <a href={PROGRAMME} className="btn2 btn2-line desk:whitespace-nowrap">
-              {t.watch}
-            </a>
-          </div>
-        </section>
-
-        {/* 6. One large testimonial */}
-        <section className="mt-16 bg-ice py-[60px] desk:mt-[140px] desk:py-24">
+        {/* 4. Testimonial band, straight after the credentials: Zainab (video), Emma, then Jared */}
+        <section className="mt-16 bg-ice py-[60px] desk:mt-20 desk:py-24">
           <div className="wrap2">
             <div className="flex flex-col items-center text-center desk:grid desk:grid-cols-[344px_1fr] desk:items-center desk:gap-x-[103px] desk:text-left">
               <button
@@ -225,6 +189,10 @@ export default function App() {
                 <p className="t-list mt-12 font-semibold desk:mt-0">{t.result}</p>
                 <p className="mt-6 text-[20px] font-medium leading-[30px] desk:text-[24px] desk:leading-7">
                   {t.resultWho}
+                </p>
+                <p className="t-list mt-10 font-semibold desk:mt-12">{t.result2}</p>
+                <p className="mt-6 text-[20px] font-medium leading-[30px] desk:text-[24px] desk:leading-7">
+                  {t.result2Who}
                 </p>
               </div>
             </div>
@@ -260,6 +228,55 @@ export default function App() {
           </button>
         </dialog>
 
+        {/* 5. About */}
+        <section
+          id="about"
+          className="wrap2 mt-16 flex flex-col items-center text-center desk:mt-[140px] desk:grid desk:grid-cols-[344px_1fr] desk:items-start desk:gap-x-[92px] desk:text-left"
+        >
+          <img
+            src="/assets/new/nick-about-cut.webp"
+            alt="Dr Nick"
+            width={720}
+            height={720}
+            loading="lazy"
+            className="photo-grad size-[216px] rounded-full object-cover desk:mt-3 desk:size-[344px]"
+          />
+          <div>
+            <h2 className="t-h mt-12 desk:mt-0">
+              <Hl text={t.aboutTitle} />
+            </h2>
+            <p className="t-sub mt-6 desk:mt-8">{t.aboutBody}</p>
+          </div>
+        </section>
+
+        {/* 6. How it works */}
+        <section className="wrap2 mt-16 desk:mt-[140px]">
+          <h2 className="t-h mb-16 desk:mb-14">
+            <Hl text={t.howTitle} />
+          </h2>
+          <ol className="grid gap-14">
+            {t.steps.map((s, i) => (
+              <li key={s.title} className="flex items-center">
+                <span
+                  aria-hidden="true"
+                  className="flex size-12 shrink-0 items-center justify-center rounded-full bg-sky text-[32px] font-semibold leading-9"
+                >
+                  {i + 1}
+                </span>
+                <p className="t-list ml-6">
+                  <strong className="font-semibold">{s.title}</strong> {s.text}
+                </p>
+              </li>
+            ))}
+          </ol>
+          <div className="mt-14 grid gap-3 desk:mt-16 desk:justify-items-start">
+            <a href={CALENDLY} className="btn2 btn2-gold desk:whitespace-nowrap">
+              {t.cta}
+            </a>
+            <p className={note}>{t.ctaNote}</p>
+          </div>
+        </section>
+
         {/* 7. Fuel, Focus, Finish cards */}
         <section className="wrap2 mt-16 desk:mt-[140px]">
           <h2 className="t-xl desk:text-center">
@@ -269,12 +286,12 @@ export default function App() {
             {t.stages.map((s, i) => {
               const Icon = stageIcons[i]
               return (
-                <a key={s.name} href={PROGRAMME} className="group block">
+                <div key={s.name}>
                   <Icon aria-hidden="true" strokeWidth={1.5} className="mx-auto size-16 text-sky" />
-                  <p className="t-card mt-6 text-center group-hover:underline desk:mt-5">
+                  <p className="t-card mt-6 text-center desk:mt-5">
                     <span className="text-dodger">{s.name}</span> {s.line}
                   </p>
-                </a>
+                </div>
               )
             })}
           </div>
@@ -303,13 +320,11 @@ export default function App() {
           <h2 className="t-h max-w-[898px]">
             <Hl text={t.finalTitle} />
           </h2>
-          <div className="mt-8 grid gap-4 desk:mt-12 desk:flex desk:flex-wrap">
+          <div className="mt-8 grid gap-3 desk:mt-12 desk:justify-items-start">
             <a href={CALENDLY} className="btn2 btn2-gold desk:whitespace-nowrap">
               {t.cta}
             </a>
-            <a href={PROGRAMME} className="btn2 btn2-line desk:whitespace-nowrap">
-              {t.watch}
-            </a>
+            <p className={note}>{t.ctaNote}</p>
           </div>
         </section>
 
@@ -320,7 +335,7 @@ export default function App() {
           </p>
           <a
             href={GUIDE}
-            className="mt-6 inline-flex min-h-14 w-full items-center justify-center rounded-lg bg-gold px-6 text-[18px] font-semibold hover:bg-[#f2cc00] desk:w-auto"
+            className="mt-6 inline-flex min-h-14 w-full items-center justify-center rounded-lg border-2 border-navy bg-white px-6 text-[18px] font-semibold hover:underline desk:w-auto"
           >
             {t.guideLink}
           </a>
@@ -328,7 +343,7 @@ export default function App() {
       </main>
 
       {/* 11. Footer */}
-      <footer className="bg-white py-8 desk:py-[43px]">
+      <footer className="foot-grad py-8 font-medium text-navy desk:py-[43px]">
         <div className="wrap2 desk:flex desk:items-start desk:justify-between">
           <div>
             <a href={HOME} aria-label="Dr Nick, home" className="inline-flex">
