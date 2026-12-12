@@ -105,4 +105,4 @@ It varies a lot. In one study of new daily habits, it took an estimated 18 to 25
 
 Book a free Focus Audit. We find which part of your week is breaking down and build a plan around your energy.
 
-[Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=why-did-my-adhd-coping-strategies-stop-working-in-my-40s)
+[Book a Focus Audit](/focus-audit/?utm_source=website&utm_medium=blog&utm_campaign=focus_audit&utm_content=why-did-my-adhd-coping-strategies-stop-working-in-my-40s)

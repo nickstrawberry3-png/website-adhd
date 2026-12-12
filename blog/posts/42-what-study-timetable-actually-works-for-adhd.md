@@ -91,4 +91,4 @@ Only if it reduces friction. If you are configuring it more than using it, it ha
 
 Book a free Focus Audit. We will build the one page version that survives a bad week.
 
-[Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=what-study-timetable-actually-works-for-adhd)
+[Book a Focus Audit](/focus-audit/?utm_source=website&utm_medium=blog&utm_campaign=focus_audit&utm_content=what-study-timetable-actually-works-for-adhd)

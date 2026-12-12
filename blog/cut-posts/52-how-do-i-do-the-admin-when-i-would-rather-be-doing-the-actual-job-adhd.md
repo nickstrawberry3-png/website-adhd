@@ -84,4 +84,4 @@ Then the person is missing. A slot nobody checks is a plan, and plans are what h
 
 Book a free Focus Audit. We will set the slot and the trigger that makes it happen.
 
-[Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=how-do-i-do-the-admin-when-i-would-rather-be-doing-the-actual-job-adhd)
+[Book a Focus Audit](/focus-audit/?utm_source=website&utm_medium=blog&utm_campaign=focus_audit&utm_content=how-do-i-do-the-admin-when-i-would-rather-be-doing-the-actual-job-adhd)

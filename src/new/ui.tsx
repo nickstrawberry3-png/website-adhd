@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Mail } from 'lucide-react'
-import { CALENDLY, HOME, INSTAGRAM } from './site'
+import { HOME, INSTAGRAM, bookLink } from './site'
 
 export type Lang = 'en' | 'zh'
 
@@ -38,7 +38,7 @@ export function BookButton({
 }) {
   return (
     <a
-      href={CALENDLY}
+      href={bookLink('quiz', 'result')}
       className={`inline-flex min-h-14 items-center justify-center rounded-xl px-7 py-3 text-center text-lg ${gold} ${className}`}
     >
       {children}
@@ -129,10 +129,13 @@ const langClass =
 export function SiteNav({
   zh = false,
   book = 'Free Focus Audit',
+  page,
   onToggleLang,
 }: {
   zh?: boolean
   book?: string
+  /** Which page this nav is on, for the booking link's tracking tags. */
+  page: string
   onToggleLang?: () => void
 }) {
   return (
@@ -158,7 +161,7 @@ export function SiteNav({
             </a>
           )}
           <a
-            href={CALENDLY}
+            href={bookLink(page, 'nav')}
             className="inline-flex min-h-12 items-center whitespace-nowrap rounded-lg bg-sun px-3.5 text-[16px] font-semibold leading-5 hover:bg-[#f5b800] desk:px-5"
           >
             {book}
@@ -170,10 +173,10 @@ export function SiteNav({
 }
 
 /** The yellow booking button (hero size) with the one small line under it. */
-export function Book({ className = '' }: { className?: string }) {
+export function Book({ page, button, className = '' }: { page: string; button: string; className?: string }) {
   return (
     <div className={`grid gap-3 ${className}`}>
-      <a href={CALENDLY} className={`btn2 btn2-gold ${bookSize}`}>
+      <a href={bookLink(page, button)} className={`btn2 btn2-gold ${bookSize}`}>
         Book Your Free Focus Audit
       </a>
       <p className={note}>Free, 45 to 60 minutes. You leave with a plan, whether you work with me or not.</p>

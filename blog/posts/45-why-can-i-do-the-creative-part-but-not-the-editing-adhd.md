@@ -83,4 +83,4 @@ Rarely. Learning new software is a satisfying project that replaces editing, and
 
 Book a free Focus Audit. We will find what gets you into the project and what gets it delivered.
 
-[Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=why-can-i-do-the-creative-part-but-not-the-editing-adhd)
+[Book a Focus Audit](/focus-audit/?utm_source=website&utm_medium=blog&utm_campaign=focus_audit&utm_content=why-can-i-do-the-creative-part-but-not-the-editing-adhd)

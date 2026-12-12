@@ -107,4 +107,4 @@ No, it's optional. Coaching has only small studies so far, so think of it as pra
 
 Book a free Focus Audit. We pick the one or two changes that will make the biggest difference first.
 
-[Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=just-diagnosed-with-adhd-at-45-what-should-i-do-first)
+[Book a Focus Audit](/focus-audit/?utm_source=website&utm_medium=blog&utm_campaign=focus_audit&utm_content=just-diagnosed-with-adhd-at-45-what-should-i-do-first)

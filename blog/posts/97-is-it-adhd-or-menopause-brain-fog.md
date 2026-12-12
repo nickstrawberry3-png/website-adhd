@@ -107,4 +107,4 @@ For women over 45, UK guidance says perimenopause is usually spotted from sympto
 
 Book a free Focus Audit. We set up the reminders and routines that take the pressure off your memory, alongside whatever your doctor suggests.
 
-[Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=is-it-adhd-or-menopause-brain-fog)
+[Book a Focus Audit](/focus-audit/?utm_source=website&utm_medium=blog&utm_campaign=focus_audit&utm_content=is-it-adhd-or-menopause-brain-fog)

@@ -93,4 +93,4 @@ Start with automating the fixed payments and getting one person checking on the 
 
 Book a free Focus Audit. We will find where the energy goes after a push and what to build before the next one.
 
-[Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=why-does-my-business-stall-every-time-it-starts-going-well-adhd)
+[Book a Focus Audit](/focus-audit/?utm_source=website&utm_medium=blog&utm_campaign=focus_audit&utm_content=why-does-my-business-stall-every-time-it-starts-going-well-adhd)

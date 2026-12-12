@@ -91,4 +91,4 @@ A little, and be careful. A partner who becomes your manager usually resents it.
 
 Book a free Focus Audit. We will find one thing to put in place that they would actually notice.
 
-[Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=how-do-i-explain-adhd-to-my-partner)
+[Book a Focus Audit](/focus-audit/?utm_source=website&utm_medium=blog&utm_campaign=focus_audit&utm_content=how-do-i-explain-adhd-to-my-partner)

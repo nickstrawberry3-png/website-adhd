@@ -18,6 +18,25 @@ Nick asked for every Focus Audit booking link on the site to go to Christopher's
 
 Nothing else was changed. Blog post files themselves were not edited: they all link to /focus-audit/.
 
+## Tracking tags (added 12 Dec 2026): these STAY when switching back
+
+Every booking link now ends with tags, so each booking shows where it came from:
+`?utm_source=website&utm_medium=[PAGE]&utm_content=[BUTTON]`
+
+| Where | File | Tags |
+|---|---|---|
+| New homepage (English) | `src/new/home/App.tsx` + `src/new/ui.tsx` (nav) | medium `homepage`; content `nav`, `hero`, `how-it-works`, `final` |
+| New homepage (Chinese) | same | medium `chinese`; same four buttons |
+| New /work-with-me/ | `src/new/programme/App.tsx` + `src/new/ui.tsx` | medium `work-with-me`; content `nav`, `hero`, `fuel-focus-finish`, `final` |
+| /old/work-with-me/ calendar | `src/programme/App.tsx` + `src/components/Calendly.tsx` | medium `old-work-with-me`; content `calendar` |
+| /quiz/ calendar | `src/quiz/App.tsx` + `src/components/Calendly.tsx` | medium `quiz`; content `calendar` |
+| /free/ button | `src/free/App.tsx` | medium `free`; content `final` |
+| /focus-audit/ short link | `public/focus-audit/index.html` | adds source `website`, medium `blog` unless the incoming link already has them; keeps every tag it receives |
+| Blog posts (all, plus the build script) | `blog/posts/*.md`, `blog/cut-posts/*.md`, `scripts/build-blog.mjs` | link to /focus-audit/ with source `website`, medium `blog`, campaign `focus_audit`, content = the post's name |
+| /llms.txt | `scripts/build-blog.mjs` | medium `llms-txt`; content `key-pages` |
+
+The tag format lives in `bookLink` in `src/new/site.ts`. The switch-back command below only swaps the Calendly address in front of the `?`, so the tags are kept. After switching back, check one button: the address must still end with the `utm_` tags.
+
 ## To switch back to Nick's link
 
 Run this from the repo root, then build, check and push (`git push origin blog:main`):

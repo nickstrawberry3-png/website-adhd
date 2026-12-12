@@ -170,7 +170,7 @@ function renderPost(p, live) {
     .replace(/<\/table>/g, '</table></div>')
   const next = p.readNext.filter((r) => live.has(r.slug))
   // Book button keeps the post's UTM tags. A post pasted without them gets them added, so every booking is traceable.
-  const tagged = `${BOOK}?utm_source=blog&amp;utm_medium=website&amp;utm_campaign=focus_audit&amp;utm_content=${p.slug}`
+  const tagged = `${BOOK}?utm_source=website&amp;utm_medium=blog&amp;utm_campaign=focus_audit&amp;utm_content=${p.slug}`
   const cta = marked
     .parse(p.cta)
     .replace(/href="\/focus-audit\/?([^"]*)"/, (_, q) => `class="button" href="${q.includes("utm_") ? BOOK + q : tagged}"`)
@@ -335,7 +335,7 @@ function renderLlms(posts) {
 
 - [Home](${SITE}/): who Dr Nick is
 - [Frictionless Focus programme](${SITE}/work-with-me/): how the programme works
-- [Book a free Focus Audit](https://calendly.com/adhdcoach-christopher/free-focus-audit): the free first call
+- [Book a free Focus Audit](https://calendly.com/adhdcoach-christopher/free-focus-audit?utm_source=website&utm_medium=llms-txt&utm_content=key-pages): the free first call
 
 ## Blog
 

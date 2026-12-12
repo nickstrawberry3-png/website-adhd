@@ -83,4 +83,4 @@ Finish or kill two. Not pause, kill, in writing, so they stop taking up attentio
 
 Book a free Focus Audit. We will pick one and set up what keeps you on it past week six.
 
-[Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=how-do-i-pick-one-idea-and-stay-with-it-adhd)
+[Book a Focus Audit](/focus-audit/?utm_source=website&utm_medium=blog&utm_campaign=focus_audit&utm_content=how-do-i-pick-one-idea-and-stay-with-it-adhd)

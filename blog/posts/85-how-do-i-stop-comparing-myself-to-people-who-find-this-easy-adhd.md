@@ -94,4 +94,4 @@ It softens as your own record gets longer and more visible, which is one more re
 
 Book a free Focus Audit. We will look at where the extra cost is going.
 
-[Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=how-do-i-stop-comparing-myself-to-people-who-find-this-easy-adhd)
+[Book a Focus Audit](/focus-audit/?utm_source=website&utm_medium=blog&utm_campaign=focus_audit&utm_content=how-do-i-stop-comparing-myself-to-people-who-find-this-easy-adhd)

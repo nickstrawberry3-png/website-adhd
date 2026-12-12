@@ -88,4 +88,4 @@ Not automatically, and this pattern is a warning sign. If the project only moves
 
 Book a free Focus Audit. We will set up the structure the project does not have.
 
-[Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=why-do-i-only-work-on-my-business-when-i-am-avoiding-my-job-adhd)
+[Book a Focus Audit](/focus-audit/?utm_source=website&utm_medium=blog&utm_campaign=focus_audit&utm_content=why-do-i-only-work-on-my-business-when-i-am-avoiding-my-job-adhd)

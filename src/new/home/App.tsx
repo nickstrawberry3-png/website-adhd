@@ -49,6 +49,11 @@ export default function App() {
     document.documentElement.lang = zh ? 'zh-TW' : 'en'
   }, [zh])
 
+  // Booking links with tracking tags: which page (English or Chinese homepage) and which button. Same format as
+  // bookLink in site.ts.
+  const page = zh ? 'chinese' : 'homepage'
+  const book = (button: string) => `${CALENDLY}?utm_source=website&utm_medium=${page}&utm_content=${button}`
+
   const playVideo = () => {
     dialog.current?.showModal()
     video.current?.play().catch(() => {})
@@ -58,7 +63,7 @@ export default function App() {
     <>
       <SkipLink />
 
-      <SiteNav zh={zh} book={t.book} onToggleLang={() => setLang((l) => (l === 'en' ? 'zh' : 'en'))} />
+      <SiteNav zh={zh} page={page} book={t.book} onToggleLang={() => setLang((l) => (l === 'en' ? 'zh' : 'en'))} />
 
       <main id="main" tabIndex={-1} className="outline-none">
         {/* 2. Hero: pale blue wash, full width, fading to white. The first screen shows only the hero. */}
@@ -73,7 +78,7 @@ export default function App() {
                   the text column, so these two are 18px on desktop (16px on windows under 1280px, so they stay side by side). The small line sits under the yellow button:
                   between the two buttons on a phone, under the row on desktop. */}
               <div className="mt-8 grid gap-x-4 gap-y-3 desk:flex desk:flex-wrap">
-                <a href={CALENDLY} className={`btn2 btn2-gold ${bookSize}`}>
+                <a href={book('hero')} className={`btn2 btn2-gold ${bookSize}`}>
                   {t.cta}
                 </a>
                 <p className={`${note} desk:order-last desk:basis-full xl:whitespace-nowrap`}>{t.ctaNote}</p>
@@ -226,7 +231,7 @@ export default function App() {
             ))}
           </ol>
           <div className="mt-14 grid gap-3 desk:mt-16 desk:justify-items-start">
-            <a href={CALENDLY} className={`btn2 btn2-gold ${bookSize}`}>
+            <a href={book('how-it-works')} className={`btn2 btn2-gold ${bookSize}`}>
               {t.cta}
             </a>
             <p className={note}>{t.ctaNote}</p>
@@ -277,7 +282,7 @@ export default function App() {
             <Hl text={t.finalTitle} />
           </h2>
           <div className="mt-8 grid gap-3 desk:mt-12 desk:justify-items-start">
-            <a href={CALENDLY} className={`btn2 btn2-gold ${bookSize}`}>
+            <a href={book('final')} className={`btn2 btn2-gold ${bookSize}`}>
               {t.cta}
             </a>
             <p className={note}>{t.ctaNote}</p>

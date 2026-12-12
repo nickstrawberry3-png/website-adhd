@@ -59,7 +59,7 @@ export default function App() {
             </p>
             <div className="mt-8 flex justify-center">
               <a
-                href={CALENDLY_PAGE}
+                href={`${CALENDLY_PAGE}?utm_source=website&utm_medium=free&utm_content=final`}
                 className="inline-flex min-h-14 w-full max-w-[400px] items-center justify-center rounded-full bg-gold px-8 py-4 text-center text-[1.0625rem] font-bold text-ink shadow-[0_10px_40px_-12px_rgba(255,215,0,0.55)] transition-[transform,box-shadow] duration-200 hover:-translate-y-0.5"
               >
                 Book Your Free Focus Audit →

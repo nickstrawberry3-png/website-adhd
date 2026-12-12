@@ -83,4 +83,4 @@ Close the book and say it out loud. If you cannot, you did not, regardless of ho
 
 Book a free Focus Audit. We will look at how you study and where the time is going.
 
-[Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=how-do-i-stop-re-reading-the-same-page-over-and-over-adhd)
+[Book a Focus Audit](/focus-audit/?utm_source=website&utm_medium=blog&utm_campaign=focus_audit&utm_content=how-do-i-stop-re-reading-the-same-page-over-and-over-adhd)

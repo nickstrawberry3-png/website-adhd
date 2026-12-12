@@ -85,4 +85,4 @@ For many people yes, which may matter more than the direct focus effect, since s
 
 Book a free Focus Audit. We will look at where it fits in your actual week.
 
-[Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=does-exercise-help-adhd-focus)
+[Book a Focus Audit](/focus-audit/?utm_source=website&utm_medium=blog&utm_campaign=focus_audit&utm_content=does-exercise-help-adhd-focus)

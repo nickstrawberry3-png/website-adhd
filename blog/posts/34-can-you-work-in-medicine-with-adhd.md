@@ -89,4 +89,4 @@ Often, yes, because the proportion of unstructured administrative work increases
 
 Book a free Focus Audit. We will find which part is actually costing you and what to change.
 
-[Book a Focus Audit](/focus-audit/?utm_source=blog&utm_medium=website&utm_campaign=focus_audit&utm_content=can-you-work-in-medicine-with-adhd)
+[Book a Focus Audit](/focus-audit/?utm_source=website&utm_medium=blog&utm_campaign=focus_audit&utm_content=can-you-work-in-medicine-with-adhd)

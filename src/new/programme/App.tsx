@@ -123,7 +123,7 @@ export default function App() {
   return (
     <>
       <SkipLink />
-      <SiteNav />
+      <SiteNav page="work-with-me" />
 
       <main id="main" tabIndex={-1} className="outline-none">
         {/* Hero: same pale blue wash as the homepage, everything centred: headline, subline, the VSL, then the
@@ -139,7 +139,7 @@ export default function App() {
               Frictionless Focus: monthly 1:1 ADHD coaching. Focus on our energy first, then build systems.
             </p>
             <Vsl className="mt-8 w-full desk:mt-6 desk:h-[min(569px,calc(100svh-353px))] desk:min-h-[280px] xl:h-[min(569px,calc(100svh-317px))] desk:w-auto" />
-            <Book className="mt-8 w-full desk:mt-6 desk:w-auto desk:justify-items-center" />
+            <Book page="work-with-me" button="hero" className="mt-8 w-full desk:mt-6 desk:w-auto desk:justify-items-center" />
           </div>
         </section>
 
@@ -273,7 +273,7 @@ export default function App() {
           <p className="t-sub mt-10 desk:mt-14">
             1:1 accountability runs through every month. It's monthly, and you can stop at the end of any month.
           </p>
-          <Book className="mt-10 desk:mt-12 desk:justify-items-start" />
+          <Book page="work-with-me" button="fuel-focus-finish" className="mt-10 desk:mt-12 desk:justify-items-start" />
         </section>
 
         {/* Who I am: same cut-out photo and gradient circle as the homepage */}
@@ -347,7 +347,7 @@ export default function App() {
             <p className="t-sub mx-auto mt-6 max-w-[898px]">
               Book your free Focus Audit (45 to 60 minutes). You'll leave with a clear next step.
             </p>
-            <Book className="mt-8 justify-items-center desk:mt-12" />
+            <Book page="work-with-me" button="final" className="mt-8 justify-items-center desk:mt-12" />
           </div>
         </section>
       </main>
