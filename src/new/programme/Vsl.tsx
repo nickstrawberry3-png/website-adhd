@@ -7,7 +7,9 @@ const VSL_SRC = '/assets/vsl-dec.mp4'
 const VSL_POSTER = '/assets/vsl-dec-poster.jpg'
 const VSL_CAPTIONS = '/assets/vsl-dec-captions.vtt'
 
-/** Nothing moves until the visitor taps play: a still cover first, then the video with normal controls. */
+/** Nothing moves until the visitor taps play: a still cover first, then the video with normal controls.
+    The play button sits at the bottom centre, 24px from the edge (a little smaller on desktop, where the video
+    can be as narrow as 169px). */
 export default function Vsl({ className = '' }: { className?: string }) {
   const ref = useRef<HTMLVideoElement>(null)
   const [started, setStarted] = useState(false)
@@ -36,9 +38,9 @@ export default function Vsl({ className = '' }: { className?: string }) {
           type="button"
           onClick={start}
           aria-label="Play the video (3 minutes)"
-          className="absolute inset-0 flex items-center justify-center"
+          className="absolute inset-0 flex items-end justify-center pb-6"
         >
-          <span className="flex min-h-14 items-center gap-2 rounded-lg bg-sun px-6 text-[18px] font-semibold text-navy hover:bg-[#f5b800]">
+          <span className="flex min-h-14 items-center gap-2 whitespace-nowrap rounded-lg bg-sun px-6 text-[18px] font-semibold text-navy hover:bg-[#f5b800] desk:min-h-12 desk:px-4 desk:text-[16px]">
             <Play className="size-5 fill-current" aria-hidden="true" />
             Play video
           </span>

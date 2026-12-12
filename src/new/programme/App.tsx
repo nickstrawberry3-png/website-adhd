@@ -126,20 +126,21 @@ export default function App() {
       <SiteNav page="work-with-me" />
 
       <main id="main" tabIndex={-1} className="outline-none">
-        {/* Hero: same pale blue wash as the homepage, everything centred: headline, subline, the VSL, then the
-            yellow button and its small line. On desktop the video is as tall as the window allows, so its play
-            button and the top of the yellow button show on the first screen (317px = nav + text + gaps + 24px of
-            button). On phones the video is full width. */}
-        <section className="hero-wash pt-8 desk:pb-8 desk:pt-6">
+        {/* Hero: same pale blue wash as the homepage, everything centred: headline, subline (two lines), the VSL,
+            then the yellow button and its small line. Gaps: 16px, 24px, 24px. On desktop the video takes the height
+            that is left on the first screen (423px = nav + text + button + small line + gaps), never under 300px
+            and never over 569px. On phones the video is full width. */}
+        <section className="hero-wash pt-8 desk:pb-2 desk:pt-2">
           <div className="wrap2 flex flex-col items-center text-center">
             <h1 className="t-hero">
               <Hl text="Break the [[Burnout Loop]]" />
             </h1>
-            <p className="t-sub mt-6 desk:mt-4 desk:text-[24px] desk:leading-9">
-              Frictionless Focus: monthly 1:1 ADHD coaching. Focus on our energy first, then build systems.
+            <p className="t-sub mt-4 max-w-[760px] desk:text-[24px] desk:leading-9">
+              <span className="block">Frictionless Focus: monthly 1:1 ADHD coaching.</span>
+              <span className="block">Focus on our energy first, then build systems.</span>
             </p>
-            <Vsl className="mt-8 w-full desk:mt-6 desk:h-[min(569px,calc(100svh-353px))] desk:min-h-[280px] xl:h-[min(569px,calc(100svh-317px))] desk:w-auto" />
-            <Book page="work-with-me" button="hero" className="mt-8 w-full desk:mt-6 desk:w-auto desk:justify-items-center" />
+            <Vsl className="mt-6 w-full desk:h-[clamp(300px,calc(100svh-423px),569px)] desk:w-auto" />
+            <Book page="work-with-me" button="hero" className="mt-6 w-full desk:w-auto desk:justify-items-center" />
           </div>
         </section>
 
@@ -150,21 +151,18 @@ export default function App() {
           </h2>
 
           <article className="mt-8 rounded-2xl bg-ice p-6 desk:mt-12 desk:p-12">
-            <h3 className="text-wrap text-[28px] font-semibold leading-9 desk:text-[36px] desk:leading-[48px]">
-              From 70-hour weeks, 7 days a week, to 9 to 6, five days a week
+            <h3 className="text-wrap text-[28px] font-bold leading-9 desk:whitespace-nowrap desk:text-[40px] desk:leading-[48px]">
+              From 70-hour, 7-day weeks to 9 to 6
             </h3>
             <dl className="mt-8 grid gap-6 md:grid-cols-3 md:gap-8">
               {EMMA_NUMBERS.map((n) => (
                 <div key={n.label} className="flex flex-col-reverse justify-end">
-                  <dt className="mt-1 text-[16px] leading-6">{n.label}</dt>
-                  <dd className="whitespace-nowrap text-[48px] font-bold leading-[56px] text-dodger">{n.big}</dd>
+                  <dt className="text-[16px] leading-6">{n.label}</dt>
+                  <dd className="whitespace-nowrap text-[40px] font-bold leading-[48px] text-dodger">{n.big}</dd>
                 </div>
               ))}
             </dl>
-            <p className="mt-8 text-[18px] leading-7 desk:text-[20px] desk:leading-8">
-              She got her priorities straight, raised her prices and hired help.
-            </p>
-            <p className={who}>Emma, nail salon owner</p>
+            <p className="mt-6 text-[18px] font-normal leading-7 text-[#5A5F73]">Emma, nail salon owner</p>
           </article>
 
           <div className="mt-16 grid gap-12 md:grid-cols-3 md:gap-8 desk:mt-20">
