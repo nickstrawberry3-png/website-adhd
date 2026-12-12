@@ -54,6 +54,12 @@ function Logo({ big = false }: { big?: boolean }) {
 // The one line under every yellow booking button.
 const note = 'text-[16px] leading-6 text-navy'
 
+// The name under a result or quote: small and grey, 8px under its text.
+const who = 'mt-2 text-[18px] font-normal leading-7 text-[#5A5F73]'
+
+// Every yellow booking button is the hero size on desktop (18px text, 62px tall; 16px text under 1280px wide).
+const bookSize = 'desk:whitespace-nowrap desk:px-4 desk:py-4 desk:text-[16px] desk:leading-7 xl:px-5 xl:text-[18px]'
+
 // Fuel, Focus, Finish: one line icon each, in the step-circle blue.
 const stageIcons = [BatteryFull, Target, Flag]
 
@@ -129,11 +135,11 @@ export default function App() {
                   the text column, so these two are 18px on desktop (16px on windows under 1280px, so they stay side by side). The small line sits under the yellow button:
                   between the two buttons on a phone, under the row on desktop. */}
               <div className="mt-8 grid gap-x-4 gap-y-3 desk:flex desk:flex-wrap">
-                <a href={CALENDLY} className="btn2 btn2-gold desk:whitespace-nowrap desk:px-4 desk:py-4 desk:text-[16px] desk:leading-7 xl:px-5 xl:text-[18px]">
+                <a href={CALENDLY} className={`btn2 btn2-gold ${bookSize}`}>
                   {t.cta}
                 </a>
                 <p className={`${note} desk:order-last desk:basis-full xl:whitespace-nowrap`}>{t.ctaNote}</p>
-                <a href={PROGRAMME} className="btn2 btn2-line mt-1 desk:mt-0 desk:whitespace-nowrap desk:px-4 desk:py-4 desk:text-[16px] desk:leading-7 xl:px-5 xl:text-[18px]">
+                <a href={PROGRAMME} className={`btn2 btn2-line mt-1 desk:mt-0 ${bookSize}`}>
                   {t.watch}
                 </a>
               </div>
@@ -188,18 +194,19 @@ export default function App() {
               </button>
               <div>
                 <p className="t-list mt-12 font-semibold desk:mt-0">{t.result}</p>
-                <p className="mt-6 text-[20px] font-medium leading-[30px] desk:text-[24px] desk:leading-7">
-                  {t.resultWho}
-                </p>
-                <p className="t-list mt-10 font-semibold desk:mt-12">{t.result2}</p>
-                <p className="mt-6 text-[20px] font-medium leading-[30px] desk:text-[24px] desk:leading-7">
-                  {t.result2Who}
-                </p>
+                <p className={who}>{t.resultWho}</p>
+                <p className="t-list mt-10 font-semibold">{t.result2}</p>
+                <p className={who}>{t.result2Who}</p>
               </div>
             </div>
-            <figure className="mt-12 border-t border-navy/20 pt-10 text-center desk:mt-16 desk:pt-12">
-              <blockquote className="text-[20px] leading-[30px] desk:text-[24px] desk:leading-9">{t.jaredQuote}</blockquote>
-              <figcaption className="mt-3 text-[18px] font-medium leading-7 desk:text-[20px]">{t.jaredWho}</figcaption>
+            <figure className="mt-12 border-t border-navy/20 pt-10 text-center desk:mt-16 desk:pt-12 desk:text-left">
+              <span aria-hidden="true" className="block h-10 font-[Georgia,serif] text-[64px] font-bold leading-[64px] text-dodger">
+                “
+              </span>
+              <blockquote className="text-[20px] font-medium leading-[30px] text-navy desk:text-[28px] desk:leading-10">
+                {t.jaredQuote}
+              </blockquote>
+              <figcaption className={who}>{t.jaredWho}</figcaption>
             </figure>
           </div>
         </section>
@@ -246,7 +253,11 @@ export default function App() {
             <h2 className="t-h mt-12 desk:mt-0">
               <Hl text={t.aboutTitle} />
             </h2>
-            <p className="t-sub mt-6 desk:mt-8">{t.aboutBody}</p>
+            {t.aboutBody.map((para, i) => (
+              <p key={para} className={`t-sub ${i === 0 ? 'mt-6 desk:mt-8' : 'mt-5'}`}>
+                {para}
+              </p>
+            ))}
           </div>
         </section>
 
@@ -271,7 +282,7 @@ export default function App() {
             ))}
           </ol>
           <div className="mt-14 grid gap-3 desk:mt-16 desk:justify-items-start">
-            <a href={CALENDLY} className="btn2 btn2-gold desk:whitespace-nowrap">
+            <a href={CALENDLY} className={`btn2 btn2-gold ${bookSize}`}>
               {t.cta}
             </a>
             <p className={note}>{t.ctaNote}</p>
@@ -322,7 +333,7 @@ export default function App() {
             <Hl text={t.finalTitle} />
           </h2>
           <div className="mt-8 grid gap-3 desk:mt-12 desk:justify-items-start">
-            <a href={CALENDLY} className="btn2 btn2-gold desk:whitespace-nowrap">
+            <a href={CALENDLY} className={`btn2 btn2-gold ${bookSize}`}>
               {t.cta}
             </a>
             <p className={note}>{t.ctaNote}</p>

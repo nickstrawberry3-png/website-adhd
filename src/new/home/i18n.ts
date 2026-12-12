@@ -10,7 +10,7 @@ type Copy = {
   watch: string
   creds: string[]
   aboutTitle: string
-  aboutBody: string
+  aboutBody: string[]
   howTitle: string
   steps: { title: string; text: string }[]
   playLabel: string
@@ -50,8 +50,10 @@ export const translations: Record<Lang, Copy> = {
       '78K on Instagram',
     ],
     aboutTitle: "I'm Dr Nick and I have [[ADHD]]",
-    aboutBody:
-      "In medical school I kept thinking: I know I'm capable, so why does everything feel this hard? At 26 I was diagnosed with ADHD. I stopped forcing my brain into systems built for other people, and now I help others do the same.",
+    aboutBody: [
+      "In medical school I kept thinking: I know I'm capable, so why does everything feel this hard? At 26 I was diagnosed with ADHD.",
+      'I stopped forcing my brain into systems built for other people, and now I help others do the same.',
+    ],
     howTitle: 'How it [[works]]',
     steps: [
       { title: 'Free Focus Audit (45 to 60 minutes).', text: "We find what's keeping you stuck." },
@@ -105,8 +107,10 @@ export const translations: Record<Lang, Copy> = {
     watch: '看看怎麼進行（3 分鐘）',
     creds: ['MBChB，愛丁堡大學', '澳洲註冊醫師', 'ADHD Coaches Organization', 'Instagram 78K 追蹤'],
     aboutTitle: '我是 Dr Nick，我也有 [[ADHD]]',
-    aboutBody:
-      '在醫學院的時候我一直想：我知道自己有能力，但為什麼每件事都這麼難？26 歲那年，我被診斷出有 ADHD。我不再硬逼自己去適應那些為別人設計的系統，現在我幫其他人做到一樣的事。',
+    aboutBody: [
+      '在醫學院的時候我一直想：我知道自己有能力，但為什麼每件事都這麼難？26 歲那年，我被診斷出有 ADHD。',
+      '我不再硬逼自己去適應那些為別人設計的系統，現在我幫其他人做到一樣的事。',
+    ],
     howTitle: '怎麼[[進行]]',
     steps: [
       { title: '免費 Focus Audit（45 到 60 分鐘）。', text: '一起找出是什麼讓你卡住。' },
