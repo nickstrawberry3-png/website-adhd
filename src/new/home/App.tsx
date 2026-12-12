@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { ChevronDown, Mail, Play, X } from 'lucide-react'
+import { BatteryFull, ChevronDown, Flag, Mail, Play, Target, X } from 'lucide-react'
 import { CALENDLY, GUIDE, HOME, INSTAGRAM, PROGRAMME } from '../site'
 import { Hl, SkipLink, type Lang } from '../ui'
 import { translations } from './i18n'
@@ -38,6 +38,9 @@ function Logo({ big = false }: { big?: boolean }) {
     </span>
   )
 }
+
+// Fuel, Focus, Finish: one line icon each, in the step-circle blue.
+const stageIcons = [BatteryFull, Target, Flag]
 
 const igIcon = (
   <svg viewBox="0 0 24 24" aria-hidden="true" className="size-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -100,17 +103,19 @@ export default function App() {
 
       <main id="main" tabIndex={-1} className="outline-none">
         {/* 2. Hero */}
-        <section className="wrap2 flex flex-col items-center pt-8 text-center desk:grid desk:grid-cols-[1fr_344px] desk:items-center desk:gap-x-16 desk:pt-[148px] desk:text-left">
+        <section className="wrap2 flex flex-col items-center pt-8 text-center desk:grid desk:grid-cols-[1fr_344px] desk:items-start desk:gap-x-16 desk:pt-[148px] desk:text-left">
           <div>
             <h1 className="t-hero max-w-[844px]">
               <Hl text={t.h1} />
             </h1>
             <p className="t-sub mt-6">{t.sub}</p>
-            <div className="mt-8 grid gap-4 desk:mt-12 desk:inline-grid desk:gap-6">
-              <a href={CALENDLY} className="btn2 btn2-gold">
+            {/* Desktop: side by side, 16px apart. At the full 32px button size the pair is wider than the
+                text column, so these two are 20px on desktop. They wrap if a screen is too narrow. */}
+            <div className="mt-8 grid gap-4 desk:mt-12 desk:flex desk:flex-wrap">
+              <a href={CALENDLY} className="btn2 btn2-gold desk:whitespace-nowrap desk:px-6 desk:py-4 desk:text-[20px] desk:leading-7">
                 {t.cta}
               </a>
-              <a href={PROGRAMME} className="btn2 btn2-line">
+              <a href={PROGRAMME} className="btn2 btn2-line desk:whitespace-nowrap desk:px-6 desk:py-4 desk:text-[20px] desk:leading-7">
                 {t.watch}
               </a>
             </div>
@@ -122,7 +127,7 @@ export default function App() {
             width={720}
             height={720}
             fetchPriority="high"
-            className="mt-8 size-[200px] rounded-full object-cover desk:mt-0 desk:size-[344px]"
+            className="mt-8 size-[200px] rounded-full object-cover desk:mt-0 desk:size-[344px] desk:self-start"
           />
         </section>
 
@@ -255,21 +260,17 @@ export default function App() {
             <Hl text={t.methodTitle} />
           </h2>
           <div className="mt-14 grid gap-12 md:grid-cols-3 md:gap-8 desk:mt-[104px]">
-            {t.stages.map((s, i) => (
-              <a key={s.name} href={PROGRAMME} className="group block">
-                <img
-                  src={`/assets/new/${['fuel', 'focus', 'finish'][i]}.webp`}
-                  alt={s.alt}
-                  width={1200}
-                  height={675}
-                  loading="lazy"
-                  className="aspect-[16/10] w-full rounded-2xl object-cover"
-                />
-                <p className="t-card mt-6 text-center group-hover:underline desk:mt-5">
-                  <span className="text-dodger">{s.name}</span> {s.line}
-                </p>
-              </a>
-            ))}
+            {t.stages.map((s, i) => {
+              const Icon = stageIcons[i]
+              return (
+                <a key={s.name} href={PROGRAMME} className="group block">
+                  <Icon aria-hidden="true" strokeWidth={1.5} className="mx-auto size-16 text-sky" />
+                  <p className="t-card mt-6 text-center group-hover:underline desk:mt-5">
+                    <span className="text-dodger">{s.name}</span> {s.line}
+                  </p>
+                </a>
+              )
+            })}
           </div>
         </section>
 
