@@ -8,7 +8,7 @@ const VSL_POSTER = '/assets/vsl-dec-poster.jpg'
 const VSL_CAPTIONS = '/assets/vsl-dec-captions.vtt'
 
 /** Nothing moves until the visitor taps play: a still cover first, then the video with normal controls. */
-export default function Vsl() {
+export default function Vsl({ className = '' }: { className?: string }) {
   const ref = useRef<HTMLVideoElement>(null)
   const [started, setStarted] = useState(false)
 
@@ -18,7 +18,7 @@ export default function Vsl() {
   }
 
   return (
-    <div className="relative aspect-[9/16] overflow-hidden rounded-3xl bg-band">
+    <div className={`relative aspect-[9/16] overflow-hidden rounded-3xl bg-ice ${className}`}>
       <video
         ref={ref}
         className="absolute inset-0 h-full w-full object-cover"
@@ -38,7 +38,7 @@ export default function Vsl() {
           aria-label="Play the video (3 minutes)"
           className="absolute inset-0 flex items-center justify-center"
         >
-          <span className="flex min-h-14 items-center gap-2 rounded-xl bg-gold px-6 text-lg font-bold text-navy">
+          <span className="flex min-h-14 items-center gap-2 rounded-lg bg-sun px-6 text-[18px] font-semibold text-navy hover:bg-[#f5b800]">
             <Play className="size-5 fill-current" aria-hidden="true" />
             Play video
           </span>

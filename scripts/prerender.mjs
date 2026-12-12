@@ -10,7 +10,9 @@ const root = path.resolve(import.meta.dirname, '..')
 const ssrDir = path.join(root, '.ssr')
 
 const pages = [
-  { entry: 'src/home/server.tsx', name: 'home', html: 'dist/index.html', url: '/', src: ['src/home', 'index.html'] },
+  { entry: 'src/new/home/server.tsx', name: 'home', html: 'dist/index.html', url: '/', src: ['src/new', 'index.html'] },
+  // The old homepage, kept as a backup at /old/ (noindex, not in the sitemap).
+  { entry: 'src/home/server.tsx', name: 'old', html: 'dist/old/index.html', url: '/old/', src: ['src/home', 'old/index.html'], sitemap: false },
   { entry: 'src/programme/server.tsx', name: 'programme', html: 'dist/work-with-me/index.html', url: '/work-with-me/', src: ['src/programme', 'work-with-me/index.html'] },
   { entry: 'src/quiz/server.tsx', name: 'quiz', html: 'dist/quiz/index.html', url: '/quiz/', src: ['src/quiz', 'quiz/index.html', 'src/components/Quiz.tsx'] },
   { entry: 'src/free/server.tsx', name: 'free', html: 'dist/free/index.html', url: '/free/', src: ['src/free', 'free/index.html'] },

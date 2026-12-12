@@ -1,75 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
-import { BatteryFull, ChevronDown, Flag, Mail, Play, Target, X } from 'lucide-react'
-import { CALENDLY, GUIDE, HOME, INSTAGRAM, PROGRAMME } from '../site'
-import { Hl, SkipLink, type Lang } from '../ui'
+import { BatteryFull, ChevronDown, Flag, Play, Target, X } from 'lucide-react'
+import { CALENDLY, GUIDE, PROGRAMME } from '../site'
+import { Hl, SiteFooter, SiteNav, SkipLink, bookSize, note, who, type Lang } from '../ui'
 import { translations } from './i18n'
 
 // Homepage of the redesign. The layout follows adhdwell.io section by section; the sizes live in
 // new.css (.wrap2, .t-*, .btn2). Phone values first, "desk:" = 1200px and wider.
 
-/** My own mark: a stethoscope (Lucide icon, ISC licence) + "Dr Nick", with ONE gradient (#1E90FF to #00A88A) running
-    across both: the icon is the first fifth of the logo, so its gradient ends at 120 of its 24 units, and the text
-    picks the same gradient up from -33% of its own width. big = the footer one, white on the band. */
-function Logo({ big = false }: { big?: boolean }) {
-  return (
-    <span className="inline-flex items-center gap-1.5 desk:gap-2.5">
-      <svg
-        viewBox="0 0 24 24"
-        aria-hidden="true"
-        fill="none"
-        stroke={big ? '#FFFFFF' : 'url(#logo-a)'}
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        className={big ? 'size-[30px] desk:size-[44px]' : 'size-[22px] desk:size-[38px]'}
-      >
-        {!big && (
-          <defs>
-            {/* userSpaceOnUse: the two straight lines have no width, so a box-based gradient would not paint them. */}
-            <linearGradient id="logo-a" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="0">
-              <stop offset="0" stopColor="#1E90FF" />
-              <stop offset="1" stopColor="#00A88A" />
-            </linearGradient>
-          </defs>
-        )}
-        <path d="M11 2v2" />
-        <path d="M5 2v2" />
-        <path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1" />
-        <path d="M8 15a6 6 0 0 0 12 0v-3" />
-        <circle cx="20" cy="10" r="2" />
-      </svg>
-      <span
-        className={`font-bold leading-none ${
-          big
-            ? 'text-[28px] text-white desk:text-[44px]'
-            : 'bg-[linear-gradient(90deg,#1E90FF_-33%,#00A88A_100%)] bg-clip-text text-[21px] text-transparent desk:text-[40px]'
-        }`}
-      >
-        Dr Nick
-      </span>
-    </span>
-  )
-}
-
-// The one line under every yellow booking button.
-const note = 'text-[16px] leading-6 text-navy'
-
-// The name under a result or quote: small and grey, 8px under its text.
-const who = 'mt-2 text-[18px] font-normal leading-7 text-[#5A5F73]'
-
-// Every yellow booking button is the hero size on desktop (18px text, 62px tall; 16px text under 1280px wide).
-const bookSize = 'desk:whitespace-nowrap desk:px-4 desk:py-4 desk:text-[16px] desk:leading-7 xl:px-5 xl:text-[18px]'
-
 // Fuel, Focus, Finish: one line icon each, in the step-circle blue.
 const stageIcons = [BatteryFull, Target, Flag]
-
-const igIcon = (
-  <svg viewBox="0 0 24 24" aria-hidden="true" className="size-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-    <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
-    <circle cx="12" cy="12" r="4.2" />
-    <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" />
-  </svg>
-)
 
 export default function App() {
   const [lang, setLang] = useState<Lang>('en')
@@ -96,31 +35,7 @@ export default function App() {
     <>
       <SkipLink />
 
-      {/* 1. Nav: logo, 中文, one button (16px text, 48px tall: smaller than the hero button) */}
-      <header className="sticky top-0 z-40 bg-white shadow-[0_12px_16px_-4px_rgba(16,24,40,0.08),0_4px_6px_-2px_rgba(16,24,40,0.03)]">
-        <nav aria-label="Main" className="wrap2 flex h-[76px] items-center justify-between desk:h-[112px]">
-          <a href={HOME} aria-label="Dr Nick, home" className="inline-flex min-h-11 items-center">
-            <Logo />
-          </a>
-          <div className="flex items-center gap-2 desk:gap-8">
-            <button
-              type="button"
-              onClick={() => setLang((l) => (l === 'en' ? 'zh' : 'en'))}
-              lang={zh ? 'en' : 'zh-TW'}
-              aria-label={zh ? 'Switch to English' : '切換成中文'}
-              className="inline-flex min-h-11 min-w-11 items-center justify-center text-[14px] leading-5 hover:underline desk:text-[32px] desk:leading-9"
-            >
-              {zh ? 'EN' : '中文'}
-            </button>
-            <a
-              href={CALENDLY}
-              className="inline-flex min-h-12 items-center whitespace-nowrap rounded-lg bg-sun px-3.5 text-[16px] font-semibold leading-5 hover:bg-[#f5b800] desk:px-5"
-            >
-              {t.book}
-            </a>
-          </div>
-        </nav>
-      </header>
+      <SiteNav zh={zh} book={t.book} onToggleLang={() => setLang((l) => (l === 'en' ? 'zh' : 'en'))} />
 
       <main id="main" tabIndex={-1} className="outline-none">
         {/* 2. Hero: pale blue wash, full width, fading to white. The first screen shows only the hero. */}
@@ -354,41 +269,9 @@ export default function App() {
         </section>
       </main>
 
-      {/* 11. Footer */}
-      <footer className="foot-grad py-8 font-semibold text-white desk:py-[43px]">
-        <div className="wrap2 desk:flex desk:items-start desk:justify-between">
-          <div>
-            <a href={HOME} aria-label="Dr Nick, home" className="inline-flex">
-              <Logo big />
-            </a>
-            <p className="mt-4 text-[16px] leading-6 desk:mt-3">{t.rights}</p>
-          </div>
-          <div className="mt-6 desk:mt-0 desk:text-right">
-            <p className="flex gap-2 desk:justify-end">
-              <a href={INSTAGRAM} target="_blank" rel="noopener me" aria-label="Instagram" className="flex size-11 items-center justify-center">
-                {igIcon}
-              </a>
-              <a href="mailto:nick@drnickstraw.com" aria-label="Email nick@drnickstraw.com" className="flex size-11 items-center justify-center">
-                <Mail className="size-6" aria-hidden="true" />
-              </a>
-            </p>
-            <p className="mt-2 flex flex-wrap gap-x-6 text-[16px] leading-6 desk:justify-end desk:gap-x-10">
-              {(
-                [
-                  ['/blog/', t.footBlog],
-                  ['/quiz/', t.footQuiz],
-                  [INSTAGRAM, 'Instagram'],
-                  ['/recommended-practitioners/', t.footPractitioners],
-                ] as const
-              ).map(([href, label]) => (
-                <a key={href} href={href} className="inline-flex min-h-11 items-center hover:underline">
-                  {label}
-                </a>
-              ))}
-            </p>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter
+        labels={{ blog: t.footBlog, quiz: t.footQuiz, practitioners: t.footPractitioners, rights: t.rights }}
+      />
     </>
   )
 }
