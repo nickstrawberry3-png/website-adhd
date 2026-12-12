@@ -103,7 +103,7 @@ export default function App() {
 
       <main id="main" tabIndex={-1} className="outline-none">
         {/* 2. Hero */}
-        <section className="wrap2 flex flex-col items-center pt-8 text-center desk:grid desk:grid-cols-[1fr_344px] desk:items-start desk:gap-x-16 desk:pt-[148px] desk:text-left">
+        <section className="wrap2 flex flex-col items-center pt-8 text-center desk:grid desk:grid-cols-[1fr_344px] desk:items-start desk:gap-x-16 desk:pt-12 desk:text-left">
           <div>
             <h1 className="t-hero max-w-[844px]">
               <Hl text={t.h1} />
@@ -188,9 +188,15 @@ export default function App() {
               </li>
             ))}
           </ol>
-          <a href={CALENDLY} className="btn2 btn2-gold mt-14 w-full desk:mt-16 desk:w-auto">
-            {t.cta}
-          </a>
+          {/* Yellow first, so on a phone it sits on top. Side by side on desktop. */}
+          <div className="mt-14 grid gap-4 desk:mt-16 desk:flex desk:flex-wrap">
+            <a href={CALENDLY} className="btn2 btn2-gold desk:whitespace-nowrap">
+              {t.cta}
+            </a>
+            <a href={PROGRAMME} className="btn2 btn2-line desk:whitespace-nowrap">
+              {t.watch}
+            </a>
+          </div>
         </section>
 
         {/* 6. One large testimonial */}
@@ -297,9 +303,14 @@ export default function App() {
           <h2 className="t-h max-w-[898px]">
             <Hl text={t.finalTitle} />
           </h2>
-          <a href={CALENDLY} className="btn2 btn2-gold mt-8 w-full desk:mt-12 desk:w-auto">
-            {t.cta}
-          </a>
+          <div className="mt-8 grid gap-4 desk:mt-12 desk:flex desk:flex-wrap">
+            <a href={CALENDLY} className="btn2 btn2-gold desk:whitespace-nowrap">
+              {t.cta}
+            </a>
+            <a href={PROGRAMME} className="btn2 btn2-line desk:whitespace-nowrap">
+              {t.watch}
+            </a>
+          </div>
         </section>
 
         <section id="ebook" className="mt-16 bg-ice px-6 pb-8 pt-10 text-center desk:mt-[140px] desk:pb-[120px] desk:pt-20">
