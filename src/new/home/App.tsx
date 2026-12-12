@@ -289,14 +289,15 @@ export default function App() {
           </div>
         </section>
 
-        {/* Guide: the Gumroad cover on the left, text on the right; stacked on phones. */}
+        {/* Guide: the Gumroad cover on the left, text on the right; stacked on phones. The picture is cropped above
+            the cover's bottom strip, which says "MD & Life Coach" (he is MBChB): do not show that strip. */}
         <section id="ebook" className="mt-16 bg-ice py-10 desk:mt-[140px] desk:py-20">
           <div className="wrap2 flex flex-col items-center desk:grid desk:grid-cols-[344px_1fr] desk:items-center desk:gap-x-[92px]">
             <img
               src="/assets/new/guide-cover.webp"
               alt={t.guideLabel}
               width={500}
-              height={565}
+              height={490}
               loading="lazy"
               className="w-[240px] rounded-2xl desk:w-[344px]"
             />
