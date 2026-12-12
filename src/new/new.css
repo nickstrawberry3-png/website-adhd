@@ -10,6 +10,8 @@
   --color-band: #fbf8e6;
   /* Homepage bands and FAQ boxes (12 Dec): light blue, so the page is one colour family. Yellow = buttons only. */
   --color-ice: #eaf4ff;
+  /* Homepage button yellow (13 Dec). The coaching preview keeps --color-gold until it is restyled. */
+  --color-sun: #ffc93c;
   /* The homepage switches from the phone layout to the desktop layout here. */
   --breakpoint-desk: 75rem;
   --font-sans: "Poppins", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
@@ -72,21 +74,23 @@
     border-radius: 8px; padding: 12px 16px; font-size: 18px; line-height: 30px; font-weight: 600;
     color: var(--color-navy); border: 1px solid transparent;
   }
-  .btn2-gold { background: var(--color-gold); }
-  .btn2-gold:hover { background: #f2cc00; }
+  .btn2-gold { background: var(--color-sun); }
+  .btn2-gold:hover { background: #f5b800; }
   .btn2-line { border-color: var(--color-navy); }
   .btn2-line:hover { background: var(--color-ice); }
 
   /* Soft circle behind the cut-out photos of Nick, and the footer band. */
   .photo-grad { background: linear-gradient(135deg, #d6f1ff 0%, #fff4c2 100%); }
-  .foot-grad { background: linear-gradient(93deg, #1e90ff 0%, #00bfff 100%); }
-  .foot-grad :focus-visible { outline-color: var(--color-navy); }
+  .foot-grad { background: linear-gradient(93deg, #1e90ff 0%, #00a88a 100%); }
+  .foot-grad :focus-visible { outline-color: #fff; }
+  /* Pale blue wash behind the whole hero, fading to pure white so there is no hard edge. */
+  .hero-wash { background: linear-gradient(180deg, #ddefff 0%, #eaf7ff 55%, #fff 100%); }
 
   @media (min-width: 75rem) {
     .wrap2 { width: calc(100% - 192px); }
     /* 56/68 at full width. The headline needs a 756px column to sit on 3 lines at 56px, and the column is
-       (content width - 420px photo - 48px gap), so the size steps down to keep 3 lines (about 46px at 1280). */
-    .t-hero { font-size: min(56px, (min(100vw - 192px, 1200px) - 468px) * 0.0735); line-height: calc(68 / 56); }
+       (content width - 400px photo - 48px gap), so the size steps down to keep 3 lines (about 47px at 1280). */
+    .t-hero { font-size: min(56px, (min(100vw - 192px, 1200px) - 448px) * 0.0735); line-height: calc(68 / 56); }
     .t-h { font-size: 64px; line-height: 96px; }
     .t-xl { font-size: 80px; line-height: 120px; font-weight: 700; }
     .t-sub { font-size: 32px; line-height: 48px; }
@@ -96,4 +100,10 @@
     .t-h4 { font-size: 36px; line-height: 54px; }
     .btn2 { padding: 24px 32px; font-size: 32px; line-height: 36px; }
   }
+}
+
+/* Short desktop windows: the hero fills the first screen (112px = the nav), so the credentials row starts
+   below the fold and is never cut by the bottom edge. Taller windows show the whole row instead. */
+@media (min-width: 75rem) and (max-height: 779px) {
+  .hero-wash { min-height: calc(100svh - 112px); }
 }

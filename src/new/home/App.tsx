@@ -7,7 +7,9 @@ import { translations } from './i18n'
 // Homepage of the redesign. The layout follows adhdwell.io section by section; the sizes live in
 // new.css (.wrap2, .t-*, .btn2). Phone values first, "desk:" = 1200px and wider.
 
-/** My own mark: a stethoscope (Lucide icon, ISC licence) + "Dr Nick", both in the blue gradient. big = the footer one, dark on the blue band. */
+/** My own mark: a stethoscope (Lucide icon, ISC licence) + "Dr Nick", with ONE gradient (#1E90FF to #00A88A) running
+    across both: the icon is the first fifth of the logo, so its gradient ends at 120 of its 24 units, and the text
+    picks the same gradient up from -33% of its own width. big = the footer one, white on the band. */
 function Logo({ big = false }: { big?: boolean }) {
   return (
     <span className="inline-flex items-center gap-1.5 desk:gap-2.5">
@@ -15,7 +17,7 @@ function Logo({ big = false }: { big?: boolean }) {
         viewBox="0 0 24 24"
         aria-hidden="true"
         fill="none"
-        stroke={big ? '#1A1A2E' : 'url(#logo-a)'}
+        stroke={big ? '#FFFFFF' : 'url(#logo-a)'}
         strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"
@@ -24,9 +26,9 @@ function Logo({ big = false }: { big?: boolean }) {
         {!big && (
           <defs>
             {/* userSpaceOnUse: the two straight lines have no width, so a box-based gradient would not paint them. */}
-            <linearGradient id="logo-a" gradientUnits="userSpaceOnUse" x1="2" y1="0" x2="22" y2="0">
+            <linearGradient id="logo-a" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="0">
               <stop offset="0" stopColor="#1E90FF" />
-              <stop offset="1" stopColor="#00BFFF" />
+              <stop offset="1" stopColor="#00A88A" />
             </linearGradient>
           </defs>
         )}
@@ -39,8 +41,8 @@ function Logo({ big = false }: { big?: boolean }) {
       <span
         className={`font-bold leading-none ${
           big
-            ? 'text-[28px] text-navy desk:text-[44px]'
-            : 'bg-gradient-to-r from-dodger to-sky bg-clip-text text-[21px] text-transparent desk:text-[40px]'
+            ? 'text-[28px] text-white desk:text-[44px]'
+            : 'bg-[linear-gradient(90deg,#1E90FF_-33%,#00A88A_100%)] bg-clip-text text-[21px] text-transparent desk:text-[40px]'
         }`}
       >
         Dr Nick
@@ -88,7 +90,7 @@ export default function App() {
     <>
       <SkipLink />
 
-      {/* 1. Nav: logo, 中文, one button (48px tall on phones) */}
+      {/* 1. Nav: logo, 中文, one button (16px text, 48px tall: smaller than the hero button) */}
       <header className="sticky top-0 z-40 bg-white shadow-[0_12px_16px_-4px_rgba(16,24,40,0.08),0_4px_6px_-2px_rgba(16,24,40,0.03)]">
         <nav aria-label="Main" className="wrap2 flex h-[76px] items-center justify-between desk:h-[112px]">
           <a href={HOME} aria-label="Dr Nick, home" className="inline-flex min-h-11 items-center">
@@ -106,7 +108,7 @@ export default function App() {
             </button>
             <a
               href={CALENDLY}
-              className="inline-flex min-h-12 items-center whitespace-nowrap rounded-lg bg-gold px-3.5 text-[16px] font-semibold leading-5 hover:bg-[#f2cc00] desk:min-h-[60px] desk:px-6 desk:text-[24px]"
+              className="inline-flex min-h-12 items-center whitespace-nowrap rounded-lg bg-sun px-3.5 text-[16px] font-semibold leading-5 hover:bg-[#f5b800] desk:px-5"
             >
               {t.book}
             </a>
@@ -115,51 +117,50 @@ export default function App() {
       </header>
 
       <main id="main" tabIndex={-1} className="outline-none">
-        {/* 2. Hero */}
-        <section className="wrap2 flex flex-col items-center pt-8 text-center desk:grid desk:grid-cols-[1fr_420px] desk:items-center desk:gap-x-12 desk:pt-6 desk:text-left">
-          <div className="min-w-0">
-            <h1 className="t-hero max-w-[844px]">
-              <Hl text={t.h1} />
-            </h1>
-            <p className="t-sub mt-6">{t.sub}</p>
-            {/* Desktop: side by side, 16px apart, 62px tall. At the full 32px button size the pair is wider than
-                the text column, so these two are 18px on desktop (16px on windows under 1280px, so they stay side by side). The small line sits under the yellow button:
-                between the two buttons on a phone, under the row on desktop. */}
-            <div className="mt-8 grid gap-x-4 gap-y-3 desk:flex desk:flex-wrap">
-              <a href={CALENDLY} className="btn2 btn2-gold desk:whitespace-nowrap desk:px-4 desk:py-4 desk:text-[16px] desk:leading-7 xl:px-5 xl:text-[18px]">
-                {t.cta}
-              </a>
-              <p className={`${note} desk:order-last desk:basis-full xl:whitespace-nowrap`}>{t.ctaNote}</p>
-              <a href={PROGRAMME} className="btn2 btn2-line mt-1 desk:mt-0 desk:whitespace-nowrap desk:px-4 desk:py-4 desk:text-[16px] desk:leading-7 xl:px-5 xl:text-[18px]">
-                {t.watch}
-              </a>
+        {/* 2. Hero: pale blue wash, full width, fading to white. The first screen shows only the hero. */}
+        <section className="hero-wash pt-8 desk:pb-16 desk:pt-14">
+          <div className="wrap2 flex flex-col items-center text-center desk:grid desk:grid-cols-[1fr_400px] desk:items-center desk:gap-x-12 desk:text-left">
+            <div className="min-w-0 desk:flex desk:min-h-[360px] desk:flex-col desk:justify-center">
+              <h1 className="t-hero max-w-[844px]">
+                <Hl text={t.h1} />
+              </h1>
+              <p className="t-sub mt-6 desk:text-[24px] desk:leading-9">{t.sub}</p>
+              {/* Desktop: side by side, 16px apart, 62px tall. At the full 32px button size the pair is wider than
+                  the text column, so these two are 18px on desktop (16px on windows under 1280px, so they stay side by side). The small line sits under the yellow button:
+                  between the two buttons on a phone, under the row on desktop. */}
+              <div className="mt-8 grid gap-x-4 gap-y-3 desk:flex desk:flex-wrap">
+                <a href={CALENDLY} className="btn2 btn2-gold desk:whitespace-nowrap desk:px-4 desk:py-4 desk:text-[16px] desk:leading-7 xl:px-5 xl:text-[18px]">
+                  {t.cta}
+                </a>
+                <p className={`${note} desk:order-last desk:basis-full xl:whitespace-nowrap`}>{t.ctaNote}</p>
+                <a href={PROGRAMME} className="btn2 btn2-line mt-1 desk:mt-0 desk:whitespace-nowrap desk:px-4 desk:py-4 desk:text-[16px] desk:leading-7 xl:px-5 xl:text-[18px]">
+                  {t.watch}
+                </a>
+              </div>
             </div>
+            {/* After the text in the code, so on a phone it sits under the buttons. On desktop the -200px margins
+                take it out of the row height: the row is as tall as the text, and the photo is centred on it. */}
+            <img
+              src="/assets/new/nick-hero-cut.webp"
+              alt="Dr Nick Straw"
+              width={720}
+              height={720}
+              fetchPriority="high"
+              className="photo-grad mt-8 size-[200px] rounded-full object-cover desk:-my-[200px] desk:size-[400px]"
+            />
           </div>
-          {/* After the text in the code, so on a phone it sits under the buttons. */}
-          <img
-            src="/assets/new/nick-hero-cut.webp"
-            alt="Dr Nick Straw"
-            width={720}
-            height={720}
-            fetchPriority="high"
-            className="photo-grad mt-8 size-[200px] rounded-full object-cover desk:mt-0 desk:size-[420px]"
-          />
         </section>
 
-        {/* 3. Credentials row (where his logo strip sits). Close under the hero on desktop, so the whole row
-            shows on the first screen of a 1280 x 680 window and is not cut by the bottom edge. */}
-        <section aria-label="Credentials" className="wrap2 mt-16 desk:mt-10">
-          <ul className="grid grid-cols-2 items-start gap-x-4 gap-y-6 text-center text-[22px] font-semibold leading-[30px] text-navy desk:flex desk:items-center desk:justify-center desk:gap-x-5 desk:gap-y-0">
-            {t.creds.flatMap((c, i) => [
-              i > 0 && (
-                <li key={`dot-${c}`} aria-hidden="true" className="hidden desk:block">
-                  ·
-                </li>
-              ),
-              <li key={c} className="desk:max-w-[220px] desk:text-balance">
+        {/* 3. Credentials row (where his logo strip sits): 96px under the hero on desktop, 48px on phones.
+            Desktop = one row, every item on one line, 18px, 32px gaps and no dots (with dots the row is wider
+            than the 1088px content area at 1280). Windows under 1280px wide use 16px so the row still fits. */}
+        <section aria-label="Credentials" className="wrap2 mt-12 desk:mt-24">
+          <ul className="grid grid-cols-2 items-start gap-x-4 gap-y-6 text-center text-[22px] font-semibold leading-[30px] text-navy desk:flex desk:items-center desk:justify-center desk:gap-x-8 desk:gap-y-0 desk:text-[16px] desk:leading-7 xl:text-[18px]">
+            {t.creds.map((c) => (
+              <li key={c} className="desk:whitespace-nowrap">
                 {c}
-              </li>,
-            ])}
+              </li>
+            ))}
           </ul>
         </section>
 
@@ -171,7 +172,7 @@ export default function App() {
                 type="button"
                 onClick={playVideo}
                 aria-label={t.playLabel}
-                className="relative size-[216px] shrink-0 rounded-full desk:size-[344px]"
+                className="group relative size-[216px] shrink-0 rounded-full desk:size-[344px]"
               >
                 <img
                   src="/assets/new/zainab-large.webp"
@@ -181,7 +182,7 @@ export default function App() {
                   loading="lazy"
                   className="size-full rounded-full object-cover"
                 />
-                <span className="absolute bottom-1 right-1 flex size-14 items-center justify-center rounded-full bg-gold desk:bottom-3 desk:right-3 desk:size-[84px]">
+                <span className="absolute bottom-1 right-1 flex size-14 items-center justify-center rounded-full bg-sun group-hover:bg-[#f5b800] desk:bottom-3 desk:right-3 desk:size-[84px]">
                   <Play className="ml-1 size-6 fill-current desk:size-9" aria-hidden="true" />
                 </span>
               </button>
@@ -343,7 +344,7 @@ export default function App() {
       </main>
 
       {/* 11. Footer */}
-      <footer className="foot-grad py-8 font-medium text-navy desk:py-[43px]">
+      <footer className="foot-grad py-8 font-semibold text-white desk:py-[43px]">
         <div className="wrap2 desk:flex desk:items-start desk:justify-between">
           <div>
             <a href={HOME} aria-label="Dr Nick, home" className="inline-flex">
