@@ -8,26 +8,12 @@ import Vsl from './Vsl'
 
 const img = (name: string) => `/assets/new/${name}.webp`
 
-type Quote = { img?: string; quote: string; who: string }
-
-const STRIP: Quote[] = [
-  {
-    img: img('zainab'),
-    quote: '"I couldn\'t get out of bed. I couldn\'t set goals… This has helped my life tremendously."',
-    who: 'Zainab, self-employed HR consultant',
-  },
-  {
-    img: img('almila'),
-    quote: '"My ADHD symptoms are just getting lower and lower, so it makes me really happy."',
-    who: 'Almila, business owner in Belgium',
-  },
-  {
-    img: img('jared'),
-    quote:
-      '"I\'ve coached for more than 35 years, and I\'d put Nick Straw on my short list of coaches I\'d recommend to a woman over 40 with ADHD."',
-    who: 'Jared Kallen, ADHD coach for 35 years',
-  },
-]
+const JARED = {
+  img: img('jared'),
+  quote:
+    "I've coached for more than 35 years, and I'd put Nick Straw on my short list of coaches I'd recommend to a woman over 40 with ADHD.",
+  who: 'Jared Kallen, ADHD coach for 35 years',
+}
 
 const LOOP = [
   { text: "Push hard with systems that don't fit our brains." },
@@ -83,19 +69,6 @@ const VIDEO_RESULTS: VideoResult[] = [
   },
 ]
 
-const IN_THEIR_WORDS: Quote[] = [
-  {
-    quote: '"Having someone keep reminding me and holding me accountable made all the difference."',
-    who: 'Emma, nail salon owner',
-  },
-  { quote: '"I don\'t let one bad day convince me that I\'m failing."', who: 'Sarah, coaching client' },
-  {
-    quote:
-      '"It felt like a gentle form of accountability that pushed me to stay focused on solving my issues in daily life."',
-    who: 'Eric, engineer, Taiwan',
-  },
-]
-
 const FAQS = [
   {
     q: 'How long is the program?',
@@ -115,25 +88,6 @@ const FAQS = [
 const gap = 'mt-16 desk:mt-[140px]'
 const band = `${gap} bg-ice py-[60px] desk:py-24`
 const circle = 'flex size-12 shrink-0 items-center justify-center rounded-full bg-sky text-navy'
-
-/** Light blue band of short quotes, with round photos when there are any. */
-function Quotes({ items, label, className }: { items: Quote[]; label: string; className: string }) {
-  return (
-    <section aria-label={label} className={className}>
-      <div className="wrap2 grid gap-12 md:grid-cols-3 md:gap-8">
-        {items.map((q) => (
-          <figure key={q.who} className="flex flex-col items-center text-center">
-            {q.img && (
-              <img src={q.img} alt="" width={112} height={112} loading="lazy" className="mb-5 size-28 rounded-full object-cover" />
-            )}
-            <blockquote className="text-[20px] font-medium leading-[30px] text-navy">{q.quote}</blockquote>
-            <figcaption className={who}>{q.who}</figcaption>
-          </figure>
-        ))}
-      </div>
-    </section>
-  )
-}
 
 /** Numbered steps, same circles as the homepage. */
 function Steps({ items }: { items: { title?: string; text: string }[] }) {
@@ -181,7 +135,7 @@ export default function App() {
                 <Hl text="Break the [[Burnout Loop]]" />
               </h1>
               <p className="t-sub mt-6 desk:text-[24px] desk:leading-9">
-                Frictionless Focus: monthly 1:1 ADHD coaching. We fix your energy first, then your systems.
+                Frictionless Focus: monthly 1:1 ADHD coaching. Focus on our energy first, then build systems.
               </p>
               <Book className="mt-8 desk:justify-items-start" />
               <p className="mt-6 text-[16px] leading-6">
@@ -197,51 +151,7 @@ export default function App() {
           </div>
         </section>
 
-        {/* Testimonial strip, right under the VSL */}
-        <Quotes items={STRIP} label="What people say" className="mt-12 bg-ice py-[60px] desk:mt-24 desk:py-24" />
-
-        {/* The Burnout Loop */}
-        <section className={`wrap2 ${gap}`}>
-          <h2 className="t-h">
-            <Hl text="The [[Burnout Loop]]" />
-          </h2>
-          <p className="t-sub mt-6">Most of us with ADHD know this loop:</p>
-          <Steps items={LOOP} />
-
-          <h3 className="t-list mt-16 font-semibold desk:mt-24">Sound familiar?</h3>
-          <ul className="mt-6 divide-y divide-navy/20 rounded-[32px] bg-ice desk:mt-10">
-            {PROBLEMS.map((p) => (
-              <li key={p} className="t-faq p-6 desk:px-10 desk:py-10">
-                {p}
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        {/* Reframe */}
-        <section className={`wrap2 ${gap} desk:text-center`}>
-          <h2 className="t-h">
-            <Hl text="Trying harder will [[never work]]." />
-          </h2>
-          <p className="t-sub mx-auto mt-6 max-w-[898px]">
-            Most of us try to fix ADHD with apps, planners and timers. We boost energy first.
-          </p>
-        </section>
-
-        {/* Fuel, Focus, Finish */}
-        <section className={`wrap2 ${gap}`}>
-          <h2 className="t-h">
-            <Hl text="The [[Fuel, Focus, Finish]] Method" />
-          </h2>
-          <p className="t-sub mt-6">We work 1:1. There are 3 stages, always in this order:</p>
-          <Steps items={STAGES} />
-          <p className="t-sub mt-10 desk:mt-14">
-            1:1 accountability runs through every month. It's monthly, and you can stop at the end of any month.
-          </p>
-          <Book className="mt-10 desk:mt-12 desk:justify-items-start" />
-        </section>
-
-        {/* Results: Emma's card first, then the video testimonials side by side */}
+        {/* Results, straight after the hero: Emma's card, the video testimonials, the medical student, then Jared's quote */}
         <section className={`wrap2 ${gap}`}>
           <h2 className="t-h">
             <Hl text="[[Results]]" />
@@ -295,6 +205,20 @@ export default function App() {
             </p>
             <p className={who}>Medical student</p>
           </article>
+
+          {/* Jared's quote, same style as the homepage one, with his round photo next to his name */}
+          <figure className="mt-16 border-t border-navy/20 pt-10 text-center desk:mt-20 desk:pt-12 desk:text-left">
+            <span aria-hidden="true" className="block h-10 font-[Georgia,serif] text-[64px] font-bold leading-[64px] text-dodger">
+              “
+            </span>
+            <blockquote className="text-[20px] font-medium leading-[30px] text-navy desk:text-[28px] desk:leading-10">
+              {JARED.quote}
+            </blockquote>
+            <figcaption className="mt-6 flex items-center justify-center gap-4 text-left desk:justify-start">
+              <img src={JARED.img} alt="" width={96} height={96} loading="lazy" className="size-24 shrink-0 rounded-full object-cover" />
+              <span className="text-[18px] font-normal leading-7 text-[#5A5F73]">{JARED.who}</span>
+            </figcaption>
+          </figure>
         </section>
 
         <dialog
@@ -322,7 +246,46 @@ export default function App() {
           </button>
         </dialog>
 
-        <Quotes items={IN_THEIR_WORDS} label="In their words" className={band} />
+        {/* The Burnout Loop */}
+        <section className={`wrap2 ${gap}`}>
+          <h2 className="t-h">
+            <Hl text="The [[Burnout Loop]]" />
+          </h2>
+          <p className="t-sub mt-6">Most of us with ADHD know this loop:</p>
+          <Steps items={LOOP} />
+
+          <h3 className="t-list mt-16 font-semibold desk:mt-24">Sound familiar?</h3>
+          <ul className="mt-6 divide-y divide-navy/20 rounded-[32px] bg-ice desk:mt-10">
+            {PROBLEMS.map((p) => (
+              <li key={p} className="t-faq p-6 desk:px-10 desk:py-10">
+                {p}
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        {/* Reframe */}
+        <section className={`wrap2 ${gap} desk:text-center`}>
+          <h2 className="t-h">
+            <Hl text="Trying harder will [[never work]]." />
+          </h2>
+          <p className="t-sub mx-auto mt-6 max-w-[898px]">
+            Most of us try to fix ADHD with apps, planners and timers. We boost energy first.
+          </p>
+        </section>
+
+        {/* Fuel, Focus, Finish */}
+        <section className={`wrap2 ${gap}`}>
+          <h2 className="t-h">
+            <Hl text="The [[Fuel, Focus, Finish]] Method" />
+          </h2>
+          <p className="t-sub mt-6">We work 1:1. There are 3 stages, always in this order:</p>
+          <Steps items={STAGES} />
+          <p className="t-sub mt-10 desk:mt-14">
+            1:1 accountability runs through every month. It's monthly, and you can stop at the end of any month.
+          </p>
+          <Book className="mt-10 desk:mt-12 desk:justify-items-start" />
+        </section>
 
         {/* Who I am: same cut-out photo and gradient circle as the homepage */}
         <section

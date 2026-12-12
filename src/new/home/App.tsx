@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { BatteryFull, ChevronDown, Flag, Play, Target, X } from 'lucide-react'
+import { Award, BatteryFull, ChevronDown, Flag, GraduationCap, Play, Stethoscope, Target, X } from 'lucide-react'
 import { CALENDLY, GUIDE, PROGRAMME } from '../site'
 import { Hl, SiteFooter, SiteNav, SkipLink, bookSize, note, who, type Lang } from '../ui'
 import { translations } from './i18n'
@@ -9,6 +9,29 @@ import { translations } from './i18n'
 
 // Fuel, Focus, Finish: one line icon each, in the step-circle blue.
 const stageIcons = [BatteryFull, Target, Flag]
+
+// Instagram line icon in the same drawing style as the Lucide ones (Lucide no longer ships brand icons).
+function InstagramIcon({ className, strokeWidth = 2 }: { className?: string; strokeWidth?: number }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      aria-hidden="true"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+    >
+      <rect x="2" y="2" width="20" height="20" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <path d="M17.5 6.5h.01" />
+    </svg>
+  )
+}
+
+// Credentials row: one icon per item, in the order of t.creds (degree, doctor, coaching body, Instagram).
+const credIcons = [GraduationCap, Stethoscope, Award, InstagramIcon]
 
 export default function App() {
   const [lang, setLang] = useState<Lang>('en')
@@ -72,21 +95,24 @@ export default function App() {
           </div>
         </section>
 
-        {/* 3. Credentials row (where his logo strip sits): 96px under the hero on desktop, 48px on phones.
-            Desktop = one row, every item on one line, 18px, 32px gaps and no dots (with dots the row is wider
-            than the 1088px content area at 1280). Windows under 1280px wide use 16px so the row still fits. */}
-        <section aria-label="Credentials" className="wrap2 mt-12 desk:mt-24">
-          <ul className="grid grid-cols-2 items-start gap-x-4 gap-y-6 text-center text-[22px] font-semibold leading-[30px] text-navy desk:flex desk:items-center desk:justify-center desk:gap-x-8 desk:gap-y-0 desk:text-[16px] desk:leading-7 xl:text-[18px]">
-            {t.creds.map((c) => (
-              <li key={c} className="desk:whitespace-nowrap">
-                {c}
-              </li>
-            ))}
+        {/* 3. Credentials row: 64px under the hero and 64px above the next band. Four equal columns on desktop,
+            2 x 2 on phones. Each item = a 32px blue line icon, then the text 12px under it (18px semibold). */}
+        <section aria-label="Credentials" className="wrap2 mt-16">
+          <ul className="grid grid-cols-2 gap-x-4 gap-y-8 text-center text-[18px] font-semibold leading-7 text-navy desk:grid-cols-4 desk:gap-x-8">
+            {t.creds.map((c, i) => {
+              const Icon = credIcons[i]
+              return (
+                <li key={c} className="flex flex-col items-center">
+                  <Icon aria-hidden="true" strokeWidth={1.5} className="size-8 text-dodger" />
+                  <span className="mt-3">{c}</span>
+                </li>
+              )
+            })}
           </ul>
         </section>
 
         {/* 4. Testimonial band, straight after the credentials: Zainab (video), Emma, then Jared */}
-        <section className="mt-16 bg-ice py-[60px] desk:mt-20 desk:py-24">
+        <section className="mt-16 bg-ice py-16">
           <div className="wrap2">
             <div className="flex flex-col items-center text-center desk:grid desk:grid-cols-[344px_1fr] desk:items-center desk:gap-x-[103px] desk:text-left">
               <button
@@ -121,7 +147,10 @@ export default function App() {
               <blockquote className="text-[20px] font-medium leading-[30px] text-navy desk:text-[28px] desk:leading-10">
                 {t.jaredQuote}
               </blockquote>
-              <figcaption className={who}>{t.jaredWho}</figcaption>
+              <figcaption className="mt-4 flex items-center justify-center gap-3 text-left desk:justify-start">
+                <img src="/assets/new/jared.webp" alt="" width={64} height={64} loading="lazy" className="size-16 shrink-0 rounded-full object-cover" />
+                <span className="text-[18px] font-normal leading-7 text-[#5A5F73] desk:whitespace-nowrap">{t.jaredWho}</span>
+              </figcaption>
             </figure>
           </div>
         </section>

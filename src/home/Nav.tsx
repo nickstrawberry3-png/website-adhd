@@ -99,7 +99,7 @@ export default function Nav({ lang, onToggleLang }: Props) {
               </a>
             ))}
             <a
-              href="/work-with-me/"
+              href="/old/work-with-me/"
               className="ml-2 inline-flex min-h-11 items-center rounded-full bg-gold px-5 text-[0.9375rem] font-bold text-ink transition-transform hover:-translate-y-0.5"
             >
               {APPLY}
@@ -138,7 +138,7 @@ export default function Nav({ lang, onToggleLang }: Props) {
           </a>
         ))}
         <a
-          href="/work-with-me/"
+          href="/old/work-with-me/"
           onClick={() => setOpen(false)}
           className="mt-3 inline-flex min-h-14 items-center rounded-full bg-gold px-8 text-lg font-bold text-ink"
         >

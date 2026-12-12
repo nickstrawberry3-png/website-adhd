@@ -66,7 +66,7 @@ export const translations: Record<Lang, Copy> = {
     resultWho: 'Zainab, self-employed HR consultant',
     result2: 'From 70-hour weeks to 9 to 6, earning more.',
     result2Who: 'Emma, nail salon owner',
-    jaredQuote: '"I\'d put Nick Straw on my short list of coaches I\'d recommend to a woman over 40 with ADHD."',
+    jaredQuote: "I'd put Nick Straw on my short list of coaches I'd recommend to a woman over 40 with ADHD.",
     jaredWho: 'Jared Kallen, ADHD coach for 35 years',
     methodTitle: 'The [[Fuel, Focus, Finish]] Method',
     stages: [
@@ -123,7 +123,7 @@ export const translations: Record<Lang, Copy> = {
     resultWho: 'Zainab，自雇人資顧問',
     result2: '從每週工作 70 小時，到朝九晚六，收入還更高。',
     result2Who: 'Emma，美甲店老闆',
-    jaredQuote: '「如果要推薦教練給 40 歲以上有 ADHD 的女性，Nick Straw 一定在我的名單上。」',
+    jaredQuote: '如果要推薦教練給 40 歲以上有 ADHD 的女性，Nick Straw 一定在我的名單上。',
     jaredWho: 'Jared Kallen，35 年資歷的 ADHD 教練',
     methodTitle: '[[Fuel、Focus、Finish]] 方法',
     stages: [
