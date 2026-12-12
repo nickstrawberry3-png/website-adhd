@@ -37,7 +37,7 @@ const STAGES = [
 const EMMA_NUMBERS = [
   { big: '4 → 7', label: 'Focus out of 10' },
   { big: 'Prices up', label: 'Earning more' },
-  { big: '9 to 6', label: 'Five days a week' },
+  { big: 'Hired help', label: 'So she works less' },
 ]
 
 type VideoResult = { name: string; thumb: string; video: string; poster: string; heading: string; who: string }
@@ -126,28 +126,20 @@ export default function App() {
       <SiteNav />
 
       <main id="main" tabIndex={-1} className="outline-none">
-        {/* Hero: same pale blue wash as the homepage. Headline, button, then the VSL. On desktop the video
-            shrinks with the window height so nothing is cut off by the bottom of the first screen. */}
-        <section className="hero-wash pt-8 desk:flex desk:items-center desk:py-8">
-          <div className="wrap2 flex flex-col items-center text-center desk:grid desk:grid-cols-[1fr_320px] desk:items-center desk:gap-x-12 desk:text-left">
-            <div className="min-w-0">
-              <h1 className="t-hero">
-                <Hl text="Break the [[Burnout Loop]]" />
-              </h1>
-              <p className="t-sub mt-6 desk:text-[24px] desk:leading-9">
-                Frictionless Focus: monthly 1:1 ADHD coaching. Focus on our energy first, then build systems.
-              </p>
-              <Book className="mt-8 desk:justify-items-start" />
-              <p className="mt-6 text-[16px] leading-6">
-                UK-trained doctor with ADHD · Listed coach, ADHD Coaches Organization (ACO)
-              </p>
-            </div>
-            <div className="mt-12 w-full max-w-[320px] desk:mt-0">
-              <h2 className="mb-4 text-center text-[20px] font-semibold leading-[30px]">
-                How we finally do the work we keep putting off (3 min)
-              </h2>
-              <Vsl className="mx-auto desk:h-[min(569px,calc(100svh-252px))] desk:min-h-[320px]" />
-            </div>
+        {/* Hero: same pale blue wash as the homepage, everything centred: headline, subline, the VSL, then the
+            yellow button and its small line. On desktop the video is as tall as the window allows, so its play
+            button and the top of the yellow button show on the first screen (317px = nav + text + gaps + 24px of
+            button). On phones the video is full width. */}
+        <section className="hero-wash pt-8 desk:pb-8 desk:pt-6">
+          <div className="wrap2 flex flex-col items-center text-center">
+            <h1 className="t-hero">
+              <Hl text="Break the [[Burnout Loop]]" />
+            </h1>
+            <p className="t-sub mt-6 desk:mt-4 desk:text-[24px] desk:leading-9">
+              Frictionless Focus: monthly 1:1 ADHD coaching. Focus on our energy first, then build systems.
+            </p>
+            <Vsl className="mt-8 w-full desk:mt-6 desk:h-[min(569px,calc(100svh-353px))] desk:min-h-[280px] xl:h-[min(569px,calc(100svh-317px))] desk:w-auto" />
+            <Book className="mt-8 w-full desk:mt-6 desk:w-auto desk:justify-items-center" />
           </div>
         </section>
 
@@ -158,7 +150,7 @@ export default function App() {
           </h2>
 
           <article className="mt-8 rounded-2xl bg-ice p-6 desk:mt-12 desk:p-12">
-            <h3 className="text-[28px] font-semibold leading-9 desk:text-[36px] desk:leading-[48px]">
+            <h3 className="text-wrap text-[28px] font-semibold leading-9 desk:text-[36px] desk:leading-[48px]">
               From 70-hour weeks, 7 days a week, to 9 to 6, five days a week
             </h3>
             <dl className="mt-8 grid gap-6 md:grid-cols-3 md:gap-8">
@@ -170,10 +162,7 @@ export default function App() {
               ))}
             </dl>
             <p className="mt-8 text-[18px] leading-7 desk:text-[20px] desk:leading-8">
-              A nail salon owner came in working 70 hours a week, 7 days a week, feeling lost and unable to act on the
-              opportunities she could see. With the Fuel, Focus, Finish Method she got her priorities straight,
-              raised her prices, hired help, moved to a 9 to 6 schedule, and now works fewer hours while earning
-              more.
+              She got her priorities straight, raised her prices and hired help.
             </p>
             <p className={who}>Emma, nail salon owner</p>
           </article>
