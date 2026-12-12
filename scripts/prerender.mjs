@@ -13,7 +13,9 @@ const pages = [
   { entry: 'src/new/home/server.tsx', name: 'home', html: 'dist/index.html', url: '/', src: ['src/new', 'index.html'] },
   // The old homepage, kept as a backup at /old/ (noindex, not in the sitemap).
   { entry: 'src/home/server.tsx', name: 'old', html: 'dist/old/index.html', url: '/old/', src: ['src/home', 'old/index.html'], sitemap: false },
-  { entry: 'src/programme/server.tsx', name: 'programme', html: 'dist/work-with-me/index.html', url: '/work-with-me/', src: ['src/programme', 'work-with-me/index.html'] },
+  { entry: 'src/new/programme/server.tsx', name: 'programme', html: 'dist/work-with-me/index.html', url: '/work-with-me/', src: ['src/new', 'work-with-me/index.html'] },
+  // The old coaching page, kept as a backup at /old/work-with-me/ (noindex, not in the sitemap).
+  { entry: 'src/programme/server.tsx', name: 'oldProgramme', html: 'dist/old/work-with-me/index.html', url: '/old/work-with-me/', src: ['src/programme', 'old/work-with-me/index.html'], sitemap: false },
   { entry: 'src/quiz/server.tsx', name: 'quiz', html: 'dist/quiz/index.html', url: '/quiz/', src: ['src/quiz', 'quiz/index.html', 'src/components/Quiz.tsx'] },
   { entry: 'src/free/server.tsx', name: 'free', html: 'dist/free/index.html', url: '/free/', src: ['src/free', 'free/index.html'] },
   { entry: 'src/practitioners/server.tsx', name: 'practitioners', html: 'dist/recommended-practitioners/index.html', url: '/recommended-practitioners/', src: ['src/practitioners', 'recommended-practitioners/index.html'] },

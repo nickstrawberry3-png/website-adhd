@@ -3,7 +3,7 @@ import { Check, ChevronDown, Play, X } from 'lucide-react'
 import { Book, Hl, SiteFooter, SiteNav, SkipLink, who } from '../ui'
 import Vsl from './Vsl'
 
-// Coaching page of the redesign, in the same style as the homepage (sizes in new.css: .wrap2, .t-*, .btn2).
+// Coaching page (live at /work-with-me/ since 12 Dec 2026), in the same style as the homepage (sizes in new.css: .wrap2, .t-*, .btn2).
 // Phone values first, "desk:" = 1200px and wider. Text shortened from the old /work-with-me wording (Dec 2026).
 
 const img = (name: string) => `/assets/new/${name}.webp`
@@ -56,10 +56,6 @@ const EMMA_NUMBERS = [
 
 type VideoResult = { name: string; thumb: string; video: string; poster: string; heading: string; who: string }
 
-// Karen's card waits for Nick's OK on her line and her thumbnail (12 Dec 2026). Her video and picture go in
-// public/assets at the same time.
-const SHOW_KAREN = false
-
 const VIDEO_RESULTS: VideoResult[] = [
   {
     name: 'Zainab',
@@ -77,18 +73,14 @@ const VIDEO_RESULTS: VideoResult[] = [
     heading: 'From months of burnout to working consistently',
     who: 'Almila, business owner in Belgium',
   },
-  ...(SHOW_KAREN
-    ? [
-        {
-          name: 'Karen',
-          thumb: img('karen'),
-          video: '/assets/karen-testimonial.mp4',
-          poster: '/assets/karen-testimonial-poster.jpg',
-          heading: '"One single post brought over 80 active users to my website in one day."',
-          who: 'Karen, teaches AI and content creation',
-        },
-      ]
-    : []),
+  {
+    name: 'Karen',
+    thumb: img('karen'),
+    video: '/assets/karen-testimonial.mp4',
+    poster: '/assets/karen-testimonial-poster.jpg',
+    heading: '"One single post brought over 80 active users to my website in one day."',
+    who: 'Karen, teaches AI and content creation',
+  },
 ]
 
 const IN_THEIR_WORDS: Quote[] = [
@@ -268,7 +260,7 @@ export default function App() {
               ))}
             </dl>
             <p className="mt-8 text-[18px] leading-7 desk:text-[20px] desk:leading-8">
-              A nail salon owner came in working 60+ hours a week, feeling lost and unable to act on the
+              A nail salon owner came in working 70 hours a week, 7 days a week, feeling lost and unable to act on the
               opportunities she could see. With the Fuel, Focus, Finish Method she got her priorities straight,
               raised her prices, hired help, moved to a 9 to 6 schedule, and now works fewer hours while earning
               more.

@@ -1,6 +1,5 @@
-// The redesigned homepage went live on 12 Dec 2026 (the old one is kept at /old/). The redesigned coaching page
-// is still a hidden preview at /new/work-with-me/, so PROGRAMME points at the current live coaching page.
-// When the new coaching page goes live it takes over /work-with-me/ and nothing here changes.
+// The redesign went live on 12 Dec 2026: homepage at /, coaching page at /work-with-me/. The old pages are kept
+// at /old/ and /old/work-with-me/. /new/ and /new/work-with-me/ are noindex working copies of the same pages.
 export const HOME = '/'
 export const PROGRAMME = '/work-with-me/'
 export const CALENDLY = 'https://calendly.com/drnickstraw/focus-audit'
