@@ -35,9 +35,9 @@ const STAGES = [
 ]
 
 const EMMA_NUMBERS = [
-  { big: '4 → 7', label: 'Focus out of 10' },
-  { big: 'Prices up', label: 'Earning more' },
-  { big: 'Hired help', label: 'So she works less' },
+  { big: '4/10 → 7/10', label: 'Focus score' },
+  { big: 'Earning more', label: 'While working fewer hours' },
+  { big: 'Hired help', label: 'And raised her prices' },
 ]
 
 type VideoResult = { name: string; thumb: string; video: string; poster: string; heading: string; who: string }
@@ -128,8 +128,8 @@ export default function App() {
       <main id="main" tabIndex={-1} className="outline-none">
         {/* Hero: same pale blue wash as the homepage, everything centred: headline, subline (two lines), the VSL,
             then the yellow button and its small line. Gaps: 16px, 24px, 24px. On desktop the video takes the height
-            that is left on the first screen (423px = nav + text + button + small line + gaps), never under 300px
-            and never over 569px. On phones the video is full width. */}
+            that is left on the first screen (463px = nav + text + button + small line + gaps + 40px of air under the button), never under 260px
+            and never over 529px. On phones the video is full width. */}
         <section className="hero-wash pt-8 desk:pb-2 desk:pt-2">
           <div className="wrap2 flex flex-col items-center text-center">
             <h1 className="t-hero">
@@ -139,7 +139,7 @@ export default function App() {
               <span className="block">Frictionless Focus: monthly 1:1 ADHD coaching.</span>
               <span className="block">Focus on our energy first, then build systems.</span>
             </p>
-            <Vsl className="mt-6 w-full desk:h-[clamp(300px,calc(100svh-423px),569px)] desk:w-auto" />
+            <Vsl className="mt-6 w-full desk:h-[clamp(260px,calc(100svh-463px),529px)] desk:w-auto" />
             <Book page="work-with-me" button="hero" className="mt-6 w-full desk:w-auto desk:justify-items-center" />
           </div>
         </section>
@@ -150,13 +150,13 @@ export default function App() {
             <Hl text="[[Results]]" />
           </h2>
 
-          <article className="mt-8 rounded-2xl bg-ice p-6 desk:mt-12 desk:p-12">
+          <article className="mt-8 rounded-2xl bg-ice p-6 text-center desk:mt-12 desk:p-12">
             <h3 className="text-wrap text-[28px] font-bold leading-9 desk:whitespace-nowrap desk:text-[40px] desk:leading-[48px]">
               From 70-hour, 7-day weeks to 9 to 6
             </h3>
             <dl className="mt-8 grid gap-6 md:grid-cols-3 md:gap-8">
               {EMMA_NUMBERS.map((n) => (
-                <div key={n.label} className="flex flex-col-reverse justify-end">
+                <div key={n.label} className="flex flex-col-reverse items-center justify-end">
                   <dt className="text-[16px] leading-6">{n.label}</dt>
                   <dd className="whitespace-nowrap text-[40px] font-bold leading-[48px] text-dodger">{n.big}</dd>
                 </div>
