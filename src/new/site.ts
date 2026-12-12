@@ -2,7 +2,7 @@
 // at /old/ and /old/work-with-me/. /new/ and /new/work-with-me/ are noindex working copies of the same pages.
 export const HOME = '/'
 export const PROGRAMME = '/work-with-me/'
-export const CALENDLY = 'https://calendly.com/drnickstraw/focus-audit'
+export const CALENDLY = 'https://calendly.com/adhdcoach-christopher/free-focus-audit'
 export const INSTAGRAM = 'https://www.instagram.com/dr_nickyyy/'
 export const GUIDE = 'https://drnickyyy.gumroad.com/l/adhd-survival-guide'
 export const FORMSPREE = 'https://formspree.io/f/mykleewg'

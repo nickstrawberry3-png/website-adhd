@@ -335,7 +335,7 @@ function renderLlms(posts) {
 
 - [Home](${SITE}/): who Dr Nick is
 - [Frictionless Focus programme](${SITE}/work-with-me/): how the programme works
-- [Book a free Focus Audit](https://calendly.com/drnickstraw/focus-audit): the free first call
+- [Book a free Focus Audit](https://calendly.com/adhdcoach-christopher/free-focus-audit): the free first call
 
 ## Blog
 

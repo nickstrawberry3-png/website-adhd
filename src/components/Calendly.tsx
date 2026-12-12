@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 
-export const CALENDLY_PAGE = 'https://calendly.com/drnickstraw/focus-audit'
+export const CALENDLY_PAGE = 'https://calendly.com/adhdcoach-christopher/free-focus-audit'
 
 const CALENDLY_URL = `${CALENDLY_PAGE}?hide_event_type_details=0&hide_gdpr_banner=1&background_color=0b1220&text_color=eef4fa&primary_color=1e90ff`
 
