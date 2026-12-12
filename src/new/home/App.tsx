@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { Award, BatteryFull, ChevronDown, Flag, GraduationCap, Play, Stethoscope, Target, X } from 'lucide-react'
+import { Award, BatteryFull, Check, ChevronDown, Flag, GraduationCap, Play, Stethoscope, Target, X } from 'lucide-react'
 import { CALENDLY, GUIDE, PROGRAMME } from '../site'
 import { Hl, SiteFooter, SiteNav, SkipLink, bookSize, note, who, type Lang } from '../ui'
 import { translations } from './i18n'
@@ -289,17 +289,36 @@ export default function App() {
           </div>
         </section>
 
-        <section id="ebook" className="mt-16 bg-ice px-6 pb-8 pt-10 text-center desk:mt-[140px] desk:pb-[120px] desk:pt-20">
-          <h2 className="t-h4">{t.guideTitle}</h2>
-          <p className="mx-auto mt-2 max-w-[716px] text-[18px] leading-7 desk:text-[20px] desk:leading-[30px]">
-            {t.guideBody}
-          </p>
-          <a
-            href={GUIDE}
-            className="mt-6 inline-flex min-h-14 w-full items-center justify-center rounded-lg border-2 border-navy bg-white px-6 text-[18px] font-semibold hover:underline desk:w-auto"
-          >
-            {t.guideLink}
-          </a>
+        {/* Guide: the Gumroad cover on the left, text on the right; stacked on phones. */}
+        <section id="ebook" className="mt-16 bg-ice py-10 desk:mt-[140px] desk:py-20">
+          <div className="wrap2 flex flex-col items-center desk:grid desk:grid-cols-[344px_1fr] desk:items-center desk:gap-x-[92px]">
+            <img
+              src="/assets/new/guide-cover.webp"
+              alt={t.guideLabel}
+              width={500}
+              height={565}
+              loading="lazy"
+              className="w-[240px] rounded-2xl desk:w-[344px]"
+            />
+            <div className="mt-8 w-full desk:mt-0">
+              <p className="text-[16px] font-semibold uppercase leading-6 tracking-[0.08em]">{t.guideLabel}</p>
+              <h2 className="t-h4 mt-2">{t.guideTitle}</h2>
+              <ul className="mt-6 grid gap-3 text-[18px] leading-7 desk:text-[20px] desk:leading-[30px]">
+                {t.guidePoints.map((p) => (
+                  <li key={p} className="flex items-start gap-3">
+                    <Check aria-hidden="true" strokeWidth={2.5} className="mt-1 size-5 shrink-0 text-dodger desk:mt-[5px]" />
+                    <span>{p}</span>
+                  </li>
+                ))}
+              </ul>
+              <a
+                href={GUIDE}
+                className="mt-8 inline-flex min-h-14 w-full items-center justify-center rounded-lg border-2 border-navy bg-white px-6 text-[18px] font-semibold hover:underline desk:w-auto"
+              >
+                {t.guideLink}
+              </a>
+            </div>
+          </div>
         </section>
       </main>
 

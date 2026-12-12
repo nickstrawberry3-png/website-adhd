@@ -27,7 +27,8 @@ type Copy = {
   faqs: { q: string; a: string }[]
   finalTitle: string
   guideTitle: string
-  guideBody: string
+  guideLabel: string
+  guidePoints: string[]
   guideLink: string
   footBlog: string
   footQuiz: string
@@ -90,8 +91,13 @@ export const translations: Record<Lang, Copy> = {
       },
     ],
     finalTitle: 'Ready to get [[unstuck]]?',
-    guideTitle: 'Free ADHD Survival Guide',
-    guideBody: 'The practical guide I wish I had when I was first diagnosed, for adults with ADHD.',
+    guideLabel: 'Free ADHD Survival Guide',
+    guideTitle: "The Manual That Should've Come With Your Brain",
+    guidePoints: [
+      'The "just 5 minutes" rule for the work we keep putting off',
+      'A phone plan: no social media for the first 3 to 4 hours of the day',
+      'Bonus tools: a habit tracker and a Dopamine Audit',
+    ],
     guideLink: 'Get the free guide',
     footBlog: 'Blog',
     footQuiz: 'Focus Quiz',
@@ -147,9 +153,14 @@ export const translations: Record<Lang, Copy> = {
       },
     ],
     finalTitle: '準備好[[突破]]了嗎？',
-    guideTitle: '免費 ADHD 生存指南',
-    guideBody: '我希望確診時就有這本指南，給有 ADHD 的大人。',
-    guideLink: '免費拿指南',
+    guideLabel: '免費 ADHD 生存指南',
+    guideTitle: '你的大腦早該附上的使用說明書',
+    guidePoints: [
+      '「只要 5 分鐘」法則，搞定一直拖著沒做的事',
+      '手機計畫：起床後 3 到 4 小時不碰社群媒體',
+      '加碼工具：習慣追蹤表跟多巴胺檢查表 (Dopamine Audit)',
+    ],
+    guideLink: '免費領取指南',
     footBlog: '部落格',
     footQuiz: '專注力測驗',
     footPractitioners: '推薦的專業人士',
